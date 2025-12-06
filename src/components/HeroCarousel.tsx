@@ -83,6 +83,23 @@ const HeroCarousel = () => {
 
   return (
     <section className="relative h-screen w-full overflow-hidden bg-background">
+      {/* Blurred Background Image */}
+      {slides.map((slide, index) => (
+        <div
+          key={slide.id}
+          className={`absolute inset-0 transition-opacity duration-700 ${
+            index === currentSlide ? "opacity-100" : "opacity-0"
+          }`}
+        >
+          <img
+            src={slide.image}
+            alt=""
+            className="h-full w-full object-cover blur-2xl scale-110"
+          />
+          <div className="absolute inset-0 bg-background/60" />
+        </div>
+      ))}
+
       {/* Main Carousel Container */}
       <div className="absolute inset-0 flex items-center justify-center pt-16">
         <div className="relative flex h-[70vh] w-full items-center justify-center gap-4 px-4">
