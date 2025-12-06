@@ -1,11 +1,13 @@
 import { Search, Menu } from "lucide-react";
 
 const navItems = [
-  "Products & Electronics",
-  "Movies, TV & Music",
-  "Games & Playstation",
-  "Photography",
+  "Businesses & Products",
+  "About URCHIN'OBC",
+  "Technology",
   "Sustainability",
+  "Design",
+  "Employees / Careers",
+  "Foundation URCHIN",
 ];
 
 const Navbar = () => {

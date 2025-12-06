@@ -129,7 +129,7 @@ const HeroCarousel = () => {
           key={`content-${currentSlide}`}
           className="animate-fade-in"
         >
-          <span className="text-sm font-medium uppercase tracking-widest text-primary">
+          <span className="text-sm font-medium uppercase tracking-widest text-white">
             {slides[currentSlide].category}
           </span>
           <h2 className="mt-2 font-display text-4xl font-bold text-accent md:text-5xl">
