@@ -2,7 +2,12 @@ import type { Config } from "tailwindcss";
 
 export default {
   darkMode: ["class"],
-  content: ["./pages/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}", "./src/**/*.{ts,tsx}"],
+  content: [
+    "./pages/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./src/**/*.{ts,tsx}",
+  ],
   prefix: "",
   theme: {
     container: {
@@ -13,10 +18,6 @@ export default {
       },
     },
     extend: {
-      fontFamily: {
-        display: ['Playfair Display', 'serif'],
-        body: ['Inter', 'sans-serif'],
-      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -61,13 +62,10 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-        urchin: {
-          dark: "hsl(var(--urchin-dark))",
-          brown: "hsl(var(--urchin-brown))",
-          taupe: "hsl(var(--urchin-taupe))",
-          beige: "hsl(var(--urchin-beige))",
-          light: "hsl(var(--urchin-light))",
-        },
+      },
+      fontFamily: {
+        sans: ["Roboto", "sans-serif"],
+        display: ["Roboto", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -84,29 +82,19 @@ export default {
           to: { height: "0" },
         },
         "fade-in": {
-          "0%": { opacity: "0", transform: "translateY(10px)" },
+          "0%": { opacity: "0", transform: "translateY(20px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
         },
         "zoom-out": {
           "0%": { transform: "scale(1.1)" },
           "100%": { transform: "scale(1)" },
         },
-        "slide-left": {
-          "0%": { transform: "translateX(100%)" },
-          "100%": { transform: "translateX(0)" },
-        },
-        "slide-right": {
-          "0%": { transform: "translateX(-100%)" },
-          "100%": { transform: "translateX(0)" },
-        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
-        "fade-in": "fade-in 0.6s ease-out",
-        "zoom-out": "zoom-out 8s ease-out forwards",
-        "slide-left": "slide-left 0.5s ease-out",
-        "slide-right": "slide-right 0.5s ease-out",
+        "fade-in": "fade-in 0.7s ease-out forwards",
+        "zoom-out": "zoom-out 5s ease-out forwards",
       },
     },
   },
