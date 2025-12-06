@@ -1,13 +1,11 @@
-import { Search } from "lucide-react";
+import { Search, Menu } from "lucide-react";
 
 const navItems = [
-  "Businesses & Products",
-  "About URCHIN'OBC",
-  "Technology",
+  "Products & Electronics",
+  "Movies, TV & Music",
+  "Games & Playstation",
+  "Photography",
   "Sustainability",
-  "Design",
-  "Employees / Careers",
-  "Investor Relations",
 ];
 
 const Navbar = () => {
@@ -16,17 +14,17 @@ const Navbar = () => {
       <div className="container mx-auto px-6">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="/" className="logo-text">
+          <a href="/" className="logo-text text-xl font-bold tracking-wider">
             URCHIN'OBC
           </a>
 
           {/* Navigation Links */}
-          <div className="hidden lg:flex items-center space-x-6">
+          <div className="hidden lg:flex items-center space-x-8">
             {navItems.map((item) => (
               <a
                 key={item}
                 href="#"
-                className="nav-link whitespace-nowrap"
+                className="nav-link whitespace-nowrap text-sm font-medium"
               >
                 {item}
               </a>
@@ -34,15 +32,18 @@ const Navbar = () => {
           </div>
 
           {/* Right Section */}
-          <div className="flex items-center space-x-6">
-            <a href="#" className="nav-link hidden md:block">
-              Contact Us
-            </a>
+          <div className="flex items-center space-x-4">
             <button
               className="p-2 text-foreground/80 hover:text-accent transition-colors duration-300"
               aria-label="Search"
             >
               <Search className="w-5 h-5" />
+            </button>
+            <button
+              className="lg:hidden p-2 text-foreground/80 hover:text-accent transition-colors duration-300"
+              aria-label="Menu"
+            >
+              <Menu className="w-5 h-5" />
             </button>
           </div>
         </div>

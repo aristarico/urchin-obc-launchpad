@@ -3,6 +3,7 @@ import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import slide1 from "@/assets/slide-1.jpg";
 import slide2 from "@/assets/slide-2.jpg";
 import slide3 from "@/assets/slide-3.jpg";
+import slide4 from "@/assets/slide-4.jpg";
 
 interface Slide {
   id: number;
@@ -16,23 +17,30 @@ const slides: Slide[] = [
   {
     id: 1,
     image: slide1,
-    category: "Lifestyle",
-    title: "Elevate Your Everyday",
-    description: "Discover premium craftsmanship that defines exceptional quality",
+    category: "Music Label",
+    title: "The Bream Records",
+    description: "Discover sounds that define generations. A premier music label nurturing artistic excellence.",
   },
   {
     id: 2,
     image: slide2,
-    category: "Design",
-    title: "Modern Living Redefined",
-    description: "Experience spaces that inspire and transform your daily life",
+    category: "Media & Entertainment",
+    title: "The Light Bender Studios",
+    description: "Crafting visual stories that captivate and inspire audiences worldwide.",
   },
   {
     id: 3,
     image: slide3,
-    category: "Craftsmanship",
-    title: "Artisan Excellence",
-    description: "Where traditional techniques meet contemporary vision",
+    category: "Creative Agency",
+    title: "South-West Hive",
+    description: "Strategic advertising, branding, and social media solutions that elevate your brand.",
+  },
+  {
+    id: 4,
+    image: slide4,
+    category: "Charity",
+    title: "Foundation Urchin",
+    description: "Building communities and transforming lives through meaningful charitable initiatives.",
   },
 ];
 
