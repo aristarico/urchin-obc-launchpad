@@ -206,15 +206,17 @@ const HeroCarousel = () => {
       </button>
 
       {/* Bottom Controls */}
-      <div className="absolute bottom-4 md:bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-4 md:gap-6 z-20">
+      <div className="absolute bottom-6 md:bottom-10 left-1/2 -translate-x-1/2 flex items-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full">
         {/* Dots */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 md:gap-2">
           {slides.map((_, index) => (
             <button
               key={index}
               onClick={() => goToSlide(index)}
-              className={`carousel-dot ${
-                index === currentSlide ? "carousel-dot-active" : ""
+              className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${
+                index === currentSlide 
+                  ? "bg-accent w-4 md:w-6" 
+                  : "bg-foreground/40 hover:bg-foreground/60"
               }`}
               aria-label={`Go to slide ${index + 1}`}
             />
@@ -224,15 +226,15 @@ const HeroCarousel = () => {
         {/* Play/Pause */}
         <button
           onClick={() => setIsPlaying(!isPlaying)}
-          className="flex items-center gap-2 text-foreground/60 hover:text-accent transition-colors duration-300"
+          className="flex items-center gap-1.5 md:gap-2 text-foreground/60 hover:text-accent transition-colors duration-300"
           aria-label={isPlaying ? "Pause slideshow" : "Play slideshow"}
         >
           {isPlaying ? (
-            <Pause className="w-4 h-4" />
+            <Pause className="w-3 h-3 md:w-4 md:h-4" />
           ) : (
-            <Play className="w-4 h-4" />
+            <Play className="w-3 h-3 md:w-4 md:h-4" />
           )}
-          <span className="text-xs font-medium">
+          <span className="text-[10px] md:text-xs font-medium">
             {currentSlide + 1} / {slides.length}
           </span>
         </button>
