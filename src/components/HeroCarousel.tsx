@@ -157,7 +157,7 @@ const HeroCarousel = () => {
           </div>
 
           {/* Mobile Content - Below image */}
-          <div className="w-full px-6 py-4 pb-20 text-center">
+          <div className="w-full px-6 py-4 pb-16 text-center">
             <span className="text-sm font-medium uppercase tracking-widest text-white">
               {slides[currentSlide].category}
             </span>
@@ -206,7 +206,7 @@ const HeroCarousel = () => {
       </button>
 
       {/* Bottom Controls */}
-      <div className="absolute bottom-3 md:bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full">
+      <div className="absolute bottom-4 md:bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full">
         {/* Dots */}
         <div className="flex items-center gap-1.5 md:gap-2">
           {slides.map((_, index) => (
