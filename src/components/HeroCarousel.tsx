@@ -142,7 +142,7 @@ const HeroCarousel = () => {
 
         {/* Mobile Layout - Single image */}
         <div className="flex md:hidden flex-col items-center w-full">
-          <div className="relative w-full h-[55vh] overflow-hidden shadow-2xl">
+          <div className="relative w-full h-[45vh] overflow-hidden shadow-2xl">
             <div
               key={currentSlide}
               className="h-full w-full animate-zoom-out"
