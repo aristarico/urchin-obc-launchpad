@@ -10,11 +10,10 @@ import {
 const navItems = [
   "Businesses & Products",
   "About URCHIN'OBC",
-  "Technology",
-  "Sustainability",
-  "Design",
-  "Employees / Careers",
-  "Foundation URCHIN",
+  "Services and Products",
+  "Careers",
+  "Blog & News",
+  "Join Us",
 ];
 
 const businessSubLinks = [
@@ -24,9 +23,17 @@ const businessSubLinks = [
   "South - West Hive",
 ];
 
+const joinUsSubLinks = [
+  "Partner with Us",
+  "Innovation Hub",
+  "Talent Showcase",
+  "Donate",
+];
+
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isBusinessExpanded, setIsBusinessExpanded] = useState(false);
+  const [isJoinUsExpanded, setIsJoinUsExpanded] = useState(false);
 
   return (
     <>
@@ -49,6 +56,22 @@ const Navbar = () => {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
+                        <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
+                          <a href="#" className="w-full text-foreground/80 hover:text-accent">
+                            {subItem}
+                          </a>
+                        </DropdownMenuItem>
+                      ))}
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                ) : item === "Join Us" ? (
+                  <DropdownMenu key={item}>
+                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
+                      {item}
+                      <ChevronDown className="w-3 h-3" />
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
+                      {joinUsSubLinks.map((subItem) => (
                         <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
                           <a href="#" className="w-full text-foreground/80 hover:text-accent">
                             {subItem}
@@ -112,6 +135,34 @@ const Navbar = () => {
                 {isBusinessExpanded && (
                   <div className="flex flex-col items-center mt-3 space-y-3">
                     {businessSubLinks.map((subItem, subIndex) => (
+                      <a
+                        key={subItem}
+                        href="#"
+                        className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
+                        style={{ transitionDelay: `${subIndex * 30}ms` }}
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        {subItem}
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ) : item === "Join Us" ? (
+              <div key={item} className="flex flex-col items-center">
+                <button
+                  onClick={() => setIsJoinUsExpanded(!isJoinUsExpanded)}
+                  className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 flex items-center gap-2 ${
+                    isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+                  }`}
+                  style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
+                >
+                  {item}
+                  {isJoinUsExpanded ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                </button>
+                {isJoinUsExpanded && (
+                  <div className="flex flex-col items-center mt-3 space-y-3">
+                    {joinUsSubLinks.map((subItem, subIndex) => (
                       <a
                         key={subItem}
                         href="#"
