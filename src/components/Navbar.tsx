@@ -1,5 +1,11 @@
 import { useState } from "react";
-import { Search, Menu, X } from "lucide-react";
+import { Search, Menu, X, ChevronDown, Plus, Minus } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 const navItems = [
   "Businesses & Products",
@@ -11,8 +17,16 @@ const navItems = [
   "Foundation URCHIN",
 ];
 
+const businessSubLinks = [
+  "Foundation Urchin",
+  "The Light Bender Studios",
+  "The Bream Records",
+  "South - West Hive",
+];
+
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isBusinessExpanded, setIsBusinessExpanded] = useState(false);
 
   return (
     <>
@@ -27,13 +41,31 @@ const Navbar = () => {
             {/* Navigation Links */}
             <div className="hidden lg:flex items-center space-x-8">
               {navItems.map((item) => (
-                <a
-                  key={item}
-                  href="#"
-                  className="nav-link whitespace-nowrap text-sm font-medium"
-                >
-                  {item}
-                </a>
+                item === "Businesses & Products" ? (
+                  <DropdownMenu key={item}>
+                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
+                      {item}
+                      <ChevronDown className="w-3 h-3" />
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
+                      {businessSubLinks.map((subItem) => (
+                        <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
+                          <a href="#" className="w-full text-foreground/80 hover:text-accent">
+                            {subItem}
+                          </a>
+                        </DropdownMenuItem>
+                      ))}
+                    </DropdownMenuContent>
+                  </DropdownMenu>
+                ) : (
+                  <a
+                    key={item}
+                    href="#"
+                    className="nav-link whitespace-nowrap text-sm font-medium"
+                  >
+                    {item}
+                  </a>
+                )
               ))}
             </div>
 
@@ -65,17 +97,47 @@ const Navbar = () => {
       >
         <div className="flex flex-col items-center justify-center h-full space-y-6 pt-16">
           {navItems.map((item, index) => (
-            <a
-              key={item}
-              href="#"
-              className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 ${
-                isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
-              }`}
-              style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
-              onClick={() => setIsMenuOpen(false)}
-            >
-              {item}
-            </a>
+            item === "Businesses & Products" ? (
+              <div key={item} className="flex flex-col items-center">
+                <button
+                  onClick={() => setIsBusinessExpanded(!isBusinessExpanded)}
+                  className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 flex items-center gap-2 ${
+                    isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+                  }`}
+                  style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
+                >
+                  {item}
+                  {isBusinessExpanded ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
+                </button>
+                {isBusinessExpanded && (
+                  <div className="flex flex-col items-center mt-3 space-y-3">
+                    {businessSubLinks.map((subItem, subIndex) => (
+                      <a
+                        key={subItem}
+                        href="#"
+                        className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
+                        style={{ transitionDelay: `${subIndex * 30}ms` }}
+                        onClick={() => setIsMenuOpen(false)}
+                      >
+                        {subItem}
+                      </a>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ) : (
+              <a
+                key={item}
+                href="#"
+                className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 ${
+                  isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+                }`}
+                style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {item}
+              </a>
+            )
           ))}
         </div>
       </div>
