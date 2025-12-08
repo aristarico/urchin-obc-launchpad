@@ -157,14 +157,30 @@ const HeroCarousel = () => {
           </div>
 
           {/* Mobile Content - Below image */}
-          <div className="w-full px-6 py-4 pb-16 text-center">
+          <div className="w-full px-6 py-4 pb-16 text-center relative">
+            {/* Mobile Navigation Arrows */}
+            <button
+              onClick={prevSlide}
+              className="absolute left-2 top-1/2 -translate-y-1/2 p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
+              aria-label="Previous slide"
+            >
+              <ChevronLeft className="w-6 h-6" />
+            </button>
+            <button
+              onClick={nextSlide}
+              className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
+              aria-label="Next slide"
+            >
+              <ChevronRight className="w-6 h-6" />
+            </button>
+            
             <span className="text-sm font-medium uppercase tracking-widest text-white">
               {slides[currentSlide].category}
             </span>
             <h2 className="mt-2 font-display text-2xl font-bold text-accent">
               {slides[currentSlide].title}
             </h2>
-            <p className="mt-2 text-sm text-foreground/80">
+            <p className="mt-2 text-sm text-foreground/80 px-6">
               {slides[currentSlide].description}
             </p>
           </div>
@@ -189,20 +205,20 @@ const HeroCarousel = () => {
         </div>
       </div>
 
-      {/* Navigation Arrows */}
+      {/* Navigation Arrows - Desktop Only */}
       <button
         onClick={prevSlide}
-        className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-20 p-2 md:p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
+        className="hidden md:block absolute left-8 top-1/2 -translate-y-1/2 z-20 p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
         aria-label="Previous slide"
       >
-        <ChevronLeft className="w-8 h-8 md:w-10 md:h-10" />
+        <ChevronLeft className="w-10 h-10" />
       </button>
       <button
         onClick={nextSlide}
-        className="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-20 p-2 md:p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
+        className="hidden md:block absolute right-8 top-1/2 -translate-y-1/2 z-20 p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
         aria-label="Next slide"
       >
-        <ChevronRight className="w-8 h-8 md:w-10 md:h-10" />
+        <ChevronRight className="w-10 h-10" />
       </button>
 
       {/* Bottom Controls */}
