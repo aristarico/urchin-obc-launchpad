@@ -1,41 +1,39 @@
-import { GraduationCap, Cpu, Film, Palette, Users, FlaskConical } from "lucide-react";
-
 interface Service {
-  icon: React.ElementType;
   title: string;
   description: string;
+  image: string;
 }
 
 const services: Service[] = [
   {
-    icon: GraduationCap,
     title: "Talent Development",
     description: "Nurturing emerging talents through mentorship, training, and career guidance programs.",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
   },
   {
-    icon: Cpu,
     title: "Innovation & Technology Hub",
     description: "Providing resources and support for tech innovations and digital transformation.",
+    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop",
   },
   {
-    icon: Film,
     title: "Creative Media Services",
     description: "Professional video production, photography, and multimedia content creation.",
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop",
   },
   {
-    icon: Palette,
     title: "Branding & Advertising",
     description: "Strategic brand development, marketing campaigns, and social media management.",
+    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
   },
   {
-    icon: Users,
     title: "Community Empowerment",
     description: "Building stronger communities through education, resources, and collaborative initiatives.",
+    image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=400&fit=crop",
   },
   {
-    icon: FlaskConical,
     title: "Research & Tech Incubation",
     description: "Supporting research projects and incubating technology-driven startups.",
+    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop",
   },
 ];
 
@@ -63,22 +61,27 @@ const ProgramsServices = () => {
           {services.map((service, index) => (
             <div
               key={service.title}
-              className="group relative p-8 bg-background/50 rounded-xl border border-border/30 hover:border-accent/30 transition-all duration-500 hover:shadow-[0_0_40px_rgba(193,170,144,0.1)]"
+              className="group relative rounded-xl overflow-hidden bg-background/50 border border-border/30 hover:border-accent/30 transition-all duration-500 hover:shadow-[0_0_40px_rgba(193,170,144,0.1)]"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              {/* Warm glow on hover */}
-              <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+              {/* Image */}
+              <div className="aspect-[3/2] overflow-hidden">
+                <img
+                  src={service.image}
+                  alt={service.title}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                {/* Warm overlay on hover */}
+                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+              </div>
               
-              <div className="relative z-10">
-                <div className="w-14 h-14 rounded-lg bg-primary/30 flex items-center justify-center mb-6 group-hover:bg-primary/50 transition-colors duration-500 group-hover:shadow-[0_0_20px_rgba(193,170,144,0.2)]">
-                  <service.icon className="w-7 h-7 text-accent" />
-                </div>
-                
+              {/* Content */}
+              <div className="relative z-10 p-6 -mt-16">
                 <h3 className="text-xl font-semibold text-accent mb-3 group-hover:text-primary-foreground transition-colors duration-300">
                   {service.title}
                 </h3>
                 
-                <p className="text-foreground/70 leading-relaxed">
+                <p className="text-foreground/70 leading-relaxed text-sm">
                   {service.description}
                 </p>
                 
