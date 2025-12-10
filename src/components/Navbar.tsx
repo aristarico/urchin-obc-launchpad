@@ -80,6 +80,14 @@ const Navbar = () => {
                       ))}
                     </DropdownMenuContent>
                   </DropdownMenu>
+                ) : item === "About URCHIN'OBC" ? (
+                  <a
+                    key={item}
+                    href="/about"
+                    className="nav-link whitespace-nowrap text-sm font-medium"
+                  >
+                    {item}
+                  </a>
                 ) : (
                   <a
                     key={item}
@@ -176,6 +184,18 @@ const Navbar = () => {
                   </div>
                 )}
               </div>
+            ) : item === "About URCHIN'OBC" ? (
+              <a
+                key={item}
+                href="/about"
+                className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 ${
+                  isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+                }`}
+                style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {item}
+              </a>
             ) : (
               <a
                 key={item}
