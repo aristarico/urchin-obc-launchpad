@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useLocation } from "react-router-dom";
 import { Search, Menu, X, ChevronDown, Plus, Minus } from "lucide-react";
 import {
   DropdownMenu,
@@ -8,12 +9,12 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 const navItems = [
-  "Businesses & Products",
-  "About URCHIN'OBC",
-  "Services and Products",
-  "Careers",
-  "Blog & News",
-  "Join Us",
+  { label: "Businesses & Products", href: "#", hasDropdown: true },
+  { label: "About URCHIN'OBC", href: "/about", hasDropdown: false },
+  { label: "Services and Products", href: "/services", hasDropdown: false },
+  { label: "Careers", href: "#", hasDropdown: false },
+  { label: "Blog & News", href: "#", hasDropdown: false },
+  { label: "Join Us", href: "#", hasDropdown: true },
 ];
 
 const businessSubLinks = [
@@ -34,6 +35,12 @@ const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isBusinessExpanded, setIsBusinessExpanded] = useState(false);
   const [isJoinUsExpanded, setIsJoinUsExpanded] = useState(false);
+  const location = useLocation();
+
+  const isActive = (href: string) => {
+    if (href === "#") return false;
+    return location.pathname === href;
+  };
 
   return (
     <>
@@ -48,10 +55,10 @@ const Navbar = () => {
             {/* Navigation Links */}
             <div className="hidden lg:flex items-center space-x-8">
               {navItems.map((item) => (
-                item === "Businesses & Products" ? (
-                  <DropdownMenu key={item}>
+                item.label === "Businesses & Products" ? (
+                  <DropdownMenu key={item.label}>
                     <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
-                      {item}
+                      {item.label}
                       <ChevronDown className="w-3 h-3" />
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
@@ -64,10 +71,10 @@ const Navbar = () => {
                       ))}
                     </DropdownMenuContent>
                   </DropdownMenu>
-                ) : item === "Join Us" ? (
-                  <DropdownMenu key={item}>
+                ) : item.label === "Join Us" ? (
+                  <DropdownMenu key={item.label}>
                     <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
-                      {item}
+                      {item.label}
                       <ChevronDown className="w-3 h-3" />
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
@@ -80,21 +87,18 @@ const Navbar = () => {
                       ))}
                     </DropdownMenuContent>
                   </DropdownMenu>
-                ) : item === "About URCHIN'OBC" ? (
-                  <a
-                    key={item}
-                    href="/about"
-                    className="nav-link whitespace-nowrap text-sm font-medium"
-                  >
-                    {item}
-                  </a>
                 ) : (
                   <a
-                    key={item}
-                    href="#"
-                    className="nav-link whitespace-nowrap text-sm font-medium"
+                    key={item.label}
+                    href={item.href}
+                    className={`nav-link whitespace-nowrap text-sm font-medium relative ${
+                      isActive(item.href) ? "text-accent" : ""
+                    }`}
                   >
-                    {item}
+                    {item.label}
+                    {isActive(item.href) && (
+                      <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-accent rounded-full" />
+                    )}
                   </a>
                 )
               ))}
@@ -128,8 +132,8 @@ const Navbar = () => {
       >
         <div className="flex flex-col items-center justify-center h-full space-y-6 pt-16">
           {navItems.map((item, index) => (
-            item === "Businesses & Products" ? (
-              <div key={item} className="flex flex-col items-center">
+            item.label === "Businesses & Products" ? (
+              <div key={item.label} className="flex flex-col items-center">
                 <button
                   onClick={() => setIsBusinessExpanded(!isBusinessExpanded)}
                   className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 flex items-center gap-2 ${
@@ -137,7 +141,7 @@ const Navbar = () => {
                   }`}
                   style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
                 >
-                  {item}
+                  {item.label}
                   {isBusinessExpanded ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                 </button>
                 {isBusinessExpanded && (
@@ -156,8 +160,8 @@ const Navbar = () => {
                   </div>
                 )}
               </div>
-            ) : item === "Join Us" ? (
-              <div key={item} className="flex flex-col items-center">
+            ) : item.label === "Join Us" ? (
+              <div key={item.label} className="flex flex-col items-center">
                 <button
                   onClick={() => setIsJoinUsExpanded(!isJoinUsExpanded)}
                   className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 flex items-center gap-2 ${
@@ -165,7 +169,7 @@ const Navbar = () => {
                   }`}
                   style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
                 >
-                  {item}
+                  {item.label}
                   {isJoinUsExpanded ? <Minus className="w-4 h-4" /> : <Plus className="w-4 h-4" />}
                 </button>
                 {isJoinUsExpanded && (
@@ -184,29 +188,20 @@ const Navbar = () => {
                   </div>
                 )}
               </div>
-            ) : item === "About URCHIN'OBC" ? (
-              <a
-                key={item}
-                href="/about"
-                className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 ${
-                  isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
-                }`}
-                style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {item}
-              </a>
             ) : (
               <a
-                key={item}
-                href="#"
-                className={`text-xl font-medium text-foreground/80 hover:text-accent transition-all duration-300 ${
+                key={item.label}
+                href={item.href}
+                className={`text-xl font-medium transition-all duration-300 relative ${
                   isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
-                }`}
+                } ${isActive(item.href) ? "text-accent" : "text-foreground/80 hover:text-accent"}`}
                 style={{ transitionDelay: isMenuOpen ? `${index * 50}ms` : "0ms" }}
                 onClick={() => setIsMenuOpen(false)}
               >
-                {item}
+                {item.label}
+                {isActive(item.href) && (
+                  <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-accent rounded-full" />
+                )}
               </a>
             )
           ))}
