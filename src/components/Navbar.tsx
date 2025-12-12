@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { Search, Menu, X, ChevronDown, Plus, Minus } from "lucide-react";
 import {
   DropdownMenu,
@@ -48,9 +48,9 @@ const Navbar = () => {
         <div className="container mx-auto px-4 md:px-6">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <a href="/" className="logo-text text-xl font-bold tracking-wider">
+            <Link to="/" className="logo-text text-xl font-bold tracking-wider">
               URCHIN'OBC
-            </a>
+            </Link>
 
             {/* Navigation Links */}
             <div className="hidden lg:flex items-center space-x-8">
@@ -88,9 +88,9 @@ const Navbar = () => {
                     </DropdownMenuContent>
                   </DropdownMenu>
                 ) : (
-                  <a
+                  <Link
                     key={item.label}
-                    href={item.href}
+                    to={item.href}
                     className={`nav-link whitespace-nowrap text-sm font-medium relative ${
                       isActive(item.href) ? "text-accent" : ""
                     }`}
@@ -99,7 +99,7 @@ const Navbar = () => {
                     {isActive(item.href) && (
                       <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-accent rounded-full" />
                     )}
-                  </a>
+                  </Link>
                 )
               ))}
             </div>
@@ -189,9 +189,9 @@ const Navbar = () => {
                 )}
               </div>
             ) : (
-              <a
+              <Link
                 key={item.label}
-                href={item.href}
+                to={item.href}
                 className={`text-xl font-medium transition-all duration-300 relative ${
                   isMenuOpen ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
                 } ${isActive(item.href) ? "text-accent" : "text-foreground/80 hover:text-accent"}`}
@@ -202,7 +202,7 @@ const Navbar = () => {
                 {isActive(item.href) && (
                   <span className="absolute -bottom-1 left-0 right-0 h-0.5 bg-accent rounded-full" />
                 )}
-              </a>
+              </Link>
             )
           ))}
         </div>
