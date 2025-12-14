@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import aboutImage from "@/assets/URCHINOBCaboutimage.png";
 
 const AboutSpotlight = () => {
   return (
@@ -65,7 +66,7 @@ const AboutSpotlight = () => {
           <div className="order-1 lg:order-2 relative">
             <div className="relative aspect-[4/3] rounded-lg overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop"
+                src={aboutImage}
                 alt="Team collaboration at URCHIN'OBC innovation hub"
                 className="w-full h-full object-cover"
               />
@@ -74,7 +75,7 @@ const AboutSpotlight = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
               
               {/* Warm glow border */}
-              <div className="absolute inset-0 rounded-lg ring-1 ring-accent/20" />
+              <div className="absolute right-0 bottom-0 rounded-lg ring-1 ring-accent/20" />
             </div>
             
           </div>

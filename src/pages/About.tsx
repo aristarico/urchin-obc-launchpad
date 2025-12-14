@@ -3,6 +3,7 @@ import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Cale
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import aboutImage from "@/assets/URCHINOBCaboutimage.png";
 
 // Hero Banner Component
 const AboutHero = () => (
@@ -78,15 +79,13 @@ const WhoWeAre = () => (
         <div className="relative">
           <div className="aspect-[4/3] rounded-xl overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=600&fit=crop"
+              src={aboutImage}
               alt="Team collaboration"
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
           </div>
-          <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-primary rounded-xl shadow-2xl flex items-center justify-center">
-            <span className="text-2xl font-bold text-accent">2024</span>
-          </div>
+
         </div>
       </div>
     </div>
