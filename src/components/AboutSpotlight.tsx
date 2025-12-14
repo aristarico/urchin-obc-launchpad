@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
-import aboutImage from "@/assets/URCHINOBCaboutimage.png";
+import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 
 const AboutSpotlight = () => {
   const navigate = useNavigate();

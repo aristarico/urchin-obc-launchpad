@@ -3,7 +3,7 @@ import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Cale
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import aboutImage from "@/assets/URCHINOBCaboutimage.png";
+import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 
 // Hero Banner Component
 const AboutHero = () => (

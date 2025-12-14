@@ -9,10 +9,10 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { icon: Users, value: 120, suffix: "+", label: "Talents Supported" },
-  { icon: Lightbulb, value: 40, suffix: "+", label: "Innovations Submitted" },
-  { icon: Heart, value: 10, suffix: "+", label: "Community Projects" },
-  { icon: Building2, value: 4, suffix: "", label: "Subsidiaries" },
+  { icon: Users, value: 50, suffix: "+", label: "Talents Supported" },
+  { icon: Lightbulb, value: 30, suffix: "+", label: "Innovations Submitted" },
+  { icon: Heart, value: 5, suffix: "+", label: "Community Projects" },
+  { icon: Building2, value: 5, suffix: "", label: "Subsidiaries" },
 ];
 
 const CountUpNumber = ({ end, suffix, isVisible }: { end: number; suffix: string; isVisible: boolean }) => {
