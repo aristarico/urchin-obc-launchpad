@@ -12,7 +12,7 @@ const navItems = [
   { label: "Businesses & Products", href: "#", hasDropdown: true },
   { label: "About URCHIN'OBC", href: "/about", hasDropdown: false },
   { label: "Services and Products", href: "/services", hasDropdown: false },
-  { label: "Careers", href: "#", hasDropdown: false },
+  { label: "Careers", href: "/careers", hasDropdown: false },
   { label: "Blog & News", href: "#", hasDropdown: false },
   { label: "Join Us", href: "#", hasDropdown: true },
 ];
