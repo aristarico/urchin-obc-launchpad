@@ -56,7 +56,7 @@ const Navbar = () => {
             {/* Navigation Links */}
             <div className="hidden lg:flex items-center space-x-8">
               {navItems.map((item) =>
-                item.label === "Businesses & Products" ? (
+                item.label === "Businesses & Products" ?(
                   <DropdownMenu key={item.label}>
                     <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
                       {item.label}
