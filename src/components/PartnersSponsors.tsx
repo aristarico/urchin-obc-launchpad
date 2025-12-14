@@ -1,12 +1,8 @@
 const partners = [
-  { name: "Microsoft", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/512px-Microsoft_logo.svg.png" },
-  { name: "Google", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/512px-Google_2015_logo.svg.png" },
-  { name: "Safaricom", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Safaricom_logo.svg/512px-Safaricom_logo.svg.png" },
-  { name: "African Development Bank", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/African_Development_Bank_logo.svg/512px-African_Development_Bank_logo.svg.png" },
-  { name: "UNESCO", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/UNESCO_logo.svg/512px-UNESCO_logo.svg.png" },
-  { name: "Meta", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/512px-Meta_Platforms_Inc._logo.svg.png" },
-  { name: "Amazon", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/512px-Amazon_logo.svg.png" },
-  { name: "IBM", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/512px-IBM_logo.svg.png" },
+ 
+  { name: "Slack", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/512px-Slack_icon_2019.svg.png" },
+  { name: "Dropbox", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Dropbox_Icon.svg/512px-Dropbox_Icon.svg.png" },
+  { name: "Trello", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Trello-logo-blue.svg/512px-Trello-logo-blue.svg.png" },
 ];
 
 const PartnersSponsors = () => {
@@ -38,11 +34,11 @@ const PartnersSponsors = () => {
                 key={`${partner.name}-${index}`}
                 className="flex-shrink-0 mx-8 group"
               >
-                <div className="w-36 h-20 flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 grayscale hover:grayscale-0 p-4">
+                <div className="w-36 h-20 flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4">
                   <img
                     src={partner.logo}
                     alt={partner.name}
-                    className="max-w-full max-h-full object-contain opacity-60 group-hover:opacity-100 transition-opacity duration-300"
+                    className="max-w-full max-h-full object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
                   />
                 </div>
               </div>

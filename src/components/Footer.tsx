@@ -7,16 +7,16 @@ const Footer = () => {
       <div className="container mx-auto px-4 md:px-6 py-16 md:py-20">
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-12">
           {/* Company Info */}
-          <div className="col-span-2 md:col-span-3 lg:col-span-1">
+          <div className="col-span-2 md:col-span-3 lg:col-span-1 text-center lg:text-left">
             <a href="/" className="logo-text text-2xl font-bold tracking-wider">
               URCHIN'OBC
             </a>
-            <p className="mt-4 text-sm text-foreground/60 leading-relaxed max-w-xs">
+            <p className="mt-4 text-sm text-foreground/60 leading-relaxed max-w-xs mx-auto lg:mx-0">
               A talent-driven and technology-focused innovation hub empowering communities across East Africa.
             </p>
             
             {/* Social Icons */}
-            <div className="flex items-center gap-4 mt-6">
+            <div className="flex items-center justify-center lg:justify-start gap-4 mt-6">
               {[Facebook, Twitter, Instagram, Linkedin, Youtube].map((Icon, index) => (
                 <a
                   key={index}
