@@ -111,7 +111,7 @@ const InnovationCard = ({ innovation }: { innovation: Innovation }) => {
 
 const TrendingInnovations = () => {
   return (
-    <section className="relative py-24 md:py-32 bg-secondary overflow-hidden">
+    <section className="relative pt-12 md:pt-16 pb-24 md:pb-32 bg-secondary overflow-hidden">
       {/* Subtle glow accents */}
       <div className="absolute top-1/4 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />

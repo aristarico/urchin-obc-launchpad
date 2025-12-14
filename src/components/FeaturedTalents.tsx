@@ -1,4 +1,8 @@
 import { useEffect, useRef } from "react";
+import johnMbuviImage from "@/assets/Images/HomePage/FeaturedTalents/JohnMbuvi.jpg";
+import fatumaDialloImage from "@/assets/Images/HomePage/FeaturedTalents/FatumaDialloh.jpg";
+import stephenMwangiImage from "@/assets/Images/HomePage/FeaturedTalents/StephenMwangi.jpg";
+import bettyMumoImage from "@/assets/Images/HomePage/FeaturedTalents/BettyMumo.jpg";
 
 interface Talent {
   id: number;
@@ -8,14 +12,10 @@ interface Talent {
 }
 
 const talents: Talent[] = [
-  { id: 1, name: "Amara Okonkwo", category: "Music Producer", image: "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=500&fit=crop" },
-  { id: 2, name: "Fatima Diallo", category: "Visual Artist", image: "https://images.unsplash.com/photo-1523824921871-d6f1a15151f1?w=400&h=500&fit=crop" },
-  { id: 3, name: "Kwame Mensah", category: "Tech Innovator", image: "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=400&h=500&fit=crop" },
-  { id: 4, name: "Zainab Mwangi", category: "Content Creator", image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=500&fit=crop" },
-  { id: 5, name: "Chidi Eze", category: "Filmmaker", image: "https://images.unsplash.com/photo-1539701938214-0d9736e1c16b?w=400&h=500&fit=crop" },
-  { id: 6, name: "Aisha Kamara", category: "Vocalist", image: "https://images.unsplash.com/photo-1611432579699-484f7990b127?w=400&h=500&fit=crop" },
-  { id: 7, name: "Kofi Asante", category: "Entrepreneur", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop" },
-  { id: 8, name: "Ngozi Adeyemi", category: "Designer", image: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=400&h=500&fit=crop" },
+  { id: 1, name: "John Mbuvi", category: "Music Producer", image: johnMbuviImage },
+  { id: 2, name: "Fatuma Diallo", category: "Vocalist", image: fatumaDialloImage },
+  { id: 3, name: "Stephen Mwangi", category: "Developer", image: stephenMwangiImage },
+  { id: 4, name: "Betty Mumo", category: "Content Creator", image: bettyMumoImage },
 ];
 
 const FeaturedTalents = () => {
@@ -60,12 +60,12 @@ const FeaturedTalents = () => {
   }, []);
 
   return (
-    <section className="relative py-24 md:py-32 bg-background overflow-hidden">
+    <section className="relative pt-12 pb-24 md:pt-16 md:pb-32 bg-background overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-secondary/30 via-transparent to-secondary/30" />
       
       <div className="container mx-auto px-4 md:px-6 relative z-10 mb-12">
-        <div className="text-center">
+        <div className="text-center -mt-4">
           <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
             Our Community
           </span>

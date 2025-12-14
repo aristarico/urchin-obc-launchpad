@@ -91,7 +91,7 @@ const HeroCarousel = () => {
   };
 
   return (
-    <section className="relative min-h-[60vh] md:min-h-screen w-full overflow-hidden bg-background">
+    <section className="relative min-h-screen w-full overflow-hidden bg-background">
       {/* Blurred Background Image */}
       {slides.map((slide, index) => (
         <div
@@ -105,7 +105,7 @@ const HeroCarousel = () => {
             alt=""
             className="h-full w-full object-cover blur-2xl scale-110"
           />
-          <div className="absolute right-0 bottom-0" />
+          <div className="absolute inset-0 bg-background/60" />
         </div>
       ))}
 
@@ -231,7 +231,7 @@ const HeroCarousel = () => {
       </button>
 
       {/* Bottom Controls */}
-      <div className="relative mt-2 md:absolute md:bottom-8 md:left-1/2 md:-translate-x-1/2 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
+      <div className="relative mt-2 md:absolute md:bottom-8 md:left-0 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
         {/* Dots */}
         <div className="flex items-center gap-1.5 md:gap-2">
           {slides.map((_, index) => (
