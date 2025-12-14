@@ -39,7 +39,7 @@ const services: Service[] = [
 
 const ProgramsServices = () => {
   return (
-    <section className="relative py-24 md:py-32 bg-secondary overflow-hidden">
+    <section className="relative pt-12 md:pt-16 pb-24 md:pb-32 bg-secondary overflow-hidden">
       {/* Background accents */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
       <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent/5 rounded-full blur-3xl" />
