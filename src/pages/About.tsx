@@ -59,7 +59,7 @@ const WhoWeAre = () => (
             </div>
             <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
               <span className="text-xs text-foreground/60">CEO</span>
-              <p className="text-lg font-semibold text-accent">Faith Beatrice Akinyi</p>
+              <p className="text-lg font-semibold text-accent">Faith Beatrice</p>
             </div>
             <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
               <span className="text-xs text-foreground/60">Headquarters</span>

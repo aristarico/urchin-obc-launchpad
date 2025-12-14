@@ -33,7 +33,7 @@ const AboutSpotlight = () => {
               </div>
               <div className="space-y-0.5">
                 <span className="text-xs text-foreground/60">CEO</span>
-                <p className="text-base font-semibold text-accent">Faith Beatrice Akinyi</p>
+                <p className="text-base font-semibold text-accent">Faith Beatrice</p>
               </div>
               <div className="space-y-0.5">
                 <span className="text-xs text-foreground/60">Headquarters</span>
