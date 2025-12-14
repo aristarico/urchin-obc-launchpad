@@ -77,10 +77,6 @@ const AboutSpotlight = () => {
               <div className="absolute inset-0 rounded-lg ring-1 ring-accent/20" />
             </div>
             
-            {/* Floating accent */}
-            <div className="absolute -bottom-4 -left-4 w-20 h-20 bg-primary rounded-lg shadow-2xl flex items-center justify-center">
-              <span className="text-xl font-bold text-accent">2024</span>
-            </div>
           </div>
         </div>
       </div>
