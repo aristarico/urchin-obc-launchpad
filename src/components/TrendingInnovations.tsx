@@ -1,82 +1,41 @@
-import { ArrowUpRight, Play } from "lucide-react";
-import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+import cropDiseaseImage from "@/assets/Images/HomePage/TrendingInnovations/CropDiseaseDetectionApp.jpg";
+import trafficDetectionImage from "@/assets/Images/HomePage/TrendingInnovations/TrafficDetectionSystem.jpg";
 
 interface Innovation {
   id: number;
   title: string;
   category: string;
-  videoUrl: string;
-  thumbnail: string;
+  image: string;
 }
 
 const innovations: Innovation[] = [
   {
     id: 1,
-    title: "Smart Agriculture Platform",
+    title: "Crop Disease Detection App",
     category: "AgriTech",
-    videoUrl: "https://player.vimeo.com/video/824804225?background=1&autoplay=1&loop=1&muted=1",
-    thumbnail: "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=600&h=400&fit=crop",
+    image: cropDiseaseImage,
   },
   {
     id: 2,
-    title: "Digital Learning Hub",
+    title: "Traffic Detection System",
     category: "EdTech",
-    videoUrl: "https://player.vimeo.com/video/517077946?background=1&autoplay=1&loop=1&muted=1",
-    thumbnail: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&h=400&fit=crop",
+    image: trafficDetectionImage,
   },
-  {
-    id: 3,
-    title: "Community Health App",
-    category: "HealthTech",
-    videoUrl: "https://player.vimeo.com/video/374265101?background=1&autoplay=1&loop=1&muted=1",
-    thumbnail: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=600&h=400&fit=crop",
-  },
-  {
-    id: 4,
-    title: "Renewable Energy Monitor",
-    category: "CleanTech",
-    videoUrl: "https://player.vimeo.com/video/420802127?background=1&autoplay=1&loop=1&muted=1",
-    thumbnail: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&h=400&fit=crop",
-  },
-];
+ ];
 
 const InnovationCard = ({ innovation }: { innovation: Innovation }) => {
-  const [isHovered, setIsHovered] = useState(false);
-
   return (
     <div
       className="group relative rounded-xl overflow-hidden bg-background/30 border border-border/30 hover:border-accent/30 transition-all duration-500"
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
     >
       <div className="aspect-[16/10] overflow-hidden relative">
-        {/* Thumbnail (visible when not hovered) */}
+        {/* Image */}
         <img
-          src={innovation.thumbnail}
+          src={innovation.image}
           alt={innovation.title}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
-            isHovered ? "opacity-0" : "opacity-100"
-          }`}
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
-        
-        {/* Video (visible when hovered) */}
-        {isHovered && (
-          <iframe
-            src={innovation.videoUrl}
-            className="absolute inset-0 w-full h-full object-cover"
-            allow="autoplay; fullscreen"
-            frameBorder="0"
-          />
-        )}
-        
-        {/* Play icon overlay */}
-        <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-300 ${
-          isHovered ? "opacity-0" : "opacity-100"
-        }`}>
-          <div className="w-16 h-16 rounded-full bg-primary/50 flex items-center justify-center backdrop-blur-sm">
-            <Play className="w-6 h-6 text-accent fill-accent" />
-          </div>
-        </div>
         
         {/* Warm overlay gradient */}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent pointer-events-none" />
@@ -111,7 +70,7 @@ const InnovationCard = ({ innovation }: { innovation: Innovation }) => {
 
 const TrendingInnovations = () => {
   return (
-    <section className="relative pt-12 md:pt-16 pb-24 md:pb-32 bg-secondary overflow-hidden">
+    <section className="relative pt-8 md:pt-12 pb-12 md:pb-16 bg-secondary overflow-hidden">
       {/* Subtle glow accents */}
       <div className="absolute top-1/4 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
