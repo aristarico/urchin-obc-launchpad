@@ -1,3 +1,10 @@
+import talentDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/TalentDevelopmentImage.jpg";
+import innovationTechnologyHubImage from "@/assets/Images/HomePage/ProgramsServicesSection/InnovationTechnologyHubImage.jpg";
+import creativeMediaServicesImage from "@/assets/Images/HomePage/ProgramsServicesSection/CreativeMediaServicesImage.jpg";
+import brandingAdvertisingImage from "@/assets/Images/HomePage/ProgramsServicesSection/BrandingandAdvertisisngImage.jpg";
+import communityDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/CommunityDevelopmentImage.jpg";
+import researchTechIncubationImage from "@/assets/Images/HomePage/ProgramsServicesSection/ResearchandTechIncubationImage.jpg";
+
 interface Service {
   title: string;
   description: string;
@@ -8,32 +15,32 @@ const services: Service[] = [
   {
     title: "Talent Development",
     description: "Nurturing emerging talents through mentorship, training, and career guidance programs.",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+    image: talentDevelopmentImage,
   },
   {
     title: "Innovation & Technology Hub",
     description: "Providing resources and support for tech innovations and digital transformation.",
-    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop",
+    image: innovationTechnologyHubImage,
   },
   {
     title: "Creative Media Services",
     description: "Professional video production, photography, and multimedia content creation.",
-    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop",
+    image: creativeMediaServicesImage,
   },
   {
     title: "Branding & Advertising",
     description: "Strategic brand development, marketing campaigns, and social media management.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+    image: brandingAdvertisingImage,
   },
   {
     title: "Community Empowerment",
     description: "Building stronger communities through education, resources, and collaborative initiatives.",
-    image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=400&fit=crop",
+    image: communityDevelopmentImage,
   },
   {
     title: "Research & Tech Incubation",
     description: "Supporting research projects and incubating technology-driven startups.",
-    image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop",
+    image: researchTechIncubationImage,
   },
 ];
 
