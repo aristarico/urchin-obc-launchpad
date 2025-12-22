@@ -110,42 +110,79 @@ const HeroCarousel = () => {
       ))}
 
       {/* Main Carousel Container */}
-      <div className="relative flex flex-col md:flex-row items-center justify-center pt-20 md:pt-16 px-4 md:h-screen">
+      <div className="relative flex flex-col md:flex-row items-center justify-center pt-8 px-4 md:h-screen">
         {/* Desktop Layout - 3 images */}
-        <div className="hidden md:flex relative h-[60vh] w-full items-center justify-center gap-4">
-          {/* Left Side Slide */}
-          <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
-            <img
-              src={slides[getSlideIndex(-1)].image}
-              alt={slides[getSlideIndex(-1)].title}
-              className="h-full w-full object-cover scale-95 transition-transform duration-700"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-background/80 to-transparent" />
-          </div>
-
-          {/* Center Main Slide */}
-          <div className="relative h-full w-1/2 overflow-hidden shadow-2xl">
-            <div
-              key={currentSlide}
-              className="h-full w-full animate-zoom-out"
-            >
+        <div className="hidden md:flex flex-col items-center w-full">
+          <div className="relative h-[60vh] w-full flex items-center justify-center gap-4">
+            {/* Left Side Slide */}
+            <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
               <img
-                src={slides[currentSlide].image}
-                alt={slides[currentSlide].title}
-                className="h-full w-full object-cover"
+                src={slides[getSlideIndex(-1)].image}
+                alt={slides[getSlideIndex(-1)].title}
+                className="h-full w-full object-cover scale-95 transition-transform duration-700"
               />
+              <div className="absolute inset-0 bg-gradient-to-r from-background/80 to-transparent" />
             </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+
+            {/* Center Main Slide */}
+            <div className="relative h-full w-1/2 overflow-hidden shadow-2xl">
+              <div
+                key={currentSlide}
+                className="h-full w-full animate-zoom-out"
+              >
+                <img
+                  src={slides[currentSlide].image}
+                  alt={slides[currentSlide].title}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+            </div>
+
+            {/* Right Side Slide */}
+            <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
+              <img
+                src={slides[getSlideIndex(1)].image}
+                alt={slides[getSlideIndex(1)].title}
+                className="h-full w-full object-cover scale-95 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-l from-background/80 to-transparent" />
+            </div>
           </div>
 
-          {/* Right Side Slide */}
-          <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
-            <img
-              src={slides[getSlideIndex(1)].image}
-              alt={slides[getSlideIndex(1)].title}
-              className="h-full w-full object-cover scale-95 transition-transform duration-700"
-            />
-            <div className="absolute inset-0 bg-gradient-to-l from-background/80 to-transparent" />
+          {/* Desktop Content - Below image */}
+          <div className="w-full px-6 py-4 text-center relative flex items-center justify-center gap-4">
+            {/* Desktop Navigation Arrows */}
+            <button
+              onClick={prevSlide}
+              className="p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
+              aria-label="Previous slide"
+            >
+              <ChevronLeft className="w-10 h-10" />
+            </button>
+            
+            <div
+              key={`content-${currentSlide}`}
+              className="animate-fade-in flex-1"
+            >
+              <span className="text-xs font-medium uppercase tracking-widest text-white">
+                {slides[currentSlide].category}
+              </span>
+              <h2 className="mt-2 font-display text-2xl font-bold text-accent">
+                {slides[currentSlide].title}
+              </h2>
+              <p className="mt-2 text-sm text-foreground/80 max-w-lg mx-auto">
+                {slides[currentSlide].description}
+              </p>
+            </div>
+            
+            <button
+              onClick={nextSlide}
+              className="p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
+              aria-label="Next slide"
+            >
+              <ChevronRight className="w-10 h-10" />
+            </button>
           </div>
         </div>
 
@@ -166,72 +203,43 @@ const HeroCarousel = () => {
           </div>
 
           {/* Mobile Content - Below image */}
-          <div className="w-full px-6 py-4 pb-2 text-center relative">
+          <div className="w-full px-6 py-4 pb-2 text-center relative flex items-center justify-center gap-2">
             {/* Mobile Navigation Arrows */}
             <button
               onClick={prevSlide}
-              className="absolute left-2 top-1/2 -translate-y-1/2 p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
+              className="p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
               aria-label="Previous slide"
             >
               <ChevronLeft className="w-6 h-6" />
             </button>
+            
+            <div className="flex-1">
+              <span className="text-sm font-medium uppercase tracking-widest text-white">
+                {slides[currentSlide].category}
+              </span>
+              <h2 className="mt-2 font-display text-2xl font-bold text-accent">
+                {slides[currentSlide].title}
+              </h2>
+              <p className="mt-2 text-sm text-foreground/80 px-6">
+                {slides[currentSlide].description}
+              </p>
+            </div>
+            
             <button
               onClick={nextSlide}
-              className="absolute right-2 top-1/2 -translate-y-1/2 p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
+              className="p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
               aria-label="Next slide"
             >
               <ChevronRight className="w-6 h-6" />
             </button>
-            
-            <span className="text-sm font-medium uppercase tracking-widest text-white">
-              {slides[currentSlide].category}
-            </span>
-            <h2 className="mt-2 font-display text-2xl font-bold text-accent">
-              {slides[currentSlide].title}
-            </h2>
-            <p className="mt-2 text-sm text-foreground/80 px-6">
-              {slides[currentSlide].description}
-            </p>
           </div>
         </div>
       </div>
 
-      {/* Desktop Content Overlay */}
-      <div className="hidden md:block absolute bottom-32 left-1/2 -translate-x-1/2 text-center z-10">
-        <div
-          key={`content-${currentSlide}`}
-          className="animate-fade-in"
-        >
-          <span className="text-sm font-medium uppercase tracking-widest text-white">
-            {slides[currentSlide].category}
-          </span>
-          <h2 className="mt-2 font-display text-4xl font-bold text-accent md:text-5xl">
-            {slides[currentSlide].title}
-          </h2>
-          <p className="mt-3 text-lg text-foreground/80 max-w-xl mx-auto">
-            {slides[currentSlide].description}
-          </p>
-        </div>
-      </div>
 
-      {/* Navigation Arrows - Desktop Only */}
-      <button
-        onClick={prevSlide}
-        className="hidden md:block absolute left-8 top-1/2 -translate-y-1/2 z-20 p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
-        aria-label="Previous slide"
-      >
-        <ChevronLeft className="w-10 h-10" />
-      </button>
-      <button
-        onClick={nextSlide}
-        className="hidden md:block absolute right-8 top-1/2 -translate-y-1/2 z-20 p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
-        aria-label="Next slide"
-      >
-        <ChevronRight className="w-10 h-10" />
-      </button>
 
       {/* Bottom Controls */}
-      <div className="relative mt-2 md:absolute md:bottom-8 md:left-1/2 md:-translate-x-1/2 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
+      <div className="relative mt-[13px] md:absolute md:bottom-[7px] md:left-1/2 md:-translate-x-1/2 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
         {/* Dots */}
         <div className="flex items-center gap-1.5 md:gap-2">
           {slides.map((_, index) => (

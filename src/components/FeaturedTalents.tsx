@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
-import johnMbuviImage from "@/assets/Images/HomePage/FeaturedTalents/JohnMbuvi.jpg";
-import fatumaDialloImage from "@/assets/Images/HomePage/FeaturedTalents/FatumaDialloh.jpg";
+import WambuiKariukiImage from "@/assets/Images/HomePage/FeaturedTalents/WambuiKariuki.jpg";
+import MikeMokayaImage from "@/assets/Images/HomePage/FeaturedTalents/MikeMokaya.jpg";
 import stephenMwangiImage from "@/assets/Images/HomePage/FeaturedTalents/StephenMwangi.jpg";
 import bettyMumoImage from "@/assets/Images/HomePage/FeaturedTalents/BettyMumo.jpg";
 
@@ -12,11 +12,11 @@ interface Talent {
 }
 
 const talents: Talent[] = [
-  { id: 1, name: "John Mbuvi", category: "Music Producer", image: johnMbuviImage },
-  { id: 2, name: "Fatuma Diallo", category: "Vocalist", image: fatumaDialloImage },
+  { id: 1, name: "Wambui Kariuki", category: "Mental Health ", image: WambuiKariukiImage },
+  { id: 2, name: "Mike Mokaya", category: "Vocalist", image: MikeMokayaImage },
   { id: 3, name: "Stephen Mwangi", category: "Developer", image: stephenMwangiImage },
   { id: 4, name: "Betty Mumo", category: "Content Creator", image: bettyMumoImage },
-];
+ ];
 
 const FeaturedTalents = () => {
   const scrollRef = useRef<HTMLDivElement>(null);
