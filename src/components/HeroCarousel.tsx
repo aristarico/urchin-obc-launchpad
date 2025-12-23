@@ -47,7 +47,7 @@ const slides: Slide[] = [
     id: 5,
     image: slide5,
     category: "IP, Media & Talent",
-    title: "House of Inara",
+    title: "The House OF NAVABI",
     description:
       "A flagship URCHIN'OBC universe merging storytelling, fashion, media, music, sports culture and franchising into one scalable IP ecosystem.",
   },

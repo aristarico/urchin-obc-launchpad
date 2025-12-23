@@ -13,7 +13,7 @@ const navItems = [
   { label: "About URCHIN'OBC", href: "/about", hasDropdown: false },
   { label: "Services and Products", href: "/services", hasDropdown: false },
   { label: "Careers", href: "/careers", hasDropdown: false },
-  { label: "Blog & News", href: "#", hasDropdown: false },
+  { label: "Blog & News", href: "/blog", hasDropdown: false },
   { label: "Join Us", href: "#", hasDropdown: true },
 ];
 
@@ -22,7 +22,7 @@ const businessSubLinks = [
   "The Light Bender Studios",
   "The Bream Records",
   "South - West Hive",
-  "House of Inara",
+  "The House OF NAVABI",
 ];
 
 const joinUsSubLinks = [
