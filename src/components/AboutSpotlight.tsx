@@ -40,7 +40,7 @@ const AboutSpotlight = () => {
               </div>
             </div>
             
-            <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent border-l-2 border-primary">
+            <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent  border-primary">
               <p className="text-sm text-foreground/60 mb-2">Operating Sectors</p>
               <p className="text-foreground/80">
                 Education, Capacity Building, Creative Economy, Empowerment, Community-Based Projects, Technological Incubations, Innovation & Research.

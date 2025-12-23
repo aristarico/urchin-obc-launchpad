@@ -4,13 +4,21 @@ import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
+import aboutHeroImage from "@/assets/Images/AboutUsPage/AboutUsHeroImage.jpg";
+import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
+import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
+import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
+import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 
 // Hero Banner Component
 const AboutHero = () => (
   <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
     {/* Background with warm gradient */}
     <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary to-background" />
-    <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1920&h=800&fit=crop')] bg-cover bg-center opacity-20" />
+    <div
+      className="absolute inset-0 bg-cover bg-center opacity-20"
+      style={{ backgroundImage: `url(${aboutHeroImage})` }}
+    />
     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
     
     {/* Warm glow accents */}
@@ -68,7 +76,7 @@ const WhoWeAre = () => (
             </div>
           </div>
           
-          <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent border-l-2 border-primary">
+          <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent border-primary">
             <p className="text-sm text-foreground/60 mb-2">Operating Sectors</p>
             <p className="text-foreground/80">
               Education, Capacity Building, Creative Economy, Empowerment, Community-Based Projects, Technological Incubations, Innovation & Research.
@@ -98,25 +106,25 @@ const subsidiaries = [
     name: "The Bream Records",
     category: "Music Label",
     description: "A premier music label nurturing African musical talent and producing world-class sounds.",
-    image: "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&h=400&fit=crop"
+    image: slide1
   },
   {
     name: "The Light Bender Studios",
     category: "Media & Entertainment",
     description: "Creating compelling visual stories through film, photography, and digital media production.",
-    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop"
+    image: slide2
   },
   {
     name: "South-West Hive",
     category: "Branding & Advertising",
     description: "Strategic branding, advertising, and social media solutions for modern businesses.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop"
+    image: slide3
   },
   {
     name: "Foundation URCHIN",
     category: "Charity Initiatives",
     description: "Driving community impact through charitable programs and social empowerment initiatives.",
-    image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=400&fit=crop"
+    image: slide4
   }
 ];
 
@@ -166,12 +174,9 @@ const Subsidiaries = () => (
 // Mission & Vision Section
 const MissionVision = () => (
   <section className="py-16 md:py-24 bg-background relative overflow-hidden">
-    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[150px]" />
-    
     <div className="container mx-auto px-4 md:px-6 relative z-10">
       <div className="grid md:grid-cols-2 gap-8">
         <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
-          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-accent to-primary" />
           <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-[60px] group-hover:bg-primary/30 transition-colors duration-500" />
           
           <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
@@ -184,7 +189,6 @@ const MissionVision = () => (
         </div>
         
         <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
-          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-accent via-primary to-accent" />
           <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-[60px] group-hover:bg-accent/30 transition-colors duration-500" />
           
           <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
@@ -243,10 +247,10 @@ const CoreValues = () => (
 
 // Impact Stats Section
 const impactStats = [
-  { value: 50, label: "Communities Reached", suffix: "+" },
-  { value: 200, label: "Talents Trained", suffix: "+" },
+  { value: 20, label: "Communities Reached", suffix: "+" },
+  { value: 50, label: "Talents Trained", suffix: "+" },
   { value: 30, label: "Innovations Incubated", suffix: "+" },
-  { value: 15, label: "Programs Launched", suffix: "+" }
+  { value: 6, label: "Programs Launched", suffix: "+" }
 ];
 
 const ImpactStats = () => {
@@ -327,14 +331,18 @@ const BrandJourney = () => (
       
       <div className="relative">
         {/* Timeline line */}
+        <div className="absolute left-4 top-0 bottom-0 w-px bg-border/40 md:hidden" />
         <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border/50 hidden md:block" />
         
-        <div className="space-y-8 md:space-y-0">
+        <div className="space-y-10 md:space-y-0">
           {timeline.map((item, index) => (
             <div
               key={index}
-              className={`md:flex items-center gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
+              className={`relative pl-10 md:pl-0 md:flex items-center gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
             >
+              {/* Mobile dot to mirror desktop timeline */}
+              <div className="absolute left-2 top-7 w-4 h-4 rounded-full bg-primary border-4 border-background md:hidden" />
+
               <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:text-right md:pr-12' : 'md:text-left md:pl-12'}`}>
                 <div className="p-6 rounded-xl bg-background border border-border/30 hover:border-primary/50 transition-all duration-300 inline-block">
                   <div className="flex items-center gap-3 mb-2">
@@ -366,10 +374,10 @@ const leaders = [
     name: "Romeo Clement",
     role: "Founder",
     bio: "Visionary entrepreneur dedicated to empowering African talent and driving innovation across the continent.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80"
   },
   {
-    name: "Faith Beatrice Akinyi",
+    name: "Faith Beatrice ",
     role: "CEO",
     bio: "Strategic leader with expertise in technology, creative industries, and community development.",
     image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop"
@@ -400,7 +408,6 @@ const Leadership = () => (
                 alt={leader.name}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
-              <div className="absolute inset-0 rounded-full border-2 border-primary/50" />
             </div>
             <h3 className="text-xl font-bold text-accent">{leader.name}</h3>
             <span className="text-sm text-primary-foreground/80 mt-1">{leader.role}</span>

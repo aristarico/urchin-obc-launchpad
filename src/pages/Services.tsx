@@ -1,7 +1,18 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { ArrowRight, Users, Lightbulb, Film, Palette, Heart, Microscope, Award, Network, TrendingUp, DollarSign, BookOpen, Target } from "lucide-react";
+import { ArrowRight, Users, Lightbulb, Palette, Heart, Award, Network, TrendingUp, DollarSign, BookOpen, Target } from "lucide-react";
+import heroBackground from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
+import talentDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/TalentDevelopmentImage.jpg";
+import innovationTechnologyHubImage from "@/assets/Images/HomePage/ProgramsServicesSection/InnovationTechnologyHubImage.jpg";
+import creativeMediaServicesImage from "@/assets/Images/HomePage/ProgramsServicesSection/CreativeMediaServicesImage.jpg";
+import brandingAdvertisingImage from "@/assets/Images/HomePage/ProgramsServicesSection/BrandingandAdvertisisngImage.jpg";
+import communityDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/CommunityDevelopmentImage.jpg";
+import researchTechIncubationImage from "@/assets/Images/HomePage/ProgramsServicesSection/ResearchandTechIncubationImage.jpg";
+import heroSlide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
+import heroSlide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
+import heroSlide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
+import heroSlide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
 
 const Services = () => {
   const [activeMedia, setActiveMedia] = useState(0);
@@ -10,41 +21,41 @@ const Services = () => {
     {
       title: "Talent Development Program",
       description: "Arts, music, and creative talent training to elevate emerging artists and performers.",
-      image: "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=600&h=400&fit=crop"
+      image: talentDevelopmentImage
     },
     {
       title: "Innovation & Technology Hub",
       description: "Idea incubation, tech labs, and mentorship for aspiring innovators and entrepreneurs.",
-      image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop"
+      image: innovationTechnologyHubImage
     },
     {
       title: "Creative Media & Production",
       description: "Film, photography, audio production, and design services for creative projects.",
-      image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=400&fit=crop"
+      image: creativeMediaServicesImage
     },
     {
       title: "Branding & Advertising",
       description: "Creative campaigns, social media management, and brand identity development.",
-      image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&h=400&fit=crop"
+      image: brandingAdvertisingImage
     },
     {
       title: "Community Empowerment",
       description: "Charity initiatives, mentorship programs, and youth support through Foundation URCHIN.",
-      image: "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&h=400&fit=crop"
+      image: communityDevelopmentImage
     },
     {
       title: "Research & Tech Incubation",
       description: "R&D, prototyping, and emerging technology exploration for innovative solutions.",
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop"
+      image: researchTechIncubationImage
     }
   ];
 
   const mediaServices = [
-    { title: "Studio Recording", image: "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=800&h=500&fit=crop" },
-    { title: "Video Production", image: "https://images.unsplash.com/photo-1579566346927-c68383817a25?w=800&h=500&fit=crop" },
-    { title: "Photography", image: "https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=800&h=500&fit=crop" },
-    { title: "Post-Production", image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=800&h=500&fit=crop" },
-    { title: "Graphic Design", image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&h=500&fit=crop" }
+    { title: "Studio Recording", image: heroSlide2 },
+    { title: "Video Production", image: heroSlide3 },
+    { title: "Photography", image: heroSlide4 },
+    { title: "Post-Production", image: heroSlide5 },
+    { title: "Graphic Design", image: creativeMediaServicesImage }
   ];
 
   const brandingServices = [
@@ -73,7 +84,7 @@ const Services = () => {
         <div 
           className="absolute inset-0 opacity-20"
           style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=1080&fit=crop')",
+            backgroundImage: `url(${heroBackground})`,
             backgroundSize: "cover",
             backgroundPosition: "center"
           }}
@@ -90,18 +101,6 @@ const Services = () => {
         </div>
         
         <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
-      </section>
-
-      {/* Section 2 - Overview Intro */}
-      <section className="py-16 md:py-20 relative">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="max-w-4xl mx-auto text-center relative">
-            <div className="absolute -inset-4 bg-gradient-to-r from-accent/5 via-accent/10 to-accent/5 rounded-3xl blur-3xl" />
-            <p className="text-lg md:text-xl text-foreground/80 leading-relaxed relative">
-              URCHIN'OBC provides transformative opportunities across <span className="text-accent font-medium">talent development</span>, <span className="text-accent font-medium">technology innovation</span>, <span className="text-accent font-medium">media production</span>, <span className="text-accent font-medium">branding</span>, and <span className="text-accent font-medium">community empowerment</span>. Our structured programs and professional services are designed to nurture creativity, foster innovation, and create lasting impact across East Africa and beyond.
-            </p>
-          </div>
-        </div>
       </section>
 
       {/* Section 3 - Main Programs Grid */}
@@ -147,7 +146,7 @@ const Services = () => {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 to-transparent rounded-3xl blur-2xl" />
               <img 
-                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=700&h=500&fit=crop"
+                src={talentDevelopmentImage}
                 alt="Talent Development"
                 className="relative rounded-2xl w-full object-cover shadow-2xl"
               />
@@ -205,7 +204,7 @@ const Services = () => {
             <div className="order-1 lg:order-2 relative">
               <div className="absolute -inset-4 bg-gradient-to-l from-accent/20 to-transparent rounded-3xl blur-2xl" />
               <img 
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=700&h=500&fit=crop"
+                src={innovationTechnologyHubImage}
                 alt="Innovation Hub"
                 className="relative rounded-2xl w-full object-cover shadow-2xl"
               />
@@ -312,7 +311,7 @@ const Services = () => {
             <div className="relative">
               <div className="absolute -inset-4 bg-gradient-to-r from-accent/20 to-transparent rounded-3xl blur-2xl" />
               <img 
-                src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=700&h=500&fit=crop"
+                src={communityDevelopmentImage}
                 alt="Community Empowerment"
                 className="relative rounded-2xl w-full object-cover shadow-2xl"
               />
@@ -348,7 +347,7 @@ const Services = () => {
       <section className="py-20 md:py-28 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-accent/10 via-background to-accent/10" />
         <div className="absolute inset-0 opacity-10" style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1920&h=600&fit=crop')",
+          backgroundImage: `url(${heroSlide2})`,
           backgroundSize: "cover",
           backgroundPosition: "center"
         }} />
