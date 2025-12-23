@@ -17,9 +17,6 @@ const AboutSpotlight = () => {
             <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
               Our Identity
             </span>
-            <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent leading-tight">
-              Who We Are
-            </h2>
             <p className="mt-6 text-base text-foreground/80 leading-relaxed">
               URCHIN'OBC is a talent-driven and technology-focused innovation hub registered as a private limited company by guarantee.
             </p>
