@@ -47,7 +47,7 @@ const slides: Slide[] = [
     id: 5,
     image: slide5,
     category: "IP, Media & Talent",
-    title: "The House OF NAVABI",
+    title: "SARABI",
     description:
       "A flagship URCHIN'OBC universe merging storytelling, fashion, media, music, sports culture and franchising into one scalable IP ecosystem.",
   },
@@ -96,9 +96,8 @@ const HeroCarousel = () => {
       {slides.map((slide, index) => (
         <div
           key={slide.id}
-          className={`absolute inset-0 transition-opacity duration-700 ${
-            index === currentSlide ? "opacity-100" : "opacity-0"
-          }`}
+          className={`absolute inset-0 transition-opacity duration-700 ${index === currentSlide ? "opacity-100" : "opacity-0"
+            }`}
         >
           <img
             src={slide.image}
@@ -160,7 +159,7 @@ const HeroCarousel = () => {
             >
               <ChevronLeft className="w-10 h-10" />
             </button>
-            
+
             <div
               key={`content-${currentSlide}`}
               className="animate-fade-in flex-1"
@@ -175,7 +174,7 @@ const HeroCarousel = () => {
                 {slides[currentSlide].description}
               </p>
             </div>
-            
+
             <button
               onClick={nextSlide}
               className="p-3 text-foreground/60 hover:text-accent transition-colors duration-300"
@@ -212,7 +211,7 @@ const HeroCarousel = () => {
             >
               <ChevronLeft className="w-6 h-6" />
             </button>
-            
+
             <div className="flex-1">
               <span className="text-sm font-medium uppercase tracking-widest text-white">
                 {slides[currentSlide].category}
@@ -224,7 +223,7 @@ const HeroCarousel = () => {
                 {slides[currentSlide].description}
               </p>
             </div>
-            
+
             <button
               onClick={nextSlide}
               className="p-1 text-foreground/60 hover:text-accent transition-colors duration-300 md:hidden"
@@ -246,11 +245,10 @@ const HeroCarousel = () => {
             <button
               key={index}
               onClick={() => goToSlide(index)}
-              className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${
-                index === currentSlide 
-                  ? "bg-accent w-4 md:w-6" 
+              className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${index === currentSlide
+                  ? "bg-accent w-4 md:w-6"
                   : "bg-foreground/40 hover:bg-foreground/60"
-              }`}
+                }`}
               aria-label={`Go to slide ${index + 1}`}
             />
           ))}

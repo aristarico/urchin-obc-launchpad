@@ -22,7 +22,7 @@ const businessSubLinks = [
   "The Light Bender Studios",
   "The Bream Records",
   "South - West Hive",
-  "The House OF NAVABI",
+  "SARABI",
 ];
 
 const joinUsSubLinks = [
