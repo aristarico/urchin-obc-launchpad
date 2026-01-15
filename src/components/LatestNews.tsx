@@ -15,7 +15,7 @@ const articles: Article[] = [
     title: "URCHIN'OBC Launches New Talent Program",
     excerpt: "A comprehensive initiative aimed at discovering and nurturing emerging talents across Kenya.",
     image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
-    date: "Dec 5, 2025",
+    date: "Feb 5, 2026",
     category: "Announcements",
   },
   {
@@ -23,15 +23,15 @@ const articles: Article[] = [
     title: "Innovation Hub Partners with Tech Giants",
     excerpt: "Strategic partnerships to accelerate technological innovation and startup incubation.",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
-    date: "Dec 2, 2025",
+    date: "Mar 2, 2026",
     category: "Partnerships",
   },
   {
     id: 3,
-    title: "Community Impact Report 2025",
+    title: "Community Impact Report 2026",
     excerpt: "Reflecting on a year of meaningful contributions to communities across East Africa.",
     image: "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&h=400&fit=crop",
-    date: "Nov 28, 2025",
+    date: "Apr 5, 2026",
     category: "Reports",
   },
 ];
@@ -48,7 +48,7 @@ const LatestNews = () => {
             Stay Updated
           </span>
           <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-accent">
-            Latest News & Articles
+            Latest News & Blogs
           </h2>
         </div>
         
@@ -98,7 +98,7 @@ const LatestNews = () => {
         
         <div className="mt-12 flex justify-center">
           <a href="#" className="group flex items-center gap-2 text-accent hover:text-primary-foreground transition-colors duration-300">
-            View All Articles
+            View All Blogs
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>
