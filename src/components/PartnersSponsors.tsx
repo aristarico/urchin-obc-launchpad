@@ -1,7 +1,7 @@
 const partners = [
-  { name: "Partner 1", logo: "/partner-icon.png" },
-  { name: "Partner 2", logo: "/partner-icon.png" },
-  { name: "Partner 3", logo: "/partner-icon.png" },
+  { name: "Partner 1", logo: "" },
+  { name: "Partner 2", logo: "" },
+  { name: "Partner 3", logo: "" },
 ];
 
 const PartnersSponsors = () => {
