@@ -92,7 +92,7 @@ const Footer = () => {
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent" />
                 <a href="mailto:info@urchinobc.com" className="text-sm text-foreground/60 hover:text-accent transition-colors duration-300">
-                  info@urchinobc.com
+                  info@urchinobc.org
                 </a>
               </li>
               <li className="flex items-center gap-3">

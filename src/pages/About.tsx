@@ -20,11 +20,11 @@ const AboutHero = () => (
       style={{ backgroundImage: `url(${aboutHeroImage})` }}
     />
     <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
-    
+
     {/* Warm glow accents */}
     <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[100px]" />
     <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/10 rounded-full blur-[80px]" />
-    
+
     <div className="container mx-auto px-4 md:px-6 relative z-10 text-center pt-20">
       <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
         Who We Are
@@ -43,7 +43,7 @@ const AboutHero = () => (
 const WhoWeAre = () => (
   <section className="py-16 md:py-24 bg-background relative overflow-hidden">
     <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent" />
-    
+
     <div className="container mx-auto px-4 md:px-6 relative z-10">
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div>
@@ -56,7 +56,7 @@ const WhoWeAre = () => (
           <p className="mt-6 text-base text-foreground/80 leading-relaxed">
             URCHIN'OBC is a talent-driven and technology-focused innovation hub registered as a private limited company by guarantee.
           </p>
-          
+
           <div className="mt-8 grid grid-cols-2 gap-6">
             <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
               <span className="text-xs text-foreground/60">Founded</span>
@@ -75,7 +75,7 @@ const WhoWeAre = () => (
               <p className="text-lg font-semibold text-accent">Nairobi, Kenya</p>
             </div>
           </div>
-          
+
           <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent border-primary">
             <p className="text-sm text-foreground/60 mb-2">Operating Sectors</p>
             <p className="text-foreground/80">
@@ -83,7 +83,7 @@ const WhoWeAre = () => (
             </p>
           </div>
         </div>
-        
+
         <div className="relative">
           <div className="aspect-[4/3] rounded-xl overflow-hidden">
             <img
@@ -125,13 +125,19 @@ const subsidiaries = [
     category: "Charity Initiatives",
     description: "Driving community impact through charitable programs and social empowerment initiatives.",
     image: slide4
+  },
+  {
+    name: "Sarabi",
+    category: "Innovation & Technology",
+    description: "Pioneering technological solutions and digital innovation for the modern era.",
+    image: slide1
   }
 ];
 
 const Subsidiaries = () => (
   <section className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
     <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background opacity-50" />
-    
+
     <div className="container mx-auto px-4 md:px-6 relative z-10">
       <div className="text-center mb-12">
         <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
@@ -141,7 +147,7 @@ const Subsidiaries = () => (
           Our Subsidiaries
         </h2>
       </div>
-      
+
       <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         {subsidiaries.map((sub, index) => (
           <div
@@ -178,7 +184,7 @@ const MissionVision = () => (
       <div className="grid md:grid-cols-2 gap-8">
         <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
           <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-[60px] group-hover:bg-primary/30 transition-colors duration-500" />
-          
+
           <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
             Our Purpose
           </span>
@@ -187,10 +193,10 @@ const MissionVision = () => (
             To support creatives and innovation through education, innovation and community-driven projects that create long-lasting change.
           </p>
         </div>
-        
+
         <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
           <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-[60px] group-hover:bg-accent/30 transition-colors duration-500" />
-          
+
           <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
             Our Dream
           </span>
@@ -226,7 +232,7 @@ const CoreValues = () => (
           Core Values
         </h2>
       </div>
-      
+
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {coreValues.map((value, index) => (
           <div
@@ -328,12 +334,12 @@ const BrandJourney = () => (
           Our Story
         </h2>
       </div>
-      
+
       <div className="relative">
         {/* Timeline line */}
         <div className="absolute left-4 top-0 bottom-0 w-px bg-border/40 md:hidden" />
         <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border/50 hidden md:block" />
-        
+
         <div className="space-y-10 md:space-y-0">
           {timeline.map((item, index) => (
             <div
@@ -353,12 +359,12 @@ const BrandJourney = () => (
                   <p className="mt-2 text-sm text-foreground/70">{item.description}</p>
                 </div>
               </div>
-              
+
               {/* Center dot */}
               <div className="hidden md:flex items-center justify-center">
                 <div className="w-4 h-4 rounded-full bg-primary border-4 border-background" />
               </div>
-              
+
               <div className="md:w-1/2" />
             </div>
           ))}
@@ -395,7 +401,7 @@ const Leadership = () => (
           Leadership
         </h2>
       </div>
-      
+
       <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
         {leaders.map((leader) => (
           <div
@@ -424,7 +430,7 @@ const CallToAction = () => (
   <section className="py-16 md:py-24 bg-gradient-to-br from-primary/20 via-secondary to-primary/10 relative overflow-hidden">
     <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=600&fit=crop')] bg-cover bg-center opacity-10" />
     <div className="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background" />
-    
+
     <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
       <h2 className="text-3xl md:text-4xl font-bold text-accent">
         Join our mission to empower talent and innovation
@@ -432,7 +438,7 @@ const CallToAction = () => (
       <p className="mt-4 max-w-2xl mx-auto text-foreground/80">
         Be part of a movement that's transforming lives and building the future of Africa.
       </p>
-      
+
       <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
         <Button className="group bg-primary hover:bg-primary/80 text-primary-foreground px-8 py-6 text-base">
           Partner With Us
