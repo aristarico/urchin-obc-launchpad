@@ -36,7 +36,6 @@ const PartnersSponsors = () => {
                 <div className="w-36 h-20 flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4">
                   <img
                     src={partner.logo}
-                    alt={partner.name}
                     className="max-w-full max-h-full object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
                   />
                 </div>
