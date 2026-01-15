@@ -47,13 +47,6 @@ const AboutSpotlight = () => {
               </p>
             </div>
             
-            <Button 
-              onClick={() => navigate("/about")}
-              className="mt-8 group bg-primary hover:bg-primary/80 text-primary-foreground px-6 py-5 text-sm"
-            >
-              Learn More
-              <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </Button>
           </div>
           
           {/* Image Side */}
