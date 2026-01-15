@@ -9,6 +9,7 @@ import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
 import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
+import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
 
 // Hero Banner Component
 const AboutHero = () => (
@@ -130,7 +131,7 @@ const subsidiaries = [
     name: "Sarabi",
     category: "Innovation & Technology",
     description: "Pioneering technological solutions and digital innovation for the modern era.",
-    image: slide1
+    image: slide5
   }
 ];
 
