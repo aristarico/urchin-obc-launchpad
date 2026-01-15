@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import WambuiKariukiImage from "@/assets/Images/HomePage/FeaturedTalents/WambuiKariuki.jpg";
 import MikeMokayaImage from "@/assets/Images/HomePage/FeaturedTalents/MikeMokaya.jpg";
 import stephenMwangiImage from "@/assets/Images/HomePage/FeaturedTalents/StephenMwangi.jpg";
-import bettyMumoImage from "@/assets/Images/HomePage/FeaturedTalents/BettyMumo.jpg";
+
 
 interface Talent {
   id: number;
@@ -15,7 +15,7 @@ const talents: Talent[] = [
   { id: 1, name: "Wambui Kariuki", category: "Mental Health ", image: WambuiKariukiImage },
   { id: 2, name: "Mike Mokaya", category: "Vocalist", image: MikeMokayaImage },
   { id: 3, name: "Stephen Mwangi", category: "Developer", image: stephenMwangiImage },
-  { id: 4, name: "Betty Mumo", category: "Content Creator", image: bettyMumoImage },
+
  ];
 
 const FeaturedTalents = () => {
