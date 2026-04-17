@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from "react";
-import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { ChevronLeft, ChevronRight, Pause, Play, ArrowRight } from "lucide-react";
+import { Link, useNavigate } from "react-router-dom";
 import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
@@ -13,6 +14,7 @@ interface Slide {
   category: string;
   title: string;
   description: string;
+  link?: string;
 }
 
 const slides: Slide[] = [
@@ -47,6 +49,7 @@ const slides: Slide[] = [
     title: "Foundation Urchin",
     description:
       "The URCHIN'OBC Foundation is the social impact arm of the organization, focused on nurturing talent, empowering youth, and creating access to opportunities through art, technology, and innovation. It operates programs that identify and develop the next generation of creators, leaders, and innovators across Africa.",
+    link: "/foundation"
   },
   {
     id: 5,
@@ -70,6 +73,7 @@ const HeroCarousel = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
   const [isAnimating, setIsAnimating] = useState(false);
+  const navigate = useNavigate();
 
   const goToSlide = useCallback(
     (index: number) => {
@@ -137,7 +141,10 @@ const HeroCarousel = () => {
             </div>
 
             {/* Center Main Slide */}
-            <div className="relative h-full w-1/2 overflow-hidden shadow-2xl">
+            <div 
+              className={`relative h-full w-1/2 overflow-hidden shadow-2xl ${slides[currentSlide].link ? 'cursor-pointer' : ''}`}
+              onClick={() => slides[currentSlide].link && navigate(slides[currentSlide].link)}
+            >
               <div
                 key={currentSlide}
                 className="h-full w-full animate-zoom-out"
@@ -186,6 +193,14 @@ const HeroCarousel = () => {
               <p className="mt-2 text-sm text-foreground/80 max-w-2xl mx-auto leading-relaxed">
                 {slides[currentSlide].description}
               </p>
+              {slides[currentSlide].link && (
+                <button 
+                  onClick={() => navigate(slides[currentSlide].link!)}
+                  className="mt-4 px-6 py-2 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/30 rounded-full text-sm font-medium transition-colors duration-300 inline-flex items-center gap-2"
+                >
+                  Explore Now <ArrowRight className="w-4 h-4" />
+                </button>
+              )}
             </div>
 
             <button
@@ -200,7 +215,10 @@ const HeroCarousel = () => {
 
         {/* Mobile Layout - Single image */}
         <div className="flex md:hidden flex-col items-center w-full">
-          <div className="relative w-full h-[45vh] overflow-hidden shadow-2xl">
+          <div 
+            className={`relative w-full h-[45vh] overflow-hidden shadow-2xl ${slides[currentSlide].link ? 'cursor-pointer' : ''}`}
+            onClick={() => slides[currentSlide].link && navigate(slides[currentSlide].link)}
+          >
             <div
               key={currentSlide}
               className="h-full w-full animate-zoom-out"
@@ -235,6 +253,14 @@ const HeroCarousel = () => {
               <p className="mt-2 text-sm text-foreground/80 px-2 leading-relaxed">
                 {slides[currentSlide].description}
               </p>
+              {slides[currentSlide].link && (
+                <button 
+                  onClick={() => navigate(slides[currentSlide].link!)}
+                  className="mt-3 px-4 py-1.5 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/30 rounded-full text-xs font-medium transition-colors duration-300 inline-flex items-center gap-2"
+                >
+                  Explore Now <ArrowRight className="w-3 h-3" />
+                </button>
+              )}
             </div>
 
             <button

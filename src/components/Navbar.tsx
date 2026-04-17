@@ -65,9 +65,9 @@ const Navbar = () => {
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
                         <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
-                          <a href="#" className="w-full text-foreground/80 hover:text-accent">
+                          <Link to={subItem === "Foundation Urchin" ? "/foundation" : "#"} className="w-full text-foreground/80 hover:text-accent">
                             {subItem}
-                          </a>
+                          </Link>
                         </DropdownMenuItem>
                       ))}
                     </DropdownMenuContent>
@@ -148,15 +148,15 @@ const Navbar = () => {
                 {isBusinessExpanded && (
                   <div className="flex flex-col items-center mt-3 space-y-3">
                     {businessSubLinks.map((subItem, subIndex) => (
-                      <a
+                      <Link
                         key={subItem}
-                        href="#"
+                        to={subItem === "Foundation Urchin" ? "/foundation" : "#"}
                         className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
                         style={{ transitionDelay: `${subIndex * 30}ms` }}
                         onClick={() => setIsMenuOpen(false)}
                       >
                         {subItem}
-                      </a>
+                      </Link>
                     ))}
                   </div>
                 )}
