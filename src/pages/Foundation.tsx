@@ -50,7 +50,7 @@ const PaymentMethodsList = () => (
 // 1. Hero Section 
 const HeroSection = () => (
   <section className="relative bg-background pt-20">
-    <div className="relative h-[70vh] w-full lg:h-[80vh]">
+    <div className="relative min-h-[600px] h-[85vh] max-h-[820px] w-full">
       <img 
         src={foundationHeroImage} 
         alt="Talent beginning" 
@@ -62,15 +62,15 @@ const HeroSection = () => (
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl pt-20 lg:pt-0">
-            <h2 className="text-xl md:text-2xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
-              <span className="w-12 h-0.5 bg-accent"></span>
+            <h2 className="text-xs md:text-sm font-bold text-accent tracking-[0.3em] uppercase mb-5 flex items-center gap-3">
+              <span className="w-10 h-px bg-accent"></span>
               Foundation Urchin
             </h2>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-foreground leading-[1.05] mb-6 tracking-tight">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
             </h1>
-            <p className="text-xl text-foreground/80 mb-10 max-w-2xl">
+            <p className="text-base md:text-lg text-foreground/75 mb-10 max-w-xl leading-relaxed">
               A foundation built to discover, nurture, and empower Africa's next generation through art, sports, agriculture, and innovation.
             </p>
             </div>
