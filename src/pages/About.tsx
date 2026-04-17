@@ -12,6 +12,7 @@ import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
 import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
+import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpg";
 
 // Hero Banner Component
 const AboutHero = () => (
@@ -109,7 +110,7 @@ const WhoWeAre = () => (
 // Subsidiaries Section
 const subsidiaries = [
   {
-    name: "Darkling Franchise",
+    name: "The Bream Records",
     category: "Music Label",
     description: "A premier music label nurturing African musical talent and producing world-class sounds.",
     image: slide1
@@ -133,10 +134,16 @@ const subsidiaries = [
     image: slide4
   },
   {
-    name: "Shades of URCHIN",
-    category: "Innovation & Technology",
-    description: "Pioneering technological solutions and digital innovation for the modern era.",
+    name: "Darkling Franchise",
+    category: "Merchandising & IP",
+    description: "Managing brand identity, fashion collaborations, and intellectual property monetization.",
     image: slide5
+  },
+  {
+    name: "Shades of URCHIN",
+    category: "Events & Experiences",
+    description: "Curating live shows, performances, and immersive cultural activations connecting audiences with talent.",
+    image: slide6
   }
 ];
 
@@ -341,12 +348,15 @@ const BrandJourney = () => (
         </h2>
       </div>
 
-      <div className="max-w-4xl mx-auto relative border-l-2 border-border ml-4 md:ml-auto">
+      <div className="max-w-4xl mx-auto relative pl-4 md:pl-0">
+        {/* Timeline Line through the dots */}
+        <div className="absolute left-[20px] md:left-1/2 top-4 bottom-4 w-px bg-border -translate-x-1/2" />
+        
         <div className="space-y-12">
           {timeline.map((item, index) => (
-            <div key={index} className="relative pl-8 md:pl-0 md:flex items-center gap-12 group">
-              {/* Timeline Dot */}
-              <div className="absolute left-[-9px] md:left-1/2 md:-translate-x-1/2 w-4 h-4 rounded-full bg-accent border-4 border-background" />
+            <div key={index} className="relative pl-12 md:pl-0 md:flex items-center gap-12 group">
+              {/* Timeline Dot positioned right on the line */}
+              <div className="absolute left-[20px] md:left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-accent border-[3px] border-background z-20" />
 
               <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:text-right md:pr-12' : 'md:text-left md:pl-12 md:ml-auto'}`}>
                 <div className="p-8 bg-secondary border border-border group-hover:border-accent transition-colors block">

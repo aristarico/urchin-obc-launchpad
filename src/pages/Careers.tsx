@@ -1,61 +1,57 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { 
   Users, Lightbulb, Heart, Building, Globe, GraduationCap,
-  MapPin, Clock, Briefcase, ChevronDown, ChevronUp, X,
+  MapPin, Clock, Briefcase, ChevronDown, ChevronUp,
   Camera, Music, Code, Palette, Megaphone, Users2
 } from "lucide-react";
 
 // Hero Banner Section
 const CareersHero = () => (
-  <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden">
-    <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary/50 to-background" />
-    <div 
-      className="absolute inset-0 opacity-20"
-      style={{
-        backgroundImage: `url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=1080&fit=crop')`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-      }}
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />
-    
-    {/* Warm glow effects */}
-    <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl" />
-    <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/10 rounded-full blur-3xl" />
-    
-    <div className="container relative z-10 px-4 md:px-6 text-center">
-      <Badge className="mb-6 bg-primary/20 text-accent border-primary/30 px-4 py-2">
-        Join Our Team
-      </Badge>
-      <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-accent mb-6 leading-tight">
-        Careers & Opportunities
-      </h1>
-      <p className="text-lg md:text-xl text-foreground/70 max-w-3xl mx-auto leading-relaxed">
-        Join a community of innovators, creatives, and changemakers shaping the future.
-      </p>
+  <section className="relative bg-background pt-20 border-b border-border">
+    <div className="relative h-[60vh] w-full lg:h-[70vh]">
+      <img 
+        src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=1080&fit=crop"
+        alt="Careers at URCHIN'OBC" 
+        className="w-full h-full object-cover"
+      />
+      {/* Solid dark overlay for readability */}
+      <div className="absolute inset-0 bg-background/85" />
+
+      <div className="absolute inset-0 flex items-center">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="max-w-3xl pt-10">
+            <h2 className="text-xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
+              <span className="w-12 h-0.5 bg-accent"></span>
+              Join Our Team
+            </h2>
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
+              Careers & <span className="text-accent">Opportunities.</span>
+            </h1>
+            <p className="text-xl text-foreground/80 mb-10 max-w-2xl font-light border-l-4 border-primary pl-4">
+              Join a community of innovators, creatives, and changemakers shaping the future.
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 );
 
 // Introduction Block
 const Introduction = () => (
-  <section className="py-16 md:py-20 relative">
-    <div className="absolute inset-0 bg-gradient-to-b from-transparent via-secondary/20 to-transparent" />
-    <div className="absolute top-1/2 left-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl -translate-y-1/2" />
-    
-    <div className="container relative z-10 px-4 md:px-6">
-      <div className="max-w-4xl mx-auto text-center">
-        <p className="text-lg md:text-xl text-foreground/80 leading-relaxed">
+  <section className="py-24 bg-background relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="max-w-4xl mx-auto border-l-4 border-accent pl-8 py-4">
+        <p className="text-xl md:text-2xl text-foreground/80 leading-relaxed font-light">
           At URCHIN'OBC, we believe in the power of creativity, technology, and community. 
-          Whether you're passionate about <span className="text-accent font-medium">tech innovation</span>, 
-          <span className="text-accent font-medium"> creative arts</span>, 
-          <span className="text-accent font-medium"> media production</span>, 
-          <span className="text-accent font-medium"> branding</span>, or 
-          <span className="text-accent font-medium"> community empowerment</span>—there's a place for you here. 
+          Whether you're passionate about <span className="text-accent font-bold">tech innovation</span>, 
+          <span className="text-accent font-bold"> creative arts</span>, 
+          <span className="text-accent font-bold"> media production</span>, 
+          <span className="text-accent font-bold"> branding</span>, or 
+          <span className="text-accent font-bold"> community empowerment</span>—there's a place for you here. 
           We offer diverse opportunities across all our subsidiaries and departments.
         </p>
       </div>
@@ -75,24 +71,28 @@ const WhyWorkWithUs = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 relative">
-      <div className="container px-4 md:px-6">
-        <div className="text-center mb-16">
-          <Badge className="mb-4 bg-primary/20 text-accent border-primary/30">Why Join Us</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold text-accent">Why Work With URCHIN'OBC</h2>
+    <section className="py-24 bg-secondary relative border-b border-border">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-16 max-w-3xl mx-auto">
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
+            Why Join Us
+          </span>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+            Why Work With URCHIN'OBC
+          </h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {benefits.map((benefit, index) => (
             <div 
               key={index}
-              className="group p-6 rounded-2xl bg-secondary/30 border border-border/30 hover:border-primary/40 transition-all duration-500 hover:shadow-[0_0_30px_hsl(var(--primary)/0.2)]"
+              className="group p-8 bg-background border border-border hover:border-accent transition-colors"
             >
-              <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/30 transition-colors">
-                <benefit.icon className="w-7 h-7 text-accent" />
+              <div className="w-14 h-14 bg-secondary border border-border flex items-center justify-center mb-6">
+                <benefit.icon className="w-6 h-6 text-accent group-hover:scale-110 transition-transform" />
               </div>
-              <h3 className="text-lg font-semibold text-accent mb-3">{benefit.title}</h3>
-              <p className="text-foreground/60 text-sm leading-relaxed">{benefit.description}</p>
+              <h3 className="text-xl font-bold text-accent mb-3">{benefit.title}</h3>
+              <p className="text-foreground/70 text-sm leading-relaxed">{benefit.description}</p>
             </div>
           ))}
         </div>
@@ -188,101 +188,122 @@ const OpenPositions = () => {
   });
 
   return (
-    <section className="py-20 md:py-28 relative bg-secondary/20">
-      <div className="container px-4 md:px-6">
-        <div className="text-center mb-12">
-          <Badge className="mb-4 bg-primary/20 text-accent border-primary/30">Open Roles</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold text-accent">Current Opportunities</h2>
+    <section className="py-24 bg-background relative border-b border-border">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-16 max-w-3xl mx-auto">
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
+            Open Roles
+          </span>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+            Current Opportunities
+          </h2>
         </div>
 
         {/* Filters */}
-        <div className="flex flex-wrap gap-4 mb-10 justify-center">
+        <div className="flex flex-wrap gap-4 mb-12 justify-center">
           <select 
             value={selectedDepartment}
             onChange={(e) => setSelectedDepartment(e.target.value)}
-            className="px-4 py-2 rounded-lg bg-secondary/50 border border-border/30 text-foreground/80 focus:border-primary/50 focus:outline-none"
+            className="px-6 py-4 bg-secondary border border-border text-foreground/80 font-bold focus:border-accent focus:outline-none appearance-none"
           >
             {departments.map(dept => <option key={dept} value={dept}>{dept === "All" ? "All Departments" : dept}</option>)}
           </select>
           <select 
             value={selectedLocation}
             onChange={(e) => setSelectedLocation(e.target.value)}
-            className="px-4 py-2 rounded-lg bg-secondary/50 border border-border/30 text-foreground/80 focus:border-primary/50 focus:outline-none"
+            className="px-6 py-4 bg-secondary border border-border text-foreground/80 font-bold focus:border-accent focus:outline-none appearance-none"
           >
             {locations.map(loc => <option key={loc} value={loc}>{loc === "All" ? "All Locations" : loc}</option>)}
           </select>
           <select 
             value={selectedType}
             onChange={(e) => setSelectedType(e.target.value)}
-            className="px-4 py-2 rounded-lg bg-secondary/50 border border-border/30 text-foreground/80 focus:border-primary/50 focus:outline-none"
+            className="px-6 py-4 bg-secondary border border-border text-foreground/80 font-bold focus:border-accent focus:outline-none appearance-none"
           >
             {types.map(type => <option key={type} value={type}>{type === "All" ? "All Types" : type}</option>)}
           </select>
         </div>
 
         {/* Job Cards */}
-        <div className="space-y-4 max-w-4xl mx-auto">
+        <div className="space-y-6 max-w-5xl mx-auto">
           {filteredJobs.map(job => (
-            <div key={job.id} className="rounded-2xl bg-secondary/30 border border-border/30 overflow-hidden transition-all duration-300 hover:border-primary/40">
+            <div key={job.id} className="bg-secondary border border-border transition-colors duration-300 hover:border-accent">
               <div 
-                className="p-6 cursor-pointer"
+                className="p-8 cursor-pointer flex flex-col md:flex-row md:items-center justify-between gap-6"
                 onClick={() => setExpandedJob(expandedJob === job.id ? null : job.id)}
               >
-                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                  <div>
-                    <h3 className="text-xl font-semibold text-accent mb-2">{job.title}</h3>
-                    <div className="flex flex-wrap gap-3 text-sm text-foreground/60">
-                      <span className="flex items-center gap-1"><Briefcase className="w-4 h-4" />{job.department}</span>
-                      <span className="flex items-center gap-1"><MapPin className="w-4 h-4" />{job.location}</span>
-                      <span className="flex items-center gap-1"><Clock className="w-4 h-4" />{job.type}</span>
-                    </div>
+                <div className="flex-1">
+                  <h3 className="text-2xl font-bold text-accent mb-4">{job.title}</h3>
+                  <div className="flex flex-wrap gap-4 text-sm font-bold text-foreground/70 uppercase tracking-widest mb-4">
+                    <span className="flex items-center gap-2"><Briefcase className="w-4 h-4 text-accent" />{job.department}</span>
+                    <span className="flex items-center gap-2"><MapPin className="w-4 h-4 text-accent" />{job.location}</span>
+                    <span className="flex items-center gap-2"><Clock className="w-4 h-4 text-accent" />{job.type}</span>
                   </div>
-                  <div className="flex items-center gap-3">
-                    <Button variant="outline" className="border-primary/30 text-accent hover:bg-primary/20">
-                      {expandedJob === job.id ? "Hide Details" : "View Details"}
-                      {expandedJob === job.id ? <ChevronUp className="w-4 h-4 ml-2" /> : <ChevronDown className="w-4 h-4 ml-2" />}
-                    </Button>
-                  </div>
+                  <p className="text-foreground/80 font-light">{job.description}</p>
                 </div>
-                <p className="text-foreground/60 mt-3">{job.description}</p>
+                <div className="shrink-0 flex items-center">
+                  <Button variant="outline" className="border-border bg-background text-foreground hover:border-accent hover:text-accent rounded-none w-full md:w-auto py-6 px-6 font-bold">
+                    {expandedJob === job.id ? "Hide Details" : "View Details"}
+                    {expandedJob === job.id ? <ChevronUp className="w-5 h-5 ml-2" /> : <ChevronDown className="w-5 h-5 ml-2" />}
+                  </Button>
+                </div>
               </div>
 
               {/* Expanded Details */}
               {expandedJob === job.id && (
-                <div className="px-6 pb-6 border-t border-border/20 pt-6 space-y-6 animate-fade-in">
+                <div className="px-8 pb-8 pt-6 border-t border-border bg-background/50 space-y-8">
                   <div>
-                    <h4 className="text-accent font-semibold mb-2">About the Role</h4>
-                    <p className="text-foreground/70">{job.about}</p>
+                    <h4 className="text-accent font-bold uppercase tracking-widest text-sm mb-3">About the Role</h4>
+                    <p className="text-foreground/80 leading-relaxed">{job.about}</p>
+                  </div>
+                  <div className="grid md:grid-cols-2 gap-8">
+                    <div>
+                      <h4 className="text-accent font-bold uppercase tracking-widest text-sm mb-3">Responsibilities</h4>
+                      <ul className="space-y-2">
+                        {job.responsibilities.map((r, i) => (
+                           <li key={i} className="flex items-start gap-3 text-foreground/80 text-sm">
+                             <div className="w-1.5 h-1.5 rounded-none bg-accent shrink-0 mt-1.5" />
+                             {r}
+                           </li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div>
+                      <h4 className="text-accent font-bold uppercase tracking-widest text-sm mb-3">Requirements</h4>
+                      <ul className="space-y-2">
+                        {job.requirements.map((r, i) => (
+                          <li key={i} className="flex items-start gap-3 text-foreground/80 text-sm">
+                             <div className="w-1.5 h-1.5 rounded-none bg-accent shrink-0 mt-1.5" />
+                             {r}
+                           </li>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                   <div>
-                    <h4 className="text-accent font-semibold mb-2">Responsibilities</h4>
-                    <ul className="list-disc list-inside text-foreground/70 space-y-1">
-                      {job.responsibilities.map((r, i) => <li key={i}>{r}</li>)}
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 className="text-accent font-semibold mb-2">Requirements</h4>
-                    <ul className="list-disc list-inside text-foreground/70 space-y-1">
-                      {job.requirements.map((r, i) => <li key={i}>{r}</li>)}
-                    </ul>
-                  </div>
-                  <div>
-                    <h4 className="text-accent font-semibold mb-2">Preferred Skills</h4>
+                    <h4 className="text-accent font-bold uppercase tracking-widest text-sm mb-3">Preferred Skills</h4>
                     <div className="flex flex-wrap gap-2">
                       {job.skills.map((s, i) => (
-                        <Badge key={i} className="bg-primary/20 text-accent border-primary/30">{s}</Badge>
+                        <span key={i} className="bg-primary/10 border border-primary text-foreground px-3 py-1 text-xs font-bold uppercase tracking-wider">{s}</span>
                       ))}
                     </div>
                   </div>
                   <div>
-                    <h4 className="text-accent font-semibold mb-2">Benefits</h4>
-                    <ul className="list-disc list-inside text-foreground/70 space-y-1">
-                      {job.benefits.map((b, i) => <li key={i}>{b}</li>)}
+                    <h4 className="text-accent font-bold uppercase tracking-widest text-sm mb-3">Benefits</h4>
+                    <ul className="grid sm:grid-cols-2 gap-2">
+                      {job.benefits.map((b, i) => (
+                         <li key={i} className="flex items-start gap-3 text-foreground/80 text-sm font-medium">
+                           <div className="w-1.5 h-1.5 rounded-none bg-accent shrink-0 mt-1.5" />
+                           {b}
+                         </li>
+                      ))}
                     </ul>
                   </div>
-                  <Button className="bg-primary hover:bg-primary/80 text-primary-foreground">
-                    Apply Now
-                  </Button>
+                  <div className="pt-4 border-t border-border">
+                     <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-none px-8 py-6 font-bold w-full md:w-auto uppercase tracking-widest">
+                       Apply Now
+                     </Button>
+                  </div>
                 </div>
               )}
             </div>
@@ -295,38 +316,46 @@ const OpenPositions = () => {
 
 // Internships Section
 const Internships = () => (
-  <section className="py-20 md:py-28 relative">
-    <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/10" />
-    <div className="absolute top-0 right-0 w-96 h-96 bg-accent/10 rounded-full blur-3xl" />
-    
-    <div className="container relative z-10 px-4 md:px-6">
-      <div className="grid lg:grid-cols-2 gap-12 items-center">
-        <div>
-          <Badge className="mb-4 bg-primary/20 text-accent border-primary/30">Early Talent</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold text-accent mb-6">Internships & Youth Programs</h2>
-          <p className="text-foreground/70 mb-6 leading-relaxed">
+  <section className="py-24 bg-secondary relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="space-y-8">
+          <div>
+            <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
+              <span className="w-8 h-0.5 bg-accent"></span> Early Talent
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+              Internships & Youth Programs
+            </h2>
+          </div>
+          <p className="text-foreground/80 leading-relaxed font-light text-lg">
             We believe in nurturing the next generation of African talent. Our internship and volunteer programs 
             offer hands-on experience in creative media, technology, community work, and business operations.
           </p>
-          <ul className="space-y-3 mb-8">
-            {["6-month structured internships", "Mentorship from industry professionals", "Real project experience", "Path to full-time employment"].map((item, i) => (
-              <li key={i} className="flex items-center gap-3 text-foreground/80">
-                <div className="w-2 h-2 rounded-full bg-accent" />
-                {item}
-              </li>
-            ))}
-          </ul>
-          <Button className="bg-primary hover:bg-primary/80 text-primary-foreground">
+          <div className="p-6 bg-background border border-border">
+            <ul className="space-y-4">
+              {["6-month structured internships", "Mentorship from industry professionals", "Real project experience", "Path to full-time employment"].map((item, i) => (
+                <li key={i} className="flex items-center gap-3 text-foreground/80 font-medium text-sm">
+                  <div className="w-2 h-2 rounded-none bg-accent shrink-0" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-none px-8 py-6 font-bold border border-primary">
             Apply for Internship
           </Button>
         </div>
-        <div className="relative">
-          <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/10 rounded-3xl blur-2xl" />
+        <div className="relative p-2 bg-background border border-border">
           <img 
             src="https://images.unsplash.com/photo-1529390079861-591f6a7a0c54?w=600&h=400&fit=crop"
             alt="Young professionals collaborating"
-            className="relative rounded-2xl shadow-2xl"
+            className="relative object-cover opacity-90 transition-opacity w-full h-[400px]"
           />
+          <div className="absolute -bottom-6 -left-6 bg-primary border-4 border-background p-6 text-center shadow-lg hidden md:block">
+            <span className="block text-2xl font-bold text-primary-foreground">Future</span>
+            <span className="block text-xs font-bold text-primary-foreground/80 mt-1 uppercase tracking-widest">Leaders</span>
+          </div>
         </div>
       </div>
     </div>
@@ -345,29 +374,33 @@ const Culture = () => {
   ];
 
   return (
-    <section className="py-20 md:py-28 relative bg-secondary/20">
-      <div className="container px-4 md:px-6">
-        <div className="text-center mb-16">
-          <Badge className="mb-4 bg-primary/20 text-accent border-primary/30">Our Culture</Badge>
-          <h2 className="text-3xl md:text-4xl font-bold text-accent">Life at URCHIN'OBC</h2>
-          <p className="text-foreground/60 mt-4 max-w-2xl mx-auto">
+    <section className="py-24 bg-background relative border-b border-border">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="text-center mb-16 max-w-3xl mx-auto">
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
+            Our Culture
+          </span>
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+            Life at URCHIN'OBC
+          </h2>
+          <p className="text-xl text-foreground/80 font-light mt-4 max-w-2xl mx-auto">
             Experience a workplace where creativity thrives, innovation is celebrated, and community impact drives everything we do.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
           {cultureItems.map((item, index) => (
-            <div key={index} className="group relative rounded-2xl overflow-hidden aspect-[4/3]">
+            <div key={index} className="group relative overflow-hidden aspect-[4/3] border border-border bg-secondary">
               <img 
                 src={item.image} 
                 alt={item.title}
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                className="w-full h-full object-cover transition-transform duration-700 opacity-70 group-hover:opacity-100 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
-              <div className="absolute bottom-4 left-4 right-4">
-                <div className="flex items-center gap-2">
+              <div className="absolute inset-0 bg-background/40 group-hover:bg-transparent transition-colors" />
+              <div className="absolute bottom-4 left-4 right-4 bg-background border border-border p-3">
+                <div className="flex items-center gap-3">
                   <item.icon className="w-5 h-5 text-accent" />
-                  <span className="text-accent font-medium">{item.title}</span>
+                  <span className="text-foreground font-bold uppercase tracking-wider text-xs md:text-sm">{item.title}</span>
                 </div>
               </div>
             </div>
@@ -380,24 +413,25 @@ const Culture = () => {
 
 // CTA Section
 const CareersCTA = () => (
-  <section className="py-20 md:py-28 relative overflow-hidden">
-    <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background to-secondary/30" />
-    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-3xl" />
-    
-    <div className="container relative z-10 px-4 md:px-6 text-center">
-      <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-accent mb-6">
-        Ready to build the future with URCHIN'OBC?
-      </h2>
-      <p className="text-foreground/70 text-lg max-w-2xl mx-auto mb-10">
-        Whether you're an experienced professional or just starting your journey, we have opportunities waiting for you.
-      </p>
-      <div className="flex flex-col sm:flex-row gap-4 justify-center">
-        <Button className="bg-primary hover:bg-primary/80 text-primary-foreground px-8 py-6 text-lg">
-          View Open Roles
-        </Button>
-        <Button variant="outline" className="border-accent/30 text-accent hover:bg-accent/10 px-8 py-6 text-lg">
-          Submit General Application
-        </Button>
+  <section className="py-24 bg-secondary relative border-b border-border text-center">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="max-w-4xl mx-auto space-y-8 p-12 border-t-8 border-accent bg-background border-x border-b border-border">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
+          Ready to build the future <br/>
+          <span className="text-accent">with URCHIN'OBC?</span>
+        </h2>
+        <p className="text-xl text-foreground/80 font-light max-w-2xl mx-auto">
+          Whether you're an experienced professional or just starting your journey, we have opportunities waiting for you.
+        </p>
+
+        <div className="pt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-10 py-6 text-lg rounded-none border border-primary">
+            View Open Roles
+          </Button>
+          <Button variant="outline" className="bg-secondary text-foreground hover:bg-accent/10 hover:text-accent border-border font-bold px-10 py-6 text-lg rounded-none">
+             Submit General Application
+          </Button>
+        </div>
       </div>
     </div>
   </section>
@@ -405,8 +439,12 @@ const CareersCTA = () => (
 
 // Main Careers Page
 const Careers = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background font-sans">
       <Navbar />
       <CareersHero />
       <Introduction />
