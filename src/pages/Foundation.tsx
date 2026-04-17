@@ -181,43 +181,43 @@ const AboutFoundation = () => (
 const programs = [
   {
     id: "hidden-gems",
-    title: "Hidden Gems",
-    subtitle: "A stage for movement, rhythm, and expression.",
-    description: "Hidden Gems is where dancers are discovered, trained, and refined into performers. It transforms passion into performance and raw energy into structured artistry.",
+    title: "Urch's Hidden Gem",
+    subtitle: "Dance",
+    description: "Where dancers are discovered, trained, and refined into performers. It transforms passion into performance and raw energy into structured artistry.",
     image: hiddenGemsImage,
     icon: Sparkles
   },
   {
     id: "laroyal",
-    title: "LaRoyal",
-    subtitle: "Where discipline meets athletic greatness.",
-    description: "LaRoyal develops young athletes through structured sports programs including football, basketball, and more—building not just players, but leaders.",
+    title: "Urchin' La Royal",
+    subtitle: "Social Sports School (Rugby, Basketball and Football)",
+    description: "Developing young athletes through structured sports programs—building not just players, but leaders.",
     image: laroyalSportsImage,
     icon: Trophy
   },
   {
-    id: "sidlings",
-    title: "Sidlings",
-    subtitle: "Growing skills from the ground up.",
-    description: "Sidlings introduces youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
+    id: "seedlings",
+    title: "Urch's Seedlings",
+    subtitle: "Agricultural Sector and Research",
+    description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
     image: sidlingsAgricImage,
     icon: Sprout
   },
   {
-    id: "breamtune254",
-    title: "BreamTune254",
-    subtitle: "Where sound becomes identity.",
-    description: "BreamTune254 nurtures musical talent—from recording and production to artist development—giving young creators a voice and a platform.",
+    id: "code-varus",
+    title: "Urch's Code Varus",
+    subtitle: "Technology Innovation and Research",
+    description: "Nurturing technological talent and research—empowering young innovators to build and shape the digital future.",
     image: breamtune254Image,
-    icon: Music
+    icon: Target
   },
   {
-    id: "bramks",
-    title: "Bramks",
-    subtitle: "For the gifted, the creative, the different.",
-    description: "Bramks is a nurturing space for artistic and gifted individuals, helping them refine their abilities and turn creativity into purpose.",
+    id: "bromicks",
+    title: "Bromick's Scholarships",
+    subtitle: "Youth Leadership Program",
+    description: "A dedicated scholarship and leadership program for gifted individuals, helping them refine their abilities and turn potential into purpose.",
     image: bramksArtImage,
-    icon: Brush
+    icon: ShieldCheck
   }
 ];
 
