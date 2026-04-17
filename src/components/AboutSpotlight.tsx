@@ -18,7 +18,7 @@ const AboutSpotlight = () => {
               Our Identity
             </h2>
             <p className="mt-6 text-base text-foreground/80 leading-relaxed">
-              URCHIN'OBC is a talent-driven and technology-focused innovation hub registered as a private limited company by guarantee.
+              URCHIN'OBC is a multidisciplinary creative and innovation ecosystem empowering Africa's next generation of talent through media, arts, technology, and enterprise development.
             </p>
             
             <div className="mt-8 grid grid-cols-2 gap-6">
@@ -27,7 +27,7 @@ const AboutSpotlight = () => {
                 <p className="text-lg font-semibold text-accent">May 2024</p>
               </div>
               <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
-                <span className="text-xs text-foreground/60">Founder</span>
+                <span className="text-xs text-foreground/60">Founder/President</span>
                 <p className="text-lg font-semibold text-accent">Romeo Clement</p>
               </div>
               <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
