@@ -49,7 +49,7 @@ const slides: Slide[] = [
     title: "Foundation Urchin",
     description:
       "The URCHIN'OBC Foundation is the social impact arm of the organization, focused on nurturing talent, empowering youth, and creating access to opportunities through art, technology, and innovation. It operates programs that identify and develop the next generation of creators, leaders, and innovators across Africa.",
-    link: "/foundation-urchin"
+    link: "/foundation"
   },
   {
     id: 5,
