@@ -66,7 +66,7 @@ const HeroSection = () => (
               <span className="w-12 h-0.5 bg-accent"></span>
               Foundation Urchin
             </h2>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
             </h1>
