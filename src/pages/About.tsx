@@ -1,8 +1,10 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Calendar } from "lucide-react";
+import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Calendar, Target, Globe } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+
+// Images
 import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 import aboutHeroImage from "@/assets/Images/AboutUsPage/AboutUsHeroImage.jpg";
 import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
@@ -13,88 +15,91 @@ import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
 
 // Hero Banner Component
 const AboutHero = () => (
-  <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden">
-    {/* Background with warm gradient */}
-    <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary to-background" />
-    <div
-      className="absolute inset-0 bg-cover bg-center opacity-20"
-      style={{ backgroundImage: `url(${aboutHeroImage})` }}
-    />
-    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+  <section className="relative bg-background pt-20">
+    <div className="relative h-[60vh] w-full lg:h-[70vh]">
+      <img 
+        src={aboutHeroImage} 
+        alt="About URCHIN'OBC" 
+        className="w-full h-full object-cover"
+      />
+      {/* Solid dark overlay for perfect readability (no AI-style blurs) */}
+      <div className="absolute inset-0 bg-background/80" />
 
-    {/* Warm glow accents */}
-    <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[100px]" />
-    <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-accent/10 rounded-full blur-[80px]" />
-
-    <div className="container mx-auto px-4 md:px-6 relative z-10 text-center pt-20">
-      <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
-        Who We Are
-      </span>
-      <h1 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-bold text-accent leading-tight">
-        About URCHIN'OBC
-      </h1>
-      <p className="mt-6 max-w-2xl mx-auto text-lg text-foreground/80 leading-relaxed">
-        A creative and innovation-driven ecosystem empowering talent and technology across Kenya and beyond.
-      </p>
+      <div className="absolute inset-0 flex items-center">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="max-w-3xl pt-10">
+            <h2 className="text-xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
+              <span className="w-12 h-0.5 bg-accent"></span>
+              Who We Are
+            </h2>
+            <h1 className="mt-4 text-4xl md:text-5xl lg:text-7xl font-bold text-foreground leading-tight">
+              About <span className="text-accent">URCHIN'OBC.</span>
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg text-foreground/80 leading-relaxed font-light border-l-4 border-primary pl-4">
+              A creative and innovation-driven ecosystem empowering talent and technology across Kenya and beyond.
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 );
 
 // Who We Are Section
 const WhoWeAre = () => (
-  <section className="py-16 md:py-24 bg-background relative overflow-hidden">
-    <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent" />
-
-    <div className="container mx-auto px-4 md:px-6 relative z-10">
-      <div className="grid lg:grid-cols-2 gap-12 items-center">
+  <section className="py-20 bg-background relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="grid lg:grid-cols-2 gap-16 items-center">
         <div>
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
-            Our Identity
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
+            <span className="w-8 h-0.5 bg-accent"></span> Our Identity
           </span>
-          <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent leading-tight">
+          <h2 className="mt-3 text-4xl md:text-5xl font-bold text-foreground leading-tight">
             Who We Are
           </h2>
-          <p className="mt-6 text-base text-foreground/80 leading-relaxed">
+          <p className="mt-6 text-lg text-foreground/80 leading-relaxed font-light">
             URCHIN'OBC is a talent-driven and technology-focused innovation hub registered as a private limited company by guarantee.
           </p>
 
-          <div className="mt-8 grid grid-cols-2 gap-6">
-            <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
-              <span className="text-xs text-foreground/60">Founded</span>
-              <p className="text-lg font-semibold text-accent">May 2024</p>
+          <div className="mt-10 grid grid-cols-2 gap-4">
+            <div className="p-5 bg-secondary border border-border">
+              <span className="text-xs text-foreground/60 uppercase tracking-widest block mb-1">Founded</span>
+              <p className="text-lg font-bold text-accent">May 2024</p>
             </div>
-            <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
-              <span className="text-xs text-foreground/60">Founder</span>
-              <p className="text-lg font-semibold text-accent">Romeo Clement</p>
+            <div className="p-5 bg-secondary border border-border">
+              <span className="text-xs text-foreground/60 uppercase tracking-widest block mb-1">Founder / President</span>
+              <p className="text-lg font-bold text-accent">Romeo Clement</p>
             </div>
-            <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
-              <span className="text-xs text-foreground/60">CEO</span>
-              <p className="text-lg font-semibold text-accent">Faith Beatrice</p>
+            <div className="p-5 bg-secondary border border-border">
+              <span className="text-xs text-foreground/60 uppercase tracking-widest block mb-1">CEO</span>
+              <p className="text-lg font-bold text-accent">Faith Beatrice</p>
             </div>
-            <div className="p-4 rounded-lg bg-secondary/50 border border-border/30">
-              <span className="text-xs text-foreground/60">Headquarters</span>
-              <p className="text-lg font-semibold text-accent">Nairobi, Kenya</p>
+            <div className="p-5 bg-secondary border border-border">
+              <span className="text-xs text-foreground/60 uppercase tracking-widest block mb-1">Headquarters</span>
+              <p className="text-lg font-bold text-accent">Nairobi, Kenya</p>
             </div>
           </div>
 
-          <div className="mt-8 p-6 rounded-lg bg-gradient-to-r from-primary/10 to-transparent border-primary">
-            <p className="text-sm text-foreground/60 mb-2">Operating Sectors</p>
-            <p className="text-foreground/80">
+          <div className="mt-8 p-6 bg-primary border border-accent">
+            <p className="text-sm text-primary-foreground/60 uppercase tracking-widest block mb-2 font-bold">Operating Sectors</p>
+            <p className="text-primary-foreground leading-relaxed">
               Education, Capacity Building, Creative Economy, Empowerment, Community-Based Projects, Technological Incubations, Innovation & Research.
             </p>
           </div>
         </div>
 
         <div className="relative">
-          <div className="aspect-[4/3] rounded-xl overflow-hidden">
+          <div className="relative p-2 bg-secondary border border-border">
             <img
               src={aboutImage}
               alt="Team collaboration"
-              className="w-full h-full object-cover"
+              className="w-full h-auto object-cover opacity-90 transition-opacity"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+            <div className="absolute -bottom-6 -left-6 bg-background border border-accent p-6 text-center shadow-xl hidden md:block">
+              <span className="block text-4xl font-bold text-accent">2024</span>
+              <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Established</span>
+            </div>
           </div>
-
         </div>
       </div>
     </div>
@@ -104,7 +109,7 @@ const WhoWeAre = () => (
 // Subsidiaries Section
 const subsidiaries = [
   {
-    name: "The Bream Records",
+    name: "Darkling Franchise",
     category: "Music Label",
     description: "A premier music label nurturing African musical talent and producing world-class sounds.",
     image: slide1
@@ -128,7 +133,7 @@ const subsidiaries = [
     image: slide4
   },
   {
-    name: "Sarabi",
+    name: "Shades of URCHIN",
     category: "Innovation & Technology",
     description: "Pioneering technological solutions and digital innovation for the modern era.",
     image: slide5
@@ -136,41 +141,38 @@ const subsidiaries = [
 ];
 
 const Subsidiaries = () => (
-  <section className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
-    <div className="absolute inset-0 bg-gradient-to-b from-background via-transparent to-background opacity-50" />
-
-    <div className="container mx-auto px-4 md:px-6 relative z-10">
-      <div className="text-center mb-12">
-        <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+  <section className="py-24 bg-background relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="text-center mb-16 max-w-3xl mx-auto">
+        <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
           Our Companies
         </span>
-        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground">
           Our Subsidiaries
         </h2>
       </div>
 
-      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {subsidiaries.map((sub, index) => (
           <div
             key={sub.name}
-            className="group relative rounded-xl overflow-hidden bg-background border border-border/30 hover:border-primary/50 transition-all duration-500"
+            className="group bg-secondary border border-border flex flex-col h-full hover:border-accent transition-colors"
           >
-            <div className="aspect-[4/3] overflow-hidden">
+            <div className="relative h-56 overflow-hidden bg-background">
               <img
                 src={sub.image}
                 alt={sub.name}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
-            </div>
-            <div className="absolute bottom-0 left-0 right-0 p-5">
-              <span className="text-xs font-medium uppercase tracking-wider text-primary-foreground/80">
+              <div className="absolute top-4 left-4 bg-background border border-border px-3 py-1 text-xs font-bold text-accent uppercase">
                 {sub.category}
-              </span>
-              <h3 className="mt-1 text-lg font-bold text-accent">{sub.name}</h3>
-              <p className="mt-2 text-sm text-foreground/70 line-clamp-2">{sub.description}</p>
+              </div>
             </div>
-            <div className="absolute inset-0 border-2 border-transparent group-hover:border-primary/30 rounded-xl transition-all duration-500" />
+            <div className="p-8 flex flex-col flex-1">
+              <h3 className="mt-1 text-2xl font-bold text-accent mb-2">{sub.name}</h3>
+              <div className="w-12 h-0.5 bg-border mb-4 group-hover:bg-accent transition-colors" />
+              <p className="text-foreground/70 text-sm leading-relaxed">{sub.description}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -180,29 +182,31 @@ const Subsidiaries = () => (
 
 // Mission & Vision Section
 const MissionVision = () => (
-  <section className="py-16 md:py-24 bg-background relative overflow-hidden">
-    <div className="container mx-auto px-4 md:px-6 relative z-10">
+  <section className="py-24 bg-secondary relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
       <div className="grid md:grid-cols-2 gap-8">
-        <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
-          <div className="absolute -top-20 -right-20 w-40 h-40 bg-primary/20 rounded-full blur-[60px] group-hover:bg-primary/30 transition-colors duration-500" />
-
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+        <div className="bg-background p-10 border-t-4 border-accent border-l border-r border-b border-border hover:border-primary/50 transition-colors group">
+          <div className="w-16 h-16 bg-secondary flex items-center justify-center mb-6 text-accent">
+            <Target className="w-8 h-8" />
+          </div>
+          <span className="text-sm font-bold uppercase tracking-widest text-foreground/60 mb-2 block">
             Our Purpose
           </span>
-          <h3 className="mt-3 text-2xl md:text-3xl font-bold text-accent">Mission</h3>
-          <p className="mt-4 text-foreground/80 leading-relaxed">
+          <h3 className="text-3xl font-bold text-foreground mb-4">Mission</h3>
+          <p className="text-foreground/80 leading-relaxed font-light text-lg">
             To support creatives and innovation through education, innovation and community-driven projects that create long-lasting change.
           </p>
         </div>
 
-        <div className="p-8 md:p-10 rounded-2xl bg-secondary/50 border border-border/30 relative overflow-hidden group hover:border-primary/50 transition-all duration-500">
-          <div className="absolute -top-20 -right-20 w-40 h-40 bg-accent/20 rounded-full blur-[60px] group-hover:bg-accent/30 transition-colors duration-500" />
-
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+        <div className="bg-primary p-10 border-t-4 border-accent border-l border-r border-b border-primary hover:border-border transition-colors group">
+          <div className="w-16 h-16 bg-background/20 flex items-center justify-center mb-6 text-primary-foreground">
+            <Globe className="w-8 h-8" />
+          </div>
+          <span className="text-sm font-bold uppercase tracking-widest text-primary-foreground/60 mb-2 block">
             Our Dream
           </span>
-          <h3 className="mt-3 text-2xl md:text-3xl font-bold text-accent">Vision</h3>
-          <p className="mt-4 text-foreground/80 leading-relaxed">
+          <h3 className="text-3xl font-bold text-primary-foreground mb-4">Vision</h3>
+          <p className="text-primary-foreground/90 leading-relaxed font-light text-lg">
             To create a world where every talent has a platform, every idea has a chance.
           </p>
         </div>
@@ -223,13 +227,13 @@ const coreValues = [
 ];
 
 const CoreValues = () => (
-  <section className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
-    <div className="container mx-auto px-4 md:px-6 relative z-10">
-      <div className="text-center mb-12">
-        <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+  <section className="py-24 bg-background relative border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="text-center mb-16 max-w-3xl mx-auto">
+        <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
           What Guides Us
         </span>
-        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground">
           Core Values
         </h2>
       </div>
@@ -238,13 +242,13 @@ const CoreValues = () => (
         {coreValues.map((value, index) => (
           <div
             key={value.name}
-            className="p-6 rounded-xl bg-background border border-border/30 hover:border-primary/50 transition-all duration-300 group"
+            className="p-8 bg-secondary border border-border group hover:border-accent transition-colors block"
           >
-            <div className="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-4 group-hover:bg-primary/30 transition-colors duration-300">
-              <value.icon className="w-6 h-6 text-accent" />
+            <div className="w-14 h-14 bg-background flex items-center justify-center mb-6 border border-border">
+              <value.icon className="w-6 h-6 text-accent group-hover:scale-110 transition-transform" />
             </div>
-            <h3 className="text-lg font-semibold text-accent">{value.name}</h3>
-            <p className="mt-2 text-sm text-foreground/70">{value.description}</p>
+            <h3 className="text-xl font-bold text-accent mb-2">{value.name}</h3>
+            <p className="text-sm text-foreground/70 leading-relaxed">{value.description}</p>
           </div>
         ))}
       </div>
@@ -299,15 +303,16 @@ const ImpactStats = () => {
   }, [hasAnimated]);
 
   return (
-    <section ref={sectionRef} className="py-12 md:py-16 bg-background relative">
+    <section ref={sectionRef} className="py-16 bg-primary border-b border-border">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
           {impactStats.map((stat, index) => (
-            <div key={stat.label} className="text-center p-6 rounded-xl bg-secondary/30 border border-border/30">
-              <span className="text-3xl md:text-4xl font-bold text-accent">
+            <div key={stat.label} className="text-center p-8 bg-background/5 border border-primary-foreground/10">
+              <span className="text-4xl md:text-5xl font-bold text-primary-foreground">
                 {counts[index]}{stat.suffix}
               </span>
-              <p className="mt-2 text-sm text-foreground/70">{stat.label}</p>
+              <div className="w-8 h-1 bg-accent mx-auto mt-4 mb-3" />
+              <p className="text-sm text-primary-foreground/80 font-bold uppercase tracking-wider">{stat.label}</p>
             </div>
           ))}
         </div>
@@ -325,48 +330,34 @@ const timeline = [
 ];
 
 const BrandJourney = () => (
-  <section className="py-16 md:py-24 bg-secondary/30 relative overflow-hidden">
+  <section className="py-24 bg-background relative border-b border-border">
     <div className="container mx-auto px-4 md:px-6 relative z-10">
-      <div className="text-center mb-12">
-        <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+      <div className="text-center mb-16 max-w-3xl mx-auto">
+        <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
           Our Journey
         </span>
-        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground">
           Our Story
         </h2>
       </div>
 
-      <div className="relative">
-        {/* Timeline line */}
-        <div className="absolute left-4 top-0 bottom-0 w-px bg-border/40 md:hidden" />
-        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-border/50 hidden md:block" />
-
-        <div className="space-y-10 md:space-y-0">
+      <div className="max-w-4xl mx-auto relative border-l-2 border-border ml-4 md:ml-auto">
+        <div className="space-y-12">
           {timeline.map((item, index) => (
-            <div
-              key={index}
-              className={`relative pl-10 md:pl-0 md:flex items-center gap-8 ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
-            >
-              {/* Mobile dot to mirror desktop timeline */}
-              <div className="absolute left-2 top-7 w-4 h-4 rounded-full bg-primary border-4 border-background md:hidden" />
+            <div key={index} className="relative pl-8 md:pl-0 md:flex items-center gap-12 group">
+              {/* Timeline Dot */}
+              <div className="absolute left-[-9px] md:left-1/2 md:-translate-x-1/2 w-4 h-4 rounded-full bg-accent border-4 border-background" />
 
-              <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:text-right md:pr-12' : 'md:text-left md:pl-12'}`}>
-                <div className="p-6 rounded-xl bg-background border border-border/30 hover:border-primary/50 transition-all duration-300 inline-block">
-                  <div className="flex items-center gap-3 mb-2">
-                    <Calendar className="w-4 h-4 text-primary-foreground/80" />
-                    <span className="text-sm font-medium text-primary-foreground/80">{item.year}</span>
+              <div className={`md:w-1/2 ${index % 2 === 0 ? 'md:text-right md:pr-12' : 'md:text-left md:pl-12 md:ml-auto'}`}>
+                <div className="p-8 bg-secondary border border-border group-hover:border-accent transition-colors block">
+                  <div className={`flex items-center gap-3 mb-4 ${index % 2 === 0 ? 'md:justify-end' : ''}`}>
+                    <Calendar className="w-5 h-5 text-accent" />
+                    <span className="text-xl font-bold text-foreground">{item.year}</span>
                   </div>
-                  <h3 className="text-lg font-semibold text-accent">{item.title}</h3>
-                  <p className="mt-2 text-sm text-foreground/70">{item.description}</p>
+                  <h3 className="text-2xl font-bold text-accent mb-2">{item.title}</h3>
+                  <p className="text-foreground/70 text-sm leading-relaxed">{item.description}</p>
                 </div>
               </div>
-
-              {/* Center dot */}
-              <div className="hidden md:flex items-center justify-center">
-                <div className="w-4 h-4 rounded-full bg-primary border-4 border-background" />
-              </div>
-
-              <div className="md:w-1/2" />
             </div>
           ))}
         </div>
@@ -379,12 +370,12 @@ const BrandJourney = () => (
 const leaders = [
   {
     name: "Romeo Clement",
-    role: "Founder",
+    role: "Founder / President",
     bio: "Visionary entrepreneur dedicated to empowering African talent and driving innovation across the continent.",
     image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80"
   },
   {
-    name: "Faith Beatrice ",
+    name: "Faith Beatrice",
     role: "CEO",
     bio: "Strategic leader with expertise in technology, creative industries, and community development.",
     image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop"
@@ -392,13 +383,13 @@ const leaders = [
 ];
 
 const Leadership = () => (
-  <section className="py-16 md:py-24 bg-background relative overflow-hidden">
+  <section className="py-24 bg-secondary relative border-b border-border">
     <div className="container mx-auto px-4 md:px-6 relative z-10">
-      <div className="text-center mb-12">
-        <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
+      <div className="text-center mb-16 max-w-3xl mx-auto">
+        <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block">
           Meet Our Team
         </span>
-        <h2 className="mt-3 text-3xl md:text-4xl font-bold text-accent">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground">
           Leadership
         </h2>
       </div>
@@ -407,18 +398,20 @@ const Leadership = () => (
         {leaders.map((leader) => (
           <div
             key={leader.name}
-            className="flex flex-col items-center p-8 rounded-2xl bg-secondary/30 border border-border/30 hover:border-primary/50 transition-all duration-500 group"
+            className="flex flex-col md:flex-row items-center p-8 bg-background border border-border hover:border-accent transition-colors group"
           >
-            <div className="relative w-32 h-32 rounded-full overflow-hidden mb-6">
+            <div className="w-32 h-32 md:w-40 md:h-40 rounded-none overflow-hidden flex-shrink-0 border border-border">
               <img
                 src={leader.image}
                 alt={leader.name}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                className="w-full h-full object-cover grayscale opacity-80 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
               />
             </div>
-            <h3 className="text-xl font-bold text-accent">{leader.name}</h3>
-            <span className="text-sm text-primary-foreground/80 mt-1">{leader.role}</span>
-            <p className="mt-4 text-center text-foreground/70 text-sm">{leader.bio}</p>
+            <div className="mt-6 md:mt-0 md:ml-8 text-center md:text-left">
+              <h3 className="text-2xl font-bold text-accent">{leader.name}</h3>
+              <span className="text-sm font-bold text-foreground/60 uppercase tracking-widest block mt-1 mb-4">{leader.role}</span>
+              <p className="text-foreground/70 text-sm leading-relaxed">{leader.bio}</p>
+            </div>
           </div>
         ))}
       </div>
@@ -428,26 +421,25 @@ const Leadership = () => (
 
 // CTA Section
 const CallToAction = () => (
-  <section className="py-16 md:py-24 bg-gradient-to-br from-primary/20 via-secondary to-primary/10 relative overflow-hidden">
-    <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1920&h=600&fit=crop')] bg-cover bg-center opacity-10" />
-    <div className="absolute inset-0 bg-gradient-to-r from-background via-transparent to-background" />
+  <section className="py-24 bg-background relative border-b border-border text-center">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="max-w-4xl mx-auto space-y-8 p-12 border-t-8 border-accent bg-secondary border-x border-b border-border">
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
+          Join our mission to empower <br/>
+          <span className="text-accent">talent and innovation</span>
+        </h2>
+        <p className="text-xl text-foreground/80 font-light max-w-2xl mx-auto">
+          Be part of a movement that's transforming lives and building the future of Africa.
+        </p>
 
-    <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
-      <h2 className="text-3xl md:text-4xl font-bold text-accent">
-        Join our mission to empower talent and innovation
-      </h2>
-      <p className="mt-4 max-w-2xl mx-auto text-foreground/80">
-        Be part of a movement that's transforming lives and building the future of Africa.
-      </p>
-
-      <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-        <Button className="group bg-primary hover:bg-primary/80 text-primary-foreground px-8 py-6 text-base">
-          Partner With Us
-          <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-        </Button>
-        <Button variant="outline" className="border-accent/50 text-accent hover:bg-accent/10 px-8 py-6 text-base">
-          Explore Our Programs
-        </Button>
+        <div className="pt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-10 py-6 text-lg rounded-none border border-primary">
+            Partner With Us
+          </Button>
+          <Button variant="outline" className="bg-background text-foreground hover:bg-accent/10 hover:text-accent border-border font-bold px-10 py-6 text-lg rounded-none">
+             Explore Our Programs
+          </Button>
+        </div>
       </div>
     </div>
   </section>
@@ -460,7 +452,7 @@ const About = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background font-sans">
       <Navbar />
       <AboutHero />
       <WhoWeAre />
