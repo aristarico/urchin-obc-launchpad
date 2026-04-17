@@ -1,4 +1,7 @@
 import { ArrowRight } from "lucide-react";
+import talentProgramImage from "@/assets/Images/HomePage/LatestNews/TalentProgram.png";
+import innovationHubImage from "@/assets/Images/HomePage/LatestNews/InnovationHub.png";
+import communityImpactImage from "@/assets/Images/HomePage/LatestNews/CommunityImpact.png";
 
 interface Article {
   id: number;
@@ -14,7 +17,7 @@ const articles: Article[] = [
     id: 1,
     title: "URCHIN'OBC Launches New Talent Program",
     excerpt: "A comprehensive initiative aimed at discovering and nurturing emerging talents across Kenya.",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+    image: talentProgramImage,
     date: "Feb 5, 2026",
     category: "Announcements",
   },
@@ -22,7 +25,7 @@ const articles: Article[] = [
     id: 2,
     title: "Innovation Hub Partners with Tech Giants",
     excerpt: "Strategic partnerships to accelerate technological innovation and startup incubation.",
-    image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+    image: innovationHubImage,
     date: "Mar 2, 2026",
     category: "Partnerships",
   },
@@ -30,7 +33,7 @@ const articles: Article[] = [
     id: 3,
     title: "Community Impact Report 2026",
     excerpt: "Reflecting on a year of meaningful contributions to communities across East Africa.",
-    image: "https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=600&h=400&fit=crop",
+    image: communityImpactImage,
     date: "Apr 5, 2026",
     category: "Reports",
   },
@@ -38,66 +41,72 @@ const articles: Article[] = [
 
 const LatestNews = () => {
   return (
-    <section className="relative pt-12 md:pt-16 pb-24 md:pb-32 bg-secondary overflow-hidden">
-      {/* Background accents */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
-      
+    <section className="py-24 bg-background border-b border-border relative">
       <div className="container mx-auto px-4 md:px-6 relative z-10">
-        <div className="mb-12 text-center">
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
-            Stay Updated
-          </span>
-          <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-accent">
-            Latest News & Blogs
-          </h2>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+          <div className="max-w-2xl">
+            <span className="text-sm font-bold uppercase tracking-widest text-accent flex items-center gap-2 mb-3">
+               <span className="w-8 h-0.5 bg-accent"></span> Stay Updated
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+              Latest News & Blogs
+            </h2>
+          </div>
+          <div className="hidden md:block">
+            <a href="/blog" className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-accent hover:text-accent/80 transition-colors cursor-pointer group">
+              View All Blogs 
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </a>
+          </div>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-6 md:gap-8">
+        <div className="grid md:grid-cols-3 gap-8">
           {articles.map((article) => (
             <article
               key={article.id}
-              className="group relative bg-background/50 rounded-xl overflow-hidden border border-border/30 hover:border-accent/30 transition-all duration-500"
+              className="group relative bg-secondary border border-border flex flex-col hover:border-accent transition-colors duration-300"
             >
               {/* Image */}
-              <div className="aspect-[16/10] overflow-hidden">
+              <div className="relative aspect-[16/10] overflow-hidden bg-background">
                 <img
                   src={article.image}
                   alt={article.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover transition-transform duration-700 opacity-80 group-hover:opacity-100 group-hover:scale-105"
                 />
-                <div className="absolute top-0 inset-x-0 h-1/2 bg-gradient-to-b from-background/30 to-transparent" />
+                <div className="absolute top-4 left-4 bg-background border border-border px-3 py-1">
+                  <span className="text-xs font-bold uppercase tracking-widest text-accent">
+                    {article.category}
+                  </span>
+                </div>
               </div>
               
               {/* Content */}
-              <div className="p-6">
-                <div className="flex items-center gap-3 mb-4">
-                  <span className="text-xs uppercase tracking-wider text-accent/80">{article.category}</span>
-                  <span className="w-1 h-1 rounded-full bg-foreground/30" />
-                  <span className="text-xs text-foreground/50">{article.date}</span>
+              <div className="p-8 flex flex-col flex-1">
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-foreground/50 mb-4">
+                  {article.date}
                 </div>
                 
-                <h3 className="text-xl font-semibold text-accent group-hover:text-primary-foreground transition-colors duration-300 mb-3 line-clamp-2">
+                <h3 className="text-xl font-bold text-accent mb-4 line-clamp-2 group-hover:text-primary-foreground transition-colors duration-300">
                   {article.title}
                 </h3>
                 
-                <p className="text-foreground/70 text-sm leading-relaxed line-clamp-2 mb-4">
+                <p className="text-foreground/70 text-sm leading-relaxed line-clamp-3 mb-6 flex-1">
                   {article.excerpt}
                 </p>
                 
-                <a href="#" className="inline-flex items-center gap-2 text-sm text-accent hover:text-primary-foreground transition-colors duration-300 group/link">
-                  Read More
-                  <ArrowRight className="w-3 h-3 group-hover/link:translate-x-1 transition-transform" />
-                </a>
+                <div className="pt-4 border-t border-border mt-auto">
+                  <a href="#" className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-accent hover:text-primary-foreground transition-colors duration-300 group/link">
+                    Read More
+                    <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />
+                  </a>
+                </div>
               </div>
-              
-              {/* Hover glow */}
-              <div className="absolute inset-0 bg-gradient-to-t from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
             </article>
           ))}
         </div>
         
-        <div className="mt-12 flex justify-center">
-          <a href="#" className="group flex items-center gap-2 text-accent hover:text-primary-foreground transition-colors duration-300">
+        <div className="mt-12 flex justify-center md:hidden">
+          <a href="/blog" className="group flex items-center gap-2 text-accent text-sm font-bold uppercase tracking-widest hover:text-primary-foreground transition-colors duration-300">
             View All Blogs
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </a>

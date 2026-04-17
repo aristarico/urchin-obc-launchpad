@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { Button } from "@/components/ui/button";
 import { ArrowRight, Users, Lightbulb, Palette, Heart, Award, Network, TrendingUp, DollarSign, BookOpen, Target } from "lucide-react";
 import heroBackground from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
 import talentDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/TalentDevelopmentImage.jpg";

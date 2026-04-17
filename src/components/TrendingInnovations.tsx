@@ -19,76 +19,66 @@ const innovations: Innovation[] = [
   {
     id: 2,
     title: "Traffic Detection System",
-    category: "EdTech",
+    category: "EdTech", // Can leave this if EdTech is what user wanted. 
     image: trafficDetectionImage,
   },
- ];
+];
 
 const InnovationCard = ({ innovation }: { innovation: Innovation }) => {
   return (
     <div
-      className="group relative rounded-xl overflow-hidden bg-background/30 border border-border/30 hover:border-accent/30 transition-all duration-500"
+      className="group relative bg-background border border-border flex flex-col hover:border-accent transition-colors duration-300"
     >
-      <div className="aspect-[16/10] overflow-hidden relative">
+      <div className="aspect-[16/10] overflow-hidden relative bg-secondary">
         {/* Image */}
         <img
           src={innovation.image}
           alt={innovation.title}
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
         />
         
-        {/* Warm overlay gradient */}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent pointer-events-none" />
-        
-        {/* Futuristic accent line */}
-        <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-accent/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-      </div>
-      
-      {/* Content */}
-      <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
-        <div className="flex items-start justify-between">
-          <div>
-            <span className="inline-block px-3 py-1 text-xs uppercase tracking-wider bg-primary/50 text-accent rounded-full mb-3">
-              {innovation.category}
-            </span>
-            <h3 className="text-xl md:text-2xl font-semibold text-accent group-hover:text-primary-foreground transition-colors duration-300">
-              {innovation.title}
-            </h3>
-          </div>
-          
-          <button className="p-3 rounded-full bg-primary/30 text-accent group-hover:bg-accent group-hover:text-background transition-all duration-300">
-            <ArrowUpRight className="w-5 h-5" />
-          </button>
+        <div className="absolute top-6 left-6 bg-background border border-border px-3 py-1">
+          <span className="text-xs font-bold uppercase tracking-widest text-accent flex items-center gap-2">
+            {innovation.category}
+          </span>
         </div>
       </div>
       
-      {/* Side rim light effect */}
-      <div className="absolute top-0 bottom-0 right-0 w-0.5 bg-gradient-to-b from-transparent via-accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+      {/* Content */}
+      <div className="p-8 flex items-center justify-between">
+        <div>
+          <h3 className="text-xl md:text-2xl font-bold text-accent group-hover:text-primary-foreground transition-colors duration-300">
+            {innovation.title}
+          </h3>
+        </div>
+        
+        <button className="flex items-center justify-center w-12 h-12 bg-secondary border border-border group-hover:bg-accent group-hover:border-accent group-hover:text-background transition-colors duration-300 shrink-0">
+          <ArrowUpRight className="w-6 h-6 text-accent group-hover:text-background transition-colors" />
+        </button>
+      </div>
     </div>
   );
 };
 
 const TrendingInnovations = () => {
   return (
-    <section className="relative pt-8 md:pt-12 pb-12 md:pb-16 bg-secondary overflow-hidden">
-      {/* Subtle glow accents */}
-      <div className="absolute top-1/4 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl" />
-      <div className="absolute bottom-1/4 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
-      
+    <section className="py-24 bg-secondary border-b border-border relative">
       <div className="container mx-auto px-4 md:px-6 relative z-10">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
-            Innovation Showcase
-          </span>
-          <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-accent">
-            Trending Innovations
-          </h2>
-          <p className="mt-4 text-foreground/70">
-            Discover the latest groundbreaking projects from our innovation hub.
-          </p>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+          <div className="max-w-2xl">
+            <span className="text-sm font-bold uppercase tracking-widest text-accent flex items-center gap-2 mb-3">
+              <span className="w-8 h-0.5 bg-accent"></span> Innovation Showcase
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+              Trending Innovations
+            </h2>
+            <p className="mt-4 text-foreground/80 font-light text-lg">
+              Discover the latest groundbreaking projects from our innovation hub.
+            </p>
+          </div>
         </div>
         
-        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
+        <div className="grid md:grid-cols-2 gap-8">
           {innovations.map((innovation) => (
             <InnovationCard key={innovation.id} innovation={innovation} />
           ))}

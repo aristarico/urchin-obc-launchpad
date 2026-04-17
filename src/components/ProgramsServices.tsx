@@ -4,6 +4,7 @@ import creativeMediaServicesImage from "@/assets/Images/HomePage/ProgramsService
 import brandingAdvertisingImage from "@/assets/Images/HomePage/ProgramsServicesSection/BrandingandAdvertisisngImage.jpg";
 import communityDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/CommunityDevelopmentImage.jpg";
 import researchTechIncubationImage from "@/assets/Images/HomePage/ProgramsServicesSection/ResearchandTechIncubationImage.jpg";
+import { ArrowRight } from "lucide-react";
 
 interface Service {
   title: string;
@@ -18,17 +19,17 @@ const services: Service[] = [
     image: talentDevelopmentImage,
   },
   {
-    title: "Innovation & Technology Hub",
+    title: "Innovation & Tech Hub",
     description: "Providing resources and support for tech innovations and digital transformation.",
     image: innovationTechnologyHubImage,
   },
   {
-    title: "Creative Media Services",
+    title: "Creative Media",
     description: "Professional video production, photography, and multimedia content creation.",
     image: creativeMediaServicesImage,
   },
   {
-    title: "Branding & Advertising",
+    title: "Branding",
     description: "Strategic brand development, marketing campaigns, and social media management.",
     image: brandingAdvertisingImage,
   },
@@ -38,7 +39,7 @@ const services: Service[] = [
     image: communityDevelopmentImage,
   },
   {
-    title: "Research & Tech Incubation",
+    title: "Research & Incubation",
     description: "Supporting research projects and incubating technology-driven startups.",
     image: researchTechIncubationImage,
   },
@@ -46,54 +47,50 @@ const services: Service[] = [
 
 const ProgramsServices = () => {
   return (
-    <section className="relative pt-12 md:pt-16 pb-24 md:pb-32 bg-secondary overflow-hidden">
-      {/* Background accents */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent/5 rounded-full blur-3xl" />
-      
-      <div className="container mx-auto px-4 md:px-6 relative z-10">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-sm font-medium uppercase tracking-widest text-primary-foreground/80">
-            What We Offer
-          </span>
-          <h2 className="mt-4 text-3xl md:text-4xl lg:text-5xl font-bold text-accent">
-            Programs & Services
-          </h2>
-          <p className="mt-4 text-foreground/70">
-            Comprehensive solutions designed to empower talents, drive innovation, and build sustainable communities.
-          </p>
+    <section className="py-24 bg-background border-b border-border">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
+          <div className="max-w-2xl">
+            <span className="text-sm font-bold uppercase tracking-widest text-accent flex items-center gap-2 mb-3">
+              <span className="w-8 h-0.5 bg-accent"></span> What We Offer
+            </span>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground">
+              Programs & Services
+            </h2>
+          </div>
+          <div className="hidden md:block">
+            <button className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-accent hover:text-accent/80 transition-colors cursor-pointer group">
+              Explore All 
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </button>
+          </div>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div
               key={service.title}
-              className="group relative rounded-xl overflow-hidden bg-background/50 border border-border/30 hover:border-accent/30 transition-all duration-500 hover:shadow-[0_0_40px_rgba(193,170,144,0.1)]"
-              style={{ animationDelay: `${index * 100}ms` }}
+              className="group bg-secondary border border-border flex flex-col hover:border-accent transition-colors duration-300"
             >
-              {/* Image */}
-              <div className="aspect-[3/2] overflow-hidden">
+              <div className="relative aspect-[3/2] overflow-hidden bg-background">
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-700 opacity-80 group-hover:opacity-100 group-hover:scale-105"
                 />
-                {/* Warm overlay on hover */}
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+                <div className="absolute top-4 left-4 bg-background border border-border px-3 py-1">
+                   <span className="text-xs font-bold uppercase tracking-widest text-accent">Service</span>
+                </div>
               </div>
               
-              {/* Content */}
-              <div className="relative z-10 p-6 -mt-16">
-                <h3 className="text-xl font-semibold text-accent mb-3 group-hover:text-primary-foreground transition-colors duration-300">
+              <div className="p-8 flex flex-col flex-1">
+                <h3 className="text-2xl font-bold text-accent mb-3">
                   {service.title}
                 </h3>
-                
-                <p className="text-foreground/70 leading-relaxed text-sm">
+                <div className="w-12 h-1 bg-border mb-4 group-hover:bg-accent transition-colors" />
+                <p className="text-foreground/70 leading-relaxed font-light text-sm">
                   {service.description}
                 </p>
-                
-                {/* Bottom accent line */}
-                <div className="absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-accent/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
             </div>
           ))}
