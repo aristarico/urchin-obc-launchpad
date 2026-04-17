@@ -82,7 +82,7 @@ const HeroSection = () => (
 
 // 2. Core Values Banner
 const CoreValuesBanner = () => (
-  <section className="relative z-30 -mt-24 lg:-mt-32 mb-12">
+  <section className="relative z-30 mt-8 lg:mt-12 mb-12">
     <div className="container mx-auto px-4 md:px-6">
       <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-2xl">
         <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
