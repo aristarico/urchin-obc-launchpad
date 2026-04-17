@@ -18,11 +18,11 @@ const navItems = [
 ];
 
 const businessSubLinks = [
-  "Foundation Urchin",
-  "The Light Bender Studios",
-  "The Bream Records",
-  "South - West Hive",
-  "SARABI",
+  { label: "Foundation Urchin", href: "/foundation-urchin" },
+  { label: "The Light Bender Studios", href: "#" },
+  { label: "The Bream Records", href: "#" },
+  { label: "South - West Hive", href: "#" },
+  { label: "SARABI", href: "#" },
 ];
 
 const joinUsSubLinks = [
@@ -64,10 +64,10 @@ const Navbar = () => {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
-                        <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
-                          <a href="#" className="w-full text-foreground/80 hover:text-accent">
-                            {subItem}
-                          </a>
+                        <DropdownMenuItem key={subItem.label} className="cursor-pointer hover:bg-accent/20">
+                          <Link to={subItem.href} className="w-full text-foreground/80 hover:text-accent">
+                            {subItem.label}
+                          </Link>
                         </DropdownMenuItem>
                       ))}
                     </DropdownMenuContent>
@@ -148,15 +148,15 @@ const Navbar = () => {
                 {isBusinessExpanded && (
                   <div className="flex flex-col items-center mt-3 space-y-3">
                     {businessSubLinks.map((subItem, subIndex) => (
-                      <a
-                        key={subItem}
-                        href="#"
+                      <Link
+                        key={subItem.label}
+                        to={subItem.href}
                         className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
                         style={{ transitionDelay: `${subIndex * 30}ms` }}
                         onClick={() => setIsMenuOpen(false)}
                       >
-                        {subItem}
-                      </a>
+                        {subItem.label}
+                      </Link>
                     ))}
                   </div>
                 )}
