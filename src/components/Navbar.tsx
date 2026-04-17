@@ -18,11 +18,11 @@ const navItems = [
 ];
 
 const businessSubLinks = [
-  "Foundation Urchin",
-  "The Light Bender Studios",
-  "The Bream Records",
-  "South - West Hive",
-  "SARABI",
+  { label: "Foundation Urchin", href: "/foundation-urchin" },
+  { label: "The Light Bender Studios", href: "#" },
+  { label: "The Bream Records", href: "#" },
+  { label: "South - West Hive", href: "#" },
+  { label: "SARABI", href: "#" },
 ];
 
 const joinUsSubLinks = [
