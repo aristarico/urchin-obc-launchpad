@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { 
   ArrowRight, ShieldCheck, Sparkles, 
-  Trophy, Music, Brush, Sprout, Heart, Target, Globe, BookOpen, HandHeart
+  Trophy, Music, Brush, Sprout, Heart, Target, Globe, BookOpen, HandHeart, CheckCircle2
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
