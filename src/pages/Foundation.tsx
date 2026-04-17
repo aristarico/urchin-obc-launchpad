@@ -23,6 +23,7 @@ import laroyalSportsImage from "@/assets/Images/FoundationPage/laroyal_sports.pn
 import sidlingsAgricImage from "@/assets/Images/FoundationPage/sidlings_agric.png";
 import breamtune254Image from "@/assets/Images/FoundationPage/breamtune254.png";
 import bramksArtImage from "@/assets/Images/FoundationPage/bramks_art.png";
+import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 
 // Shared Payment Methods List inside Dialog
 const PaymentMethodsList = () => (
@@ -60,7 +61,11 @@ const HeroSection = () => (
       
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl pt-20 lg:pt-0">
+            <h2 className="text-xl md:text-2xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
+              <span className="w-12 h-0.5 bg-accent"></span>
+              Foundation Urchin
+            </h2>
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
@@ -126,7 +131,7 @@ const AboutFoundation = () => (
         <div className="w-full lg:w-1/2">
           {/* A clean, robust structural image block */}
           <div className="relative p-2 bg-secondary border border-border">
-            <img src={laroyalSportsImage} alt="About Foundation" className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity" />
+            <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity" />
             <div className="absolute -bottom-6 -right-6 bg-background border border-accent p-6 text-center shadow-lg hidden md:block">
               <span className="block text-3xl font-bold text-accent">Talent</span>
               <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Unlocked</span>
