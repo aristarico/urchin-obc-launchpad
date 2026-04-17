@@ -64,9 +64,9 @@ const Navbar = () => {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
-                        <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
-                          <Link to={subItem === "Foundation Urchin" ? "/foundation" : "#"} className="w-full text-foreground/80 hover:text-accent">
-                            {subItem}
+                        <DropdownMenuItem key={subItem.label} className="cursor-pointer hover:bg-accent/20">
+                          <Link to={subItem.label === "Foundation Urchin" ? "/foundation" : subItem.href} className="w-full text-foreground/80 hover:text-accent">
+                            {subItem.label}
                           </Link>
                         </DropdownMenuItem>
                       ))}
@@ -149,13 +149,13 @@ const Navbar = () => {
                   <div className="flex flex-col items-center mt-3 space-y-3">
                     {businessSubLinks.map((subItem, subIndex) => (
                       <Link
-                        key={subItem}
-                        to={subItem === "Foundation Urchin" ? "/foundation" : "#"}
+                        key={subItem.label}
+                        to={subItem.label === "Foundation Urchin" ? "/foundation" : subItem.href}
                         className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
                         style={{ transitionDelay: `${subIndex * 30}ms` }}
                         onClick={() => setIsMenuOpen(false)}
                       >
-                        {subItem}
+                        {subItem.label}
                       </Link>
                     ))}
                   </div>

@@ -66,7 +66,7 @@ const HeroSection = () => (
               <span className="w-12 h-0.5 bg-accent"></span>
               Foundation Urchin
             </h2>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground leading-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
             </h1>
@@ -82,7 +82,7 @@ const HeroSection = () => (
 
 // 2. Core Values Banner
 const CoreValuesBanner = () => (
-  <section className="relative z-30 -mt-24 lg:-mt-32 mb-12">
+  <section className="relative z-30 -mt-[18px] lg:-mt-[18px] mb-12">
     <div className="container mx-auto px-4 md:px-6">
       <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-2xl">
         <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
@@ -119,7 +119,7 @@ const CoreValuesBanner = () => (
 
 // 3. Identity Section & Mission
 const AboutFoundation = () => (
-  <section className="pt-24 pb-16 lg:pt-40 lg:pb-24 bg-background relative border-b border-border">
+  <section className="pt-8 pb-16 lg:pt-12 lg:pb-24 bg-background relative border-b border-border">
     <div className="container mx-auto px-4 md:px-6">
       <div className="flex flex-col lg:flex-row gap-16 items-center">
         <div className="w-full lg:w-1/2">
