@@ -73,15 +73,7 @@ const HeroSection = () => (
             <p className="text-xl text-foreground/80 mb-10 max-w-2xl">
               A foundation built to discover, nurture, and empower Africa's next generation through art, sports, agriculture, and innovation.
             </p>
-            <div className="flex gap-4">
-              <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-medium px-8 py-6 text-lg rounded-md">
-                Join the Movement
-              </Button>
-              <Button variant="outline" className="border-accent text-accent hover:bg-accent/10 font-medium px-8 py-6 text-lg rounded-md">
-                Register Now
-              </Button>
             </div>
-          </div>
         </div>
       </div>
     </div>
@@ -90,9 +82,9 @@ const HeroSection = () => (
 
 // 2. Core Values Banner
 const CoreValuesBanner = () => (
-  <section className="bg-background relative z-20 py-12 border-b border-border">
+  <section className="relative z-30 -mt-24 lg:-mt-32 mb-12">
     <div className="container mx-auto px-4 md:px-6">
-      <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-xl">
+      <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-2xl">
         <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
           <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
             <Sparkles className="w-6 h-6" />
