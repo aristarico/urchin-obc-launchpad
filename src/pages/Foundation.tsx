@@ -119,7 +119,7 @@ const CoreValuesBanner = () => (
 
 // 3. Identity Section & Mission
 const AboutFoundation = () => (
-  <section className="pt-24 pb-16 lg:pt-40 lg:pb-24 bg-background relative border-b border-border">
+  <section className="pt-8 pb-16 lg:pt-12 lg:pb-24 bg-background relative border-b border-border">
     <div className="container mx-auto px-4 md:px-6">
       <div className="flex flex-col lg:flex-row gap-16 items-center">
         <div className="w-full lg:w-1/2">
