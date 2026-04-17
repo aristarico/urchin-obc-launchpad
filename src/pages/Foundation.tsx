@@ -84,46 +84,48 @@ const HeroSection = () => (
           </div>
         </div>
       </div>
+    </div>
+  </section>
+);
 
-      {/* Structural Inspo: 3 Overlapping Boxes holding core values from the "Identity" text */}
-      <div className="absolute -bottom-16 left-0 right-0 hidden lg:block z-20">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="grid grid-cols-3 border border-border shadow-xl">
-            <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
-              <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
-                <Sparkles className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-accent">Identify</h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                A system built to identify raw potential where doors did not exist.
-              </p>
-            </div>
-            <div className="bg-primary p-8 border-t-4 border-accent flex flex-col gap-4">
-              <div className="w-12 h-12 bg-background/20 rounded-full flex items-center justify-center text-primary-foreground mb-2">
-                <ShieldCheck className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-primary-foreground">Nurture</h3>
-              <p className="text-primary-foreground/80 text-sm leading-relaxed">
-                Nurturing identified talent with deep structure and fundamental discipline.
-              </p>
-            </div>
-            <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
-              <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
-                <Target className="w-6 h-6" />
-              </div>
-              <h3 className="text-xl font-bold text-accent">Guide</h3>
-              <p className="text-foreground/70 text-sm leading-relaxed">
-                Guiding raw potential into structured, life-changing opportunity.
-              </p>
-            </div>
+// 2. Core Values Banner
+const CoreValuesBanner = () => (
+  <section className="bg-background relative z-20 py-12 border-b border-border">
+    <div className="container mx-auto px-4 md:px-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-xl">
+        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
+            <Sparkles className="w-6 h-6" />
           </div>
+          <h3 className="text-xl font-bold text-accent">Identify</h3>
+          <p className="text-foreground/70 text-sm leading-relaxed">
+            A system built to identify raw potential where doors did not exist.
+          </p>
+        </div>
+        <div className="bg-primary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background/20 rounded-full flex items-center justify-center text-primary-foreground mb-2">
+            <ShieldCheck className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-primary-foreground">Nurture</h3>
+          <p className="text-primary-foreground/80 text-sm leading-relaxed">
+            Nurturing identified talent with deep structure and fundamental discipline.
+          </p>
+        </div>
+        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
+            <Target className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-accent">Guide</h3>
+          <p className="text-foreground/70 text-sm leading-relaxed">
+            Guiding raw potential into structured, life-changing opportunity.
+          </p>
         </div>
       </div>
     </div>
   </section>
 );
 
-// 2. Identity Section & Mission
+// 3. Identity Section & Mission
 const AboutFoundation = () => (
   <section className="pt-24 pb-16 lg:pt-40 lg:pb-24 bg-background relative border-b border-border">
     <div className="container mx-auto px-4 md:px-6">
@@ -429,6 +431,7 @@ const Foundation = () => {
     <div className="min-h-screen font-sans bg-background">
       <Navbar />
       <HeroSection />
+      <CoreValuesBanner />
       <AboutFoundation />
       <ProgramsSection />
       <JourneyAndSupportSection />
