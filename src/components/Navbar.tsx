@@ -149,13 +149,13 @@ const Navbar = () => {
                   <div className="flex flex-col items-center mt-3 space-y-3">
                     {businessSubLinks.map((subItem, subIndex) => (
                       <Link
-                        key={subItem}
-                        to={subItem === "Foundation Urchin" ? "/foundation" : "#"}
+                        key={subItem.label}
+                        to={subItem.label === "Foundation Urchin" ? "/foundation" : subItem.href}
                         className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
                         style={{ transitionDelay: `${subIndex * 30}ms` }}
                         onClick={() => setIsMenuOpen(false)}
                       >
-                        {subItem}
+                        {subItem.label}
                       </Link>
                     ))}
                   </div>
