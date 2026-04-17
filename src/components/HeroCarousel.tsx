@@ -5,6 +5,7 @@ import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
 import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
+import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpg";
 
 interface Slide {
   id: number;
@@ -19,37 +20,49 @@ const slides: Slide[] = [
     id: 1,
     image: slide1,
     category: "Music Label",
-    title: "The Bream Records",
-    description: "Discover sounds that define generations. A premier music label nurturing artistic excellence.",
+    title: "Bream Records",
+    description:
+      "Bream Records is the official music label under URCHIN'OBC, dedicated to discovering, developing, and distributing African musical talent. The label blends creativity with strategy—turning raw talent into global artists through production, branding, and distribution.",
   },
   {
     id: 2,
     image: slide2,
     category: "Media & Entertainment",
-    title: "The Light Bender Studios",
-    description: "Crafting visual stories that captivate and inspire audiences worldwide.",
+    title: "Light Bender Studios",
+    description:
+      "Light Bender Studios is the creative production powerhouse of URCHIN'OBC, specializing in high-quality visual storytelling, media production, and immersive content experiences. From music videos and documentaries to branded campaigns and digital content, the studio transforms ideas into cinematic realities that resonate across global audiences.",
   },
   {
     id: 3,
     image: slide3,
-    category: "Creative Agency",
-    title: "South-West Hive",
-    description: "Strategic advertising, branding, and social media solutions that elevate your brand.",
+    category: "Digital Media",
+    title: "South West Hive",
+    description:
+      "South West Hive is a digital media and content distribution platform designed to amplify African voices, trends, and talent. It serves as the social engine of URCHIN'OBC—connecting creators, audiences, and brands through engaging, high-impact content across multiple platforms.",
   },
   {
     id: 4,
     image: slide4,
-    category: "Charity",
+    category: "Social Impact",
     title: "Foundation Urchin",
-    description: "Building communities and transforming lives through meaningful charitable initiatives.",
+    description:
+      "The URCHIN'OBC Foundation is the social impact arm of the organization, focused on nurturing talent, empowering youth, and creating access to opportunities through art, technology, and innovation. It operates programs that identify and develop the next generation of creators, leaders, and innovators across Africa.",
   },
   {
     id: 5,
     image: slide5,
-    category: "IP, Media & Talent",
-    title: "SARABI",
+    category: "Merchandising & IP",
+    title: "Darkling Franchise",
     description:
-      "A flagship URCHIN'OBC universe merging storytelling, fashion, media, music, sports culture and franchising into one scalable IP ecosystem.",
+      "Darkling Franchise is the merchandising and image-rights arm of URCHIN'OBC, managing brand identity, fashion collaborations, and intellectual property monetization. It transforms culture into wearable expression while protecting and scaling the commercial value of talent and brand assets.",
+  },
+  {
+    id: 6,
+    image: slide6,
+    category: "Events & Experiences",
+    title: "Shades of URCHIN",
+    description:
+      "Shades of URCHIN is the experiential and events division of URCHIN'OBC, curating live shows, performances, and cultural activations that celebrate art, music, and community. It brings the brand to life through immersive experiences that connect audiences to talent in powerful ways.",
   },
 ];
 
