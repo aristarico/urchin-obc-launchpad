@@ -163,7 +163,7 @@ const HeroCarousel = () => {
           </div>
 
           {/* Desktop Content - Below image */}
-          <div className="w-full px-6 py-4 text-center relative flex items-center justify-center gap-4">
+          <div className="w-full px-6 py-6 text-center relative flex items-center justify-center gap-4">
             {/* Desktop Navigation Arrows */}
             <button
               onClick={prevSlide}
@@ -183,7 +183,7 @@ const HeroCarousel = () => {
               <h2 className="mt-2 font-display text-2xl font-bold text-accent">
                 {slides[currentSlide].title}
               </h2>
-              <p className="mt-2 text-sm text-foreground/80 max-w-lg mx-auto">
+              <p className="mt-2 text-sm text-foreground/80 max-w-2xl mx-auto leading-relaxed">
                 {slides[currentSlide].description}
               </p>
             </div>
@@ -215,7 +215,7 @@ const HeroCarousel = () => {
           </div>
 
           {/* Mobile Content - Below image */}
-          <div className="w-full px-6 py-4 pb-2 text-center relative flex items-center justify-center gap-2">
+          <div className="w-full px-4 py-5 pb-3 text-center relative flex items-center justify-center gap-2">
             {/* Mobile Navigation Arrows */}
             <button
               onClick={prevSlide}
@@ -232,7 +232,7 @@ const HeroCarousel = () => {
               <h2 className="mt-2 font-display text-2xl font-bold text-accent">
                 {slides[currentSlide].title}
               </h2>
-              <p className="mt-2 text-sm text-foreground/80 px-6">
+              <p className="mt-2 text-sm text-foreground/80 px-2 leading-relaxed">
                 {slides[currentSlide].description}
               </p>
             </div>
