@@ -279,7 +279,7 @@ const ConnectSection = () => (
     <div className="grid md:grid-cols-2">
       {/* For Creators */}
       <div className="relative aspect-[16/9] md:aspect-auto md:h-[400px] group overflow-hidden bg-secondary border-r border-border">
-        <img src={creatorImg} alt="Creators" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000 grayscale group-hover:grayscale-0" />
+        <img src={creatorImg} alt="Creators" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-8 flex flex-col items-start border-b-4 border-accent">
           <span className="text-accent font-bold tracking-widest uppercase text-xs mb-2 border border-accent bg-accent/10 px-3 py-1">For Creators</span>
@@ -293,7 +293,7 @@ const ConnectSection = () => (
 
       {/* For Brands */}
       <div className="relative aspect-[16/9] md:aspect-auto md:h-[400px] group overflow-hidden bg-secondary">
-        <img src={brandImg} alt="Brands" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000 grayscale group-hover:grayscale-0" />
+        <img src={brandImg} alt="Brands" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-8 flex flex-col items-start border-b-4 border-primary">
           <span className="text-foreground font-bold tracking-widest uppercase text-xs mb-2 border border-foreground/30 bg-secondary/80 px-3 py-1">For Brands</span>

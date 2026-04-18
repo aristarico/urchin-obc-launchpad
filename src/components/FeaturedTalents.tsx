@@ -87,7 +87,7 @@ const FeaturedTalents = () => {
               <img
                 src={talent.image}
                 alt={talent.name}
-                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity grayscale group-hover:grayscale-0 duration-500"
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
               />
               <div className="absolute top-4 right-4 bg-background border border-border px-3 py-1">
                  <span className="text-xs font-bold uppercase tracking-widest text-accent">Talent</span>
