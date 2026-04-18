@@ -65,8 +65,8 @@ const Navbar = () => {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
-                        <DropdownMenuItem key={subItem.label} className="cursor-pointer hover:bg-accent/20">
-                          <Link to={subItem.href} className="w-full text-foreground/80 hover:text-accent">
+                        <DropdownMenuItem key={subItem.label} asChild className="cursor-pointer">
+                          <Link to={subItem.href} className="w-full">
                             {subItem.label}
                           </Link>
                         </DropdownMenuItem>
@@ -81,8 +81,8 @@ const Navbar = () => {
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {joinUsSubLinks.map((subItem) => (
-                        <DropdownMenuItem key={subItem} className="cursor-pointer hover:bg-accent/20">
-                          <a href="#" className="w-full text-foreground/80 hover:text-accent">
+                        <DropdownMenuItem key={subItem} asChild className="cursor-pointer">
+                          <a href="#" className="w-full">
                             {subItem}
                           </a>
                         </DropdownMenuItem>
