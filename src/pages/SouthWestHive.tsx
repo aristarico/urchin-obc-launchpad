@@ -13,6 +13,7 @@ import reel4 from "@/assets/Images/SouthWestHive/reel4.png";
 
 import yt1 from "@/assets/Images/SouthWestHive/yt1.png";
 import yt2 from "@/assets/Images/SouthWestHive/yt2.png";
+import swhHeroImg from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
 
 import gallery1 from "@/assets/Images/SouthWestHive/gallery1.png";
 import gallery2 from "@/assets/Images/SouthWestHive/gallery2.png";
@@ -30,14 +31,14 @@ const HeroSection = () => (
   <section className="relative min-h-[75vh] flex items-center justify-center bg-background overflow-hidden pt-20 border-b border-border">
     <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
     <div 
-      className="absolute inset-0"
+      className="absolute inset-0 opacity-40"
       style={{
-        backgroundImage: `url(${yt1})`,
+        backgroundImage: `url(${swhHeroImg})`,
         backgroundSize: 'cover',
-        backgroundPosition: 'right center',
+        backgroundPosition: 'center',
       }}
     />
-    <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent" />
+    <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/20 to-transparent" />
     
     <div className="container relative z-10 mx-auto px-4 md:px-6 text-center">
       <div className="inline-flex items-center gap-2 px-3 py-1 border border-border bg-secondary/80 backdrop-blur-sm mb-4 uppercase tracking-widest text-xs font-bold text-accent">

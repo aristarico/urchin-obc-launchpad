@@ -1,6 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import cropDiseaseImage from "@/assets/Images/HomePage/TrendingInnovations/CropDiseaseDetectionApp.jpg";
 import trafficDetectionImage from "@/assets/Images/HomePage/TrendingInnovations/TrafficDetectionSystem.jpg";
+import cleanGridImage from "@/assets/Images/HomePage/TrendingInnovations/CleanGrid.png";
+import finTechWalletImage from "@/assets/Images/HomePage/TrendingInnovations/FinTechWallet.png";
 
 interface Innovation {
   id: number;
@@ -19,8 +21,20 @@ const innovations: Innovation[] = [
   {
     id: 2,
     title: "Traffic Detection System",
-    category: "EdTech", // Can leave this if EdTech is what user wanted. 
+    category: "GovTech",
     image: trafficDetectionImage,
+  },
+  {
+    id: 3,
+    title: "Smart Grid Energy Platform",
+    category: "CleanTech",
+    image: cleanGridImage,
+  },
+  {
+    id: 4,
+    title: "FinTech Unified Wallet",
+    category: "FinTech",
+    image: finTechWalletImage,
   },
 ];
 
