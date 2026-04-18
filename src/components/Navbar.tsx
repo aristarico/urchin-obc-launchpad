@@ -18,11 +18,12 @@ const navItems = [
 ];
 
 const businessSubLinks = [
-  { label: "Foundation Urchin", href: "/foundation-urchin" },
-  { label: "The Light Bender Studios", href: "#" },
-  { label: "The Bream Records", href: "#" },
-  { label: "South - West Hive", href: "#" },
-  { label: "SARABI", href: "#" },
+  { label: "Foundation Urchin", href: "/foundation" },
+  { label: "The Light Bender Studios", href: "/light-bender-studios" },
+  { label: "The Bream Records", href: "/bream-records" },
+  { label: "South - West Hive", href: "/south-west-hive" },
+  { label: "Darkling Franchise", href: "/darkling-franchise" },
+  { label: "Shades of URCHIN", href: "/shades-of-urchin" },
 ];
 
 const joinUsSubLinks = [
@@ -58,14 +59,14 @@ const Navbar = () => {
               {navItems.map((item) =>
                 item.label === "Businesses & Products" ?(
                   <DropdownMenu key={item.label}>
-                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
+                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none text-foreground/80 hover:text-accent transition-colors">
                       {item.label}
                       <ChevronDown className="w-3 h-3" />
                     </DropdownMenuTrigger>
                     <DropdownMenuContent className="bg-background border-border/50 min-w-[200px]">
                       {businessSubLinks.map((subItem) => (
                         <DropdownMenuItem key={subItem.label} className="cursor-pointer hover:bg-accent/20">
-                          <Link to={subItem.label === "Foundation Urchin" ? "/foundation" : subItem.href} className="w-full text-foreground/80 hover:text-accent">
+                          <Link to={subItem.href} className="w-full text-foreground/80 hover:text-accent">
                             {subItem.label}
                           </Link>
                         </DropdownMenuItem>
@@ -74,7 +75,7 @@ const Navbar = () => {
                   </DropdownMenu>
                 ) : item.label === "Join Us" ? (
                   <DropdownMenu key={item.label}>
-                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none">
+                    <DropdownMenuTrigger className="nav-link whitespace-nowrap text-sm font-medium flex items-center gap-1 outline-none text-foreground/80 hover:text-accent transition-colors">
                       {item.label}
                       <ChevronDown className="w-3 h-3" />
                     </DropdownMenuTrigger>
@@ -92,8 +93,8 @@ const Navbar = () => {
                   <Link
                     key={item.label}
                     to={item.href}
-                    className={`nav-link whitespace-nowrap text-sm font-medium relative ${
-                      isActive(item.href) ? "text-accent" : ""
+                    className={`nav-link whitespace-nowrap text-sm font-medium relative transition-colors ${
+                      isActive(item.href) ? "text-accent" : "text-foreground/80 hover:text-accent"
                     }`}
                   >
                     {item.label}
@@ -150,7 +151,7 @@ const Navbar = () => {
                     {businessSubLinks.map((subItem, subIndex) => (
                       <Link
                         key={subItem.label}
-                        to={subItem.label === "Foundation Urchin" ? "/foundation" : subItem.href}
+                        to={subItem.href}
                         className="text-base text-foreground/60 hover:text-accent transition-all duration-300"
                         style={{ transitionDelay: `${subIndex * 30}ms` }}
                         onClick={() => setIsMenuOpen(false)}
