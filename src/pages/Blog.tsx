@@ -110,7 +110,7 @@ const BlogHero = () => (
         alt="Blog and News Header"
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-background/85" />
+      <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
 
       <div className="container relative z-10 mx-auto px-4 md:px-6 py-20 text-center">
         <span className="inline-block px-4 py-2 mb-6 text-sm font-bold tracking-widest uppercase bg-accent text-background border border-border">

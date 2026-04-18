@@ -56,8 +56,7 @@ const HeroSection = () => (
         alt="Talent beginning" 
         className="w-full h-full object-cover"
       />
-      {/* Solid dark overlay for perfect readability (no AI-style blurs) */}
-      <div className="absolute inset-0 bg-background/80" />
+      <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
       
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">

@@ -91,8 +91,7 @@ const Services = () => {
             alt="Services and Programs" 
             className="w-full h-full object-cover"
           />
-          {/* Solid dark overlay for readability */}
-          <div className="absolute inset-0 bg-background/85" />
+          <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
           
           <div className="absolute inset-0 flex items-center">
             <div className="container mx-auto px-4 md:px-6">

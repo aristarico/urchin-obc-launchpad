@@ -28,16 +28,16 @@ import brandImg from "@/assets/Images/SouthWestHive/brand.png";
 // 1. Hero
 const HeroSection = () => (
   <section className="relative min-h-[75vh] flex items-center justify-center bg-background overflow-hidden pt-20 border-b border-border">
-    <div className="absolute inset-0 bg-gradient-to-br from-background via-secondary to-background" />
+    <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
     <div 
-      className="absolute inset-0 opacity-10 mix-blend-luminosity"
+      className="absolute inset-0"
       style={{
         backgroundImage: `url(${yt1})`,
         backgroundSize: 'cover',
-        backgroundPosition: 'center',
+        backgroundPosition: 'right center',
       }}
     />
-    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent" />
+    <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent" />
     
     <div className="container relative z-10 mx-auto px-4 md:px-6 text-center">
       <div className="inline-flex items-center gap-2 px-3 py-1 border border-border bg-secondary/80 backdrop-blur-sm mb-4 uppercase tracking-widest text-xs font-bold text-accent">
