@@ -34,7 +34,7 @@ const InnovationCard = ({ innovation }: { innovation: Innovation }) => {
         <img
           src={innovation.image}
           alt={innovation.title}
-          className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
+          className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         
         <div className="absolute top-6 left-6 bg-background border border-border px-3 py-1">

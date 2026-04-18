@@ -414,7 +414,7 @@ const Leadership = () => (
               <img
                 src={leader.image}
                 alt={leader.name}
-                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-500"
+                className="w-full h-full object-cover transition-all duration-500"
               />
             </div>
             <div className="mt-6 md:mt-0 md:ml-8 text-center md:text-left">

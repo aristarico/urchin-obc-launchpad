@@ -125,7 +125,7 @@ const AboutFoundation = () => (
         <div className="w-full lg:w-1/2">
           {/* A clean, robust structural image block */}
           <div className="relative p-2 bg-secondary border border-border">
-            <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity" />
+            <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover transition-opacity" />
             <div className="absolute -bottom-6 -right-6 bg-background border border-accent p-6 text-center shadow-lg hidden md:block">
               <span className="block text-3xl font-bold text-accent">Talent</span>
               <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Unlocked</span>
@@ -241,7 +241,7 @@ const ProgramsSection = () => {
                 <img 
                   src={program.image} 
                   alt={program.title} 
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute top-4 left-4 bg-background/90 text-accent text-xs font-bold px-3 py-2 uppercase border border-border">
                   {program.title}

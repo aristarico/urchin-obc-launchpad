@@ -86,7 +86,7 @@ const ReelsSection = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {reels.map((reel) => (
             <div key={reel.id} className="relative aspect-[9/16] bg-background border border-border overflow-hidden group cursor-pointer hover:border-accent transition-colors">
-              <img src={reel.img} alt="Reel" className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700" />
+              <img src={reel.img} alt="Reel" className="w-full h-full object-cover group-hover:scale-105 transition-all duration-700" />
               <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent" />
               
               <div className="absolute bottom-3 left-3 right-8 text-foreground">
@@ -149,7 +149,7 @@ const GallerySection = () => {
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               {images.map((img, idx) => (
                 <div key={idx} className="aspect-square relative group overflow-hidden bg-secondary border border-border cursor-pointer hover:border-accent transition-colors p-1.5">
-                  <img src={img} alt="Gallery Post" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100" />
+                  <img src={img} alt="Gallery Post" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-4 m-1.5">
                     <div className="flex items-center gap-1.5 text-accent font-bold text-sm"><Heart className="w-4 h-4 fill-accent" /> 4.2K</div>
                     <div className="flex items-center gap-1.5 text-accent font-bold text-sm"><MessageCircle className="w-4 h-4 fill-accent" /> 128</div>
@@ -187,7 +187,7 @@ const VideoChannelSection = () => {
           ].map((video, idx) => (
             <div key={idx} className="group cursor-pointer bg-background border border-border p-2 hover:border-accent transition-colors flex flex-col md:flex-row gap-4">
               <div className="relative aspect-video md:w-1/2 bg-secondary overflow-hidden shrink-0">
-                <img src={video.img} alt={video.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" />
+                <img src={video.img} alt={video.title} className="w-full h-full object-cover transition-opacity" />
                 <div className="absolute inset-0 flex items-center justify-center bg-background/20 group-hover:bg-transparent transition-colors">
                    <div className="w-10 h-10 bg-accent border border-accent rounded-none flex items-center justify-center text-background scale-90 group-hover:scale-100 transition-transform">
                       <Play className="w-4 h-4 ml-0.5 fill-background" />
@@ -279,7 +279,7 @@ const ConnectSection = () => (
     <div className="grid md:grid-cols-2">
       {/* For Creators */}
       <div className="relative aspect-[16/9] md:aspect-auto md:h-[400px] group overflow-hidden bg-secondary border-r border-border">
-        <img src={creatorImg} alt="Creators" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" />
+        <img src={creatorImg} alt="Creators" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-8 flex flex-col items-start border-b-4 border-accent">
           <span className="text-accent font-bold tracking-widest uppercase text-xs mb-2 border border-accent bg-accent/10 px-3 py-1">For Creators</span>
@@ -293,7 +293,7 @@ const ConnectSection = () => (
 
       {/* For Brands */}
       <div className="relative aspect-[16/9] md:aspect-auto md:h-[400px] group overflow-hidden bg-secondary">
-        <img src={brandImg} alt="Brands" className="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-1000" />
+        <img src={brandImg} alt="Brands" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" />
         <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 p-8 flex flex-col items-start border-b-4 border-primary">
           <span className="text-foreground font-bold tracking-widest uppercase text-xs mb-2 border border-foreground/30 bg-secondary/80 px-3 py-1">For Brands</span>
