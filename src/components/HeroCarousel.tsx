@@ -41,6 +41,7 @@ const slides: Slide[] = [
     title: "South West Hive",
     description:
       "South West Hive is a digital media and content distribution platform designed to amplify African voices, trends, and talent. It serves as the social engine of URCHIN'OBC—connecting creators, audiences, and brands through engaging, high-impact content across multiple platforms.",
+    link: "/south-west-hive"
   },
   {
     id: 4,

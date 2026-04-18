@@ -9,6 +9,7 @@ import Services from "./pages/Services";
 import Careers from "./pages/Careers";
 import Blog from "./pages/Blog";
 import Foundation from "./pages/Foundation";
+import SouthWestHive from "./pages/SouthWestHive";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/careers" element={<Careers />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/foundation" element={<Foundation />} />
+          <Route path="/south-west-hive" element={<SouthWestHive />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
