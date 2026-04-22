@@ -105,7 +105,7 @@ const HeroCarousel = () => {
   };
 
   return (
-    <section className="relative min-h-[60vh] md:min-h-screen w-full overflow-hidden bg-background">
+    <section className="relative min-h-[60vh] md:min-h-screen w-full overflow-x-hidden md:overflow-hidden bg-background">
       {/* Blurred Background Image */}
       {slides.map((slide, index) => (
         <div
@@ -262,14 +262,6 @@ const HeroCarousel = () => {
               <p className="mt-2 text-sm text-foreground/80 px-2 leading-relaxed">
                 {slides[currentSlide].description}
               </p>
-              {slides[currentSlide].link && (
-                <button 
-                  onClick={() => navigate(slides[currentSlide].link!)}
-                  className="mt-3 px-4 py-1.5 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/30 rounded-full text-xs font-medium transition-colors duration-300 inline-flex items-center gap-2"
-                >
-                  Explore Now <ArrowRight className="w-3 h-3" />
-                </button>
-              )}
             </div>
 
             <button
@@ -286,7 +278,7 @@ const HeroCarousel = () => {
 
 
       {/* Bottom Controls */}
-      <div className="relative mt-[13px] md:absolute md:bottom-[7px] md:left-1/2 md:-translate-x-1/2 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
+      <div className="relative mt-4 md:mt-[13px] md:absolute md:bottom-[7px] md:left-1/2 md:-translate-x-1/2 flex items-center justify-center gap-3 md:gap-6 z-20 bg-background/30 backdrop-blur-sm px-4 py-2 rounded-full mx-auto w-fit mb-2 md:mb-0">
         {/* Dots */}
         <div className="flex items-center gap-1.5 md:gap-2">
           {slides.map((_, index) => (
