@@ -200,14 +200,7 @@ const HeroCarousel = () => {
               <p className="mt-2 text-sm text-foreground/80 max-w-2xl mx-auto leading-relaxed">
                 {slides[currentSlide].description}
               </p>
-              {slides[currentSlide].link && (
-                <button 
-                  onClick={() => navigate(slides[currentSlide].link!)}
-                  className="mt-4 px-6 py-2 bg-primary/20 hover:bg-primary/30 text-primary border border-primary/30 rounded-full text-sm font-medium transition-colors duration-300 inline-flex items-center gap-2"
-                >
-                  Explore Now <ArrowRight className="w-4 h-4" />
-                </button>
-              )}
+              
             </div>
 
             <button
