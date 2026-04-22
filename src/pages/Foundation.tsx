@@ -23,7 +23,7 @@ import laroyalSportsImage from "@/assets/Images/FoundationPage/laroyal_sports.pn
 import sidlingsAgricImage from "@/assets/Images/FoundationPage/sidlings_agric.png";
 import breamtune254Image from "@/assets/Images/FoundationPage/breamtune254.png";
 import bramksArtImage from "@/assets/Images/FoundationPage/bramks_art.png";
-const foundationUrchinSlide = ""; // Fallback for missing slide-4.jpg
+import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 
 // Shared Payment Methods List inside Dialog
 const PaymentMethodsList = () => (
@@ -124,13 +124,7 @@ const AboutFoundation = () => (
         <div className="w-full lg:w-1/2">
           {/* A clean, robust structural image block */}
           <div className="relative p-2 bg-secondary border border-border">
-            {foundationUrchinSlide ? (
-              <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover transition-opacity" />
-            ) : (
-              <div className="w-full aspect-[4/3] flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 p-4">
-                <span className="text-foreground/40 font-bold uppercase tracking-widest text-center">Foundation Urchin Activities</span>
-              </div>
-            )}
+            <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover transition-opacity" />
             <div className="absolute -bottom-6 -right-6 bg-background border border-accent p-6 text-center shadow-lg hidden md:block">
               <span className="block text-3xl font-bold text-accent">Talent</span>
               <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Unlocked</span>

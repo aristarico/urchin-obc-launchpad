@@ -7,12 +7,8 @@ import Footer from "@/components/Footer";
 // Images
 import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 import aboutHeroImage from "@/assets/Images/AboutUsPage/AboutUsHeroImage.jpg";
-import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
-import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
-import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
-import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpg";
 
 // Hero Banner Component
 const AboutHero = () => (
@@ -113,7 +109,7 @@ const subsidiaries = [
     name: "The Bream Records",
     category: "Music Label",
     description: "A premier music label nurturing African musical talent and producing world-class sounds.",
-    image: slide1
+    image: ""
   },
   {
     name: "The Light Bender Studios",
@@ -125,13 +121,13 @@ const subsidiaries = [
     name: "South-West Hive",
     category: "Branding & Advertising",
     description: "Strategic branding, advertising, and social media solutions for modern businesses.",
-    image: slide3
+    image: ""
   },
   {
     name: "Foundation URCHIN",
     category: "Charity Initiatives",
     description: "Driving community impact through charitable programs and social empowerment initiatives.",
-    image: slide4
+    image: ""
   },
   {
     name: "Darkling Franchise",
@@ -143,7 +139,7 @@ const subsidiaries = [
     name: "Shades of URCHIN",
     category: "Events & Experiences",
     description: "Curating live shows, performances, and immersive cultural activations connecting audiences with talent.",
-    image: slide6
+    image: ""
   }
 ];
 
@@ -165,12 +161,14 @@ const Subsidiaries = () => (
             key={sub.name}
             className="group bg-secondary border border-border flex flex-col h-full hover:border-accent transition-colors"
           >
-            <div className="relative h-56 overflow-hidden bg-background">
-              <img
-                src={sub.image}
-                alt={sub.name}
-                className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
-              />
+            <div className={`relative h-56 overflow-hidden ${sub.image ? "bg-background" : "bg-secondary/30 flex items-center justify-center border-b border-border/20 rounded-t-lg"}`}>
+              {sub.image && (
+                <img
+                  src={sub.image}
+                  alt={sub.name}
+                  className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+                />
+              )}
               <div className="absolute top-4 left-4 bg-background border border-border px-3 py-1 text-xs font-bold text-accent uppercase">
                 {sub.category}
               </div>
