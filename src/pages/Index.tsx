@@ -4,7 +4,6 @@ import QuickStats from "@/components/QuickStats";
 import AboutSpotlight from "@/components/AboutSpotlight";
 import ProgramsServices from "@/components/ProgramsServices";
 import FeaturedTalents from "@/components/FeaturedTalents";
-import TrendingInnovations from "@/components/TrendingInnovations";
 import UpcomingEvents from "@/components/UpcomingEvents";
 import LatestNews from "@/components/LatestNews";
 import PartnersSponsors from "@/components/PartnersSponsors";
@@ -20,7 +19,6 @@ const Index = () => {
       <AboutSpotlight />
       <ProgramsServices />
       <FeaturedTalents />
-      <TrendingInnovations />
       <UpcomingEvents />
       <LatestNews />
       <PartnersSponsors />
