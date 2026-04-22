@@ -35,7 +35,14 @@ const Footer = () => {
               Subsidiaries
             </h3>
             <ul className="space-y-3">
-              {["The Bream Records", "The Light Bender Studios", "South-West Hive", "Foundation URCHIN"].map((item) => (
+              {[
+                "The Bream Records",
+                "The Light Bender Studios",
+                "South-West Hive",
+                "Foundation URCHIN",
+                "Darkling Franchise",
+                "Shades of URCHIN",
+              ].map((item) => (
                 <li key={item}>
                   <a href="#" className="text-sm text-foreground/60 hover:text-accent transition-colors duration-300">
                     {item}

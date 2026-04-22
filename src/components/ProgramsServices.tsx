@@ -64,10 +64,7 @@ const ProgramsServices = () => {
           </div>
         </div>
 
-        <h3 className="text-xl md:text-2xl font-semibold text-accent mb-6">
-          Operating Sectors
-        </h3>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {sectors.map((sector, index) => {
             const Icon = sector.icon;
             return (
