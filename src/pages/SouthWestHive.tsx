@@ -13,7 +13,7 @@ import reel4 from "@/assets/Images/SouthWestHive/reel4.png";
 
 import yt1 from "@/assets/Images/SouthWestHive/yt1.png";
 import yt2 from "@/assets/Images/SouthWestHive/yt2.png";
-import swhHeroImg from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
+import swhHeroImg from "@/assets/Images/SouthWestHive/reel1.png";
 
 import gallery1 from "@/assets/Images/SouthWestHive/gallery1.png";
 import gallery2 from "@/assets/Images/SouthWestHive/gallery2.png";
