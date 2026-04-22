@@ -1,12 +1,8 @@
 import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play, ArrowRight } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
-import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
-import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
-import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpg";
 
 interface Slide {
   id: number;
@@ -20,7 +16,7 @@ interface Slide {
 const slides: Slide[] = [
   {
     id: 1,
-    image: slide1,
+    image: "",
     category: "Music Label",
     title: "Bream Records",
     description:
@@ -36,7 +32,7 @@ const slides: Slide[] = [
   },
   {
     id: 3,
-    image: slide3,
+    image: "",
     category: "Digital Media",
     title: "South West Hive",
     description:
@@ -45,7 +41,7 @@ const slides: Slide[] = [
   },
   {
     id: 4,
-    image: slide4,
+    image: "",
     category: "Social Impact",
     title: "Foundation Urchin",
     description:
@@ -62,7 +58,7 @@ const slides: Slide[] = [
   },
   {
     id: 6,
-    image: slide6,
+    image: "",
     category: "Events & Experiences",
     title: "Shades of URCHIN",
     description:
@@ -117,11 +113,15 @@ const HeroCarousel = () => {
           className={`absolute inset-0 transition-opacity duration-700 ${index === currentSlide ? "opacity-100" : "opacity-0"
             }`}
         >
-          <img
-            src={slide.image}
-            alt=""
-            className="h-full w-full object-cover blur-2xl scale-110"
-          />
+          {slide.image ? (
+            <img
+              src={slide.image}
+              alt=""
+              className="h-full w-full object-cover blur-2xl scale-110"
+            />
+          ) : (
+            <div className="h-full w-full bg-secondary/20" />
+          )}
           <div className="absolute inset-0 bg-background/60" />
         </div>
       ))}
@@ -133,11 +133,17 @@ const HeroCarousel = () => {
           <div className="relative h-[60vh] w-full flex items-center justify-center gap-4">
             {/* Left Side Slide */}
             <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
-              <img
-                src={slides[getSlideIndex(-1)].image}
-                alt={slides[getSlideIndex(-1)].title}
-                className="h-full w-full object-cover scale-95 transition-transform duration-700"
-              />
+              {slides[getSlideIndex(-1)].image ? (
+                <img
+                  src={slides[getSlideIndex(-1)].image}
+                  alt={slides[getSlideIndex(-1)].title}
+                  className="h-full w-full object-cover scale-95 transition-transform duration-700"
+                />
+              ) : (
+                <div className="h-full w-full flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4 scale-95">
+                  <span className="text-foreground/40 text-xs font-bold uppercase tracking-widest text-center">{slides[getSlideIndex(-1)].title}</span>
+                </div>
+              )}
               <div className="absolute inset-0 bg-gradient-to-r from-background/80 to-transparent" />
             </div>
 
@@ -150,22 +156,34 @@ const HeroCarousel = () => {
                 key={currentSlide}
                 className="h-full w-full animate-zoom-out"
               >
-                <img
-                  src={slides[currentSlide].image}
-                  alt={slides[currentSlide].title}
-                  className="h-full w-full object-cover"
-                />
+                {slides[currentSlide].image ? (
+                  <img
+                    src={slides[currentSlide].image}
+                    alt={slides[currentSlide].title}
+                    className="h-full w-full object-cover"
+                  />
+                ) : (
+                  <div className="h-full w-full flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4">
+                    <span className="text-foreground/40 text-xl font-bold uppercase tracking-widest text-center">{slides[currentSlide].title}</span>
+                  </div>
+                )}
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
             </div>
 
             {/* Right Side Slide */}
             <div className="relative h-full w-1/4 overflow-hidden opacity-60 transition-all duration-700 hover:opacity-80">
-              <img
-                src={slides[getSlideIndex(1)].image}
-                alt={slides[getSlideIndex(1)].title}
-                className="h-full w-full object-cover scale-95 transition-transform duration-700"
-              />
+              {slides[getSlideIndex(1)].image ? (
+                <img
+                  src={slides[getSlideIndex(1)].image}
+                  alt={slides[getSlideIndex(1)].title}
+                  className="h-full w-full object-cover scale-95 transition-transform duration-700"
+                />
+              ) : (
+                <div className="h-full w-full flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4 scale-95">
+                  <span className="text-foreground/40 text-xs font-bold uppercase tracking-widest text-center">{slides[getSlideIndex(1)].title}</span>
+                </div>
+              )}
               <div className="absolute inset-0 bg-gradient-to-l from-background/80 to-transparent" />
             </div>
           </div>
@@ -224,11 +242,17 @@ const HeroCarousel = () => {
               key={currentSlide}
               className="h-full w-full animate-zoom-out"
             >
-              <img
-                src={slides[currentSlide].image}
-                alt={slides[currentSlide].title}
-                className="h-full w-full object-cover"
-              />
+              {slides[currentSlide].image ? (
+                <img
+                  src={slides[currentSlide].image}
+                  alt={slides[currentSlide].title}
+                  className="h-full w-full object-cover"
+                />
+              ) : (
+                <div className="h-full w-full flex items-center justify-center bg-secondary/30 rounded-lg border border-border/20 hover:border-accent/30 transition-all duration-300 p-4">
+                  <span className="text-foreground/40 text-lg font-bold uppercase tracking-widest text-center">{slides[currentSlide].title}</span>
+                </div>
+              )}
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent" />
           </div>
