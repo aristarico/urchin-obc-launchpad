@@ -124,10 +124,6 @@ const AboutFoundation = () => (
           {/* A clean, robust structural image block */}
           <div className="relative p-2 bg-secondary border border-border">
             <img src={foundationUrchinSlide} alt="Foundation Urchin Activities" className="w-full h-auto object-cover transition-opacity" />
-            <div className="absolute -bottom-6 -right-6 bg-background border border-accent p-6 text-center shadow-lg hidden md:block">
-              <span className="block text-3xl font-bold text-accent">Talent</span>
-              <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Unlocked</span>
-            </div>
           </div>
         </div>
         <div className="w-full lg:w-1/2 space-y-8">
