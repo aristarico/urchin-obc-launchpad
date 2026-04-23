@@ -82,34 +82,73 @@ const HeroSection = () => (
 const CoreValuesBanner = () => (
   <section className="relative z-30 -mt-[18px] lg:-mt-[18px] mb-12">
     <div className="container mx-auto px-4 md:px-6">
-      <div className="border border-border shadow-2xl bg-secondary p-8 md:p-10">
-        <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent">
-            <Sparkles className="w-6 h-6" />
-          </div>
-          <h3 className="text-2xl md:text-3xl font-bold text-accent">
-            Core Values Foundation
-          </h3>
-        </div>
-        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {[
-            "Innovation",
-            "Integrity",
-            "Empowerment",
-            "Inclusivity",
-            "Collaboration",
-            "Sustainability",
-            "Transparency",
-          ].map((value, index) => (
-            <li
-              key={value}
-              className="bg-background border border-border rounded-md px-4 py-3 text-foreground/90 text-sm md:text-base font-medium"
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border border-border shadow-2xl">
+        {[
+          {
+            title: "Innovation",
+            description: "We build forward-thinking solutions that unlock new opportunities for young talent and communities.",
+            icon: Sparkles,
+            variant: "secondary",
+          },
+          {
+            title: "Integrity",
+            description: "We lead with honesty, accountability, and ethical action in every decision we make.",
+            icon: ShieldCheck,
+            variant: "primary",
+          },
+          {
+            title: "Empowerment",
+            description: "We equip individuals with the tools, confidence, and support to shape their own future.",
+            icon: Target,
+            variant: "secondary",
+          },
+          {
+            title: "Inclusivity",
+            description: "We create spaces where every voice is valued and every person can belong and contribute.",
+            icon: HandHeart,
+            variant: "primary",
+          },
+          {
+            title: "Collaboration",
+            description: "We grow stronger through shared ideas, partnerships, and collective action toward common goals.",
+            icon: Globe,
+            variant: "secondary",
+          },
+          {
+            title: "Sustainability",
+            description: "We pursue impact that is responsible, resilient, and beneficial for both people and the planet.",
+            icon: Sprout,
+            variant: "primary",
+          },
+          {
+            title: "Transparency",
+            description: "We communicate openly so our communities can trust the process, progress, and outcomes.",
+            icon: CheckCircle2,
+            variant: "secondary",
+          },
+        ].map((value) => {
+          const Icon = value.icon;
+          const isPrimary = value.variant === "primary";
+
+          return (
+            <div
+              key={value.title}
+              className={`${isPrimary ? "bg-primary" : "bg-secondary"} p-8 border-t-4 border-accent flex flex-col gap-4`}
             >
-              <span className="text-accent font-bold mr-2">{index + 1}.</span>
-              {value}
-            </li>
-          ))}
-        </ol>
+              <div
+                className={`w-12 h-12 ${isPrimary ? "bg-background/20 text-primary-foreground" : "bg-background text-accent"} rounded-full flex items-center justify-center mb-2`}
+              >
+                <Icon className="w-6 h-6" />
+              </div>
+              <h3 className={`text-xl font-bold ${isPrimary ? "text-primary-foreground" : "text-accent"}`}>
+                {value.title}
+              </h3>
+              <p className={`${isPrimary ? "text-primary-foreground/80" : "text-foreground/70"} text-sm leading-relaxed`}>
+                {value.description}
+              </p>
+            </div>
+          );
+        })}
       </div>
     </div>
   </section>
@@ -288,7 +327,7 @@ const JourneyAndSupportSection = () => (
         
         {/* Membership Journey */}
         <div className="w-full lg:w-1/2">
-          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block flex items-center gap-2">
             <span className="w-8 h-0.5 bg-accent"></span> The Journey Forward
           </span>
           <h2 className="text-4xl md:text-4xl font-bold mb-6 text-foreground">
