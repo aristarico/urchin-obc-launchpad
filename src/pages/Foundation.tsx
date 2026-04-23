@@ -82,34 +82,34 @@ const HeroSection = () => (
 const CoreValuesBanner = () => (
   <section className="relative z-30 -mt-[18px] lg:-mt-[18px] mb-12">
     <div className="container mx-auto px-4 md:px-6">
-      <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-2xl">
-        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
-          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
+      <div className="border border-border shadow-2xl bg-secondary p-8 md:p-10">
+        <div className="flex items-center gap-3 mb-6">
+          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent">
             <Sparkles className="w-6 h-6" />
           </div>
-          <h3 className="text-xl font-bold text-accent">Identify</h3>
-          <p className="text-foreground/70 text-sm leading-relaxed">
-            A system built to identify raw potential where doors did not exist.
-          </p>
+          <h3 className="text-2xl md:text-3xl font-bold text-accent">
+            Core Values Foundation
+          </h3>
         </div>
-        <div className="bg-primary p-8 border-t-4 border-accent flex flex-col gap-4">
-          <div className="w-12 h-12 bg-background/20 rounded-full flex items-center justify-center text-primary-foreground mb-2">
-            <ShieldCheck className="w-6 h-6" />
-          </div>
-          <h3 className="text-xl font-bold text-primary-foreground">Nurture</h3>
-          <p className="text-primary-foreground/80 text-sm leading-relaxed">
-            Nurturing identified talent with deep structure and fundamental discipline.
-          </p>
-        </div>
-        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
-          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
-            <Target className="w-6 h-6" />
-          </div>
-          <h3 className="text-xl font-bold text-accent">Guide</h3>
-          <p className="text-foreground/70 text-sm leading-relaxed">
-            Guiding raw potential into structured, life-changing opportunity.
-          </p>
-        </div>
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {[
+            "Innovation",
+            "Integrity",
+            "Empowerment",
+            "Inclusivity",
+            "Collaboration",
+            "Sustainability",
+            "Transparency",
+          ].map((value, index) => (
+            <li
+              key={value}
+              className="bg-background border border-border rounded-md px-4 py-3 text-foreground/90 text-sm md:text-base font-medium"
+            >
+              <span className="text-accent font-bold mr-2">{index + 1}.</span>
+              {value}
+            </li>
+          ))}
+        </ol>
       </div>
     </div>
   </section>
@@ -288,7 +288,7 @@ const JourneyAndSupportSection = () => (
         
         {/* Membership Journey */}
         <div className="w-full lg:w-1/2">
-          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block flex items-center gap-2">
+          <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
             <span className="w-8 h-0.5 bg-accent"></span> The Journey Forward
           </span>
           <h2 className="text-4xl md:text-4xl font-bold mb-6 text-foreground">
