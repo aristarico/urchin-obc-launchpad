@@ -187,7 +187,7 @@ const programs = [
     title: "Urchin' La Royal",
     subtitle: "Social Sports School (Rugby, Basketball and Football)",
     description: "Developing young athletes through structured sports programs—building not just players, but leaders.",
-    image: hgStudioImage,
+    image: laroyalSportsImage,
     icon: Trophy
   },
   {
@@ -195,7 +195,7 @@ const programs = [
     title: "Urch's Seedlings",
     subtitle: "Agricultural Sector and Research",
     description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
-    image: hgStudioImage,
+    image: sidlingsAgricImage,
     icon: Sprout
   },
   {
@@ -203,7 +203,7 @@ const programs = [
     title: "Urch's Code Varus",
     subtitle: "Technology Innovation and Research",
     description: "Nurturing technological talent and research—empowering young innovators to build and shape the digital future.",
-    image: hgStudioImage,
+    image: breamtune254Image,
     icon: Target
   },
   {
@@ -211,7 +211,7 @@ const programs = [
     title: "Bromick's Scholarships",
     subtitle: "Youth Leadership Program",
     description: "A dedicated scholarship and leadership program for gifted individuals, helping them refine their abilities and turn potential into purpose.",
-    image: hgStudioImage,
+    image: bramksArtImage,
     icon: ShieldCheck
   }
 ];
