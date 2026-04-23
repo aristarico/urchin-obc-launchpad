@@ -54,7 +54,7 @@ const HeroSection = () => (
       <img 
         src={foundationHeroImage} 
         alt="Talent beginning" 
-        className="w-full h-full object-cover"
+        className="w-full h-full object-cover opacity-70"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
       
@@ -68,7 +68,7 @@ const HeroSection = () => (
             <h2 className="text-xl md:text-2xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <span className="text-accent">Its Beginning.</span>
             </h2>
-            <p className="text-xl text-foreground/80 mb-10 max-w-2xl">
+            <p className="text-base md:text-lg text-foreground/80 mb-10 max-w-2xl">
               At Foundation Urchin, we empower youth, grow local economies, promote peace, fight sickle cell anaemia, protect the environment, and drive talent and technological innovation.
             </p>
             </div>
