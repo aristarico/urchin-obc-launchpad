@@ -23,6 +23,7 @@ import laroyalSportsImage from "@/assets/Images/FoundationPage/laroyal_sports.pn
 import sidlingsAgricImage from "@/assets/Images/FoundationPage/sidlings_agric.png";
 import breamtune254Image from "@/assets/Images/FoundationPage/breamtune254.png";
 import bramksArtImage from "@/assets/Images/FoundationPage/bramks_art.png";
+import hgStudioImage from "@/assets/Images/FoundationPage/hg_studio.png";
 import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 
 // Shared Payment Methods List inside Dialog
@@ -178,7 +179,7 @@ const programs = [
     title: "Urch's Hidden Gem",
     subtitle: "Dance",
     description: "Where dancers are discovered, trained, and refined into performers. It transforms passion into performance and raw energy into structured artistry.",
-    image: hiddenGemsImage,
+    image: hgStudioImage,
     icon: Sparkles
   },
   {
@@ -186,7 +187,7 @@ const programs = [
     title: "Urchin' La Royal",
     subtitle: "Social Sports School (Rugby, Basketball and Football)",
     description: "Developing young athletes through structured sports programs—building not just players, but leaders.",
-    image: laroyalSportsImage,
+    image: hgStudioImage,
     icon: Trophy
   },
   {
@@ -194,7 +195,7 @@ const programs = [
     title: "Urch's Seedlings",
     subtitle: "Agricultural Sector and Research",
     description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
-    image: sidlingsAgricImage,
+    image: hgStudioImage,
     icon: Sprout
   },
   {
@@ -202,7 +203,7 @@ const programs = [
     title: "Urch's Code Varus",
     subtitle: "Technology Innovation and Research",
     description: "Nurturing technological talent and research—empowering young innovators to build and shape the digital future.",
-    image: breamtune254Image,
+    image: hgStudioImage,
     icon: Target
   },
   {
@@ -210,7 +211,7 @@ const programs = [
     title: "Bromick's Scholarships",
     subtitle: "Youth Leadership Program",
     description: "A dedicated scholarship and leadership program for gifted individuals, helping them refine their abilities and turn potential into purpose.",
-    image: bramksArtImage,
+    image: hgStudioImage,
     icon: ShieldCheck
   }
 ];
