@@ -61,16 +61,16 @@ const HeroSection = () => (
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl pt-20 lg:pt-0">
-            <h2 className="text-xl md:text-2xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
+            <h1 className="text-xl md:text-2xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
               <span className="w-12 h-0.5 bg-accent"></span>
               Foundation Urchin
-            </h2>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
+            </h1>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
-            </h1>
+            </h2>
             <p className="text-xl text-foreground/80 mb-10 max-w-2xl">
-              A foundation built to discover, nurture, and empower Africa's next generation through art, sports, agriculture, and innovation.
+              At Foundation Urchin, we empower youth, grow local economies, promote peace, fight sickle cell anaemia, protect the environment, and drive talent and technological innovation.
             </p>
             </div>
         </div>
