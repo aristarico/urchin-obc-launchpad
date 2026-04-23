@@ -82,73 +82,34 @@ const HeroSection = () => (
 const CoreValuesBanner = () => (
   <section className="relative z-30 -mt-[18px] lg:-mt-[18px] mb-12">
     <div className="container mx-auto px-4 md:px-6">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border border-border shadow-2xl">
-        {[
-          {
-            title: "Innovation",
-            description: "We build forward-thinking solutions that unlock new opportunities for young talent and communities.",
-            icon: Sparkles,
-            variant: "secondary",
-          },
-          {
-            title: "Integrity",
-            description: "We lead with honesty, accountability, and ethical action in every decision we make.",
-            icon: ShieldCheck,
-            variant: "primary",
-          },
-          {
-            title: "Empowerment",
-            description: "We equip individuals with the tools, confidence, and support to shape their own future.",
-            icon: Target,
-            variant: "secondary",
-          },
-          {
-            title: "Inclusivity",
-            description: "We create spaces where every voice is valued and every person can belong and contribute.",
-            icon: HandHeart,
-            variant: "primary",
-          },
-          {
-            title: "Collaboration",
-            description: "We grow stronger through shared ideas, partnerships, and collective action toward common goals.",
-            icon: Globe,
-            variant: "secondary",
-          },
-          {
-            title: "Sustainability",
-            description: "We pursue impact that is responsible, resilient, and beneficial for both people and the planet.",
-            icon: Sprout,
-            variant: "primary",
-          },
-          {
-            title: "Transparency",
-            description: "We communicate openly so our communities can trust the process, progress, and outcomes.",
-            icon: CheckCircle2,
-            variant: "secondary",
-          },
-        ].map((value) => {
-          const Icon = value.icon;
-          const isPrimary = value.variant === "primary";
-
-          return (
-            <div
-              key={value.title}
-              className={`${isPrimary ? "bg-primary" : "bg-secondary"} p-8 border-t-4 border-accent flex flex-col gap-4`}
-            >
-              <div
-                className={`w-12 h-12 ${isPrimary ? "bg-background/20 text-primary-foreground" : "bg-background text-accent"} rounded-full flex items-center justify-center mb-2`}
-              >
-                <Icon className="w-6 h-6" />
-              </div>
-              <h3 className={`text-xl font-bold ${isPrimary ? "text-primary-foreground" : "text-accent"}`}>
-                {value.title}
-              </h3>
-              <p className={`${isPrimary ? "text-primary-foreground/80" : "text-foreground/70"} text-sm leading-relaxed`}>
-                {value.description}
-              </p>
-            </div>
-          );
-        })}
+      <div className="grid grid-cols-1 md:grid-cols-3 border border-border shadow-2xl">
+        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
+            <Sparkles className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-accent">Innovation</h3>
+          <p className="text-foreground/70 text-sm leading-relaxed">
+            We spark bold thinking and creative problem-solving to open new paths where opportunities once felt limited.
+          </p>
+        </div>
+        <div className="bg-primary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background/20 rounded-full flex items-center justify-center text-primary-foreground mb-2">
+            <ShieldCheck className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-primary-foreground">Integrity</h3>
+          <p className="text-primary-foreground/80 text-sm leading-relaxed">
+            We lead with honesty, accountability, and discipline so every action builds trust in our people and purpose.
+          </p>
+        </div>
+        <div className="bg-secondary p-8 border-t-4 border-accent flex flex-col gap-4">
+          <div className="w-12 h-12 bg-background rounded-full flex items-center justify-center text-accent mb-2">
+            <Target className="w-6 h-6" />
+          </div>
+          <h3 className="text-xl font-bold text-accent">Empowerment</h3>
+          <p className="text-foreground/70 text-sm leading-relaxed">
+            We equip individuals with the confidence, tools, and support to transform potential into meaningful impact.
+          </p>
+        </div>
       </div>
     </div>
   </section>
