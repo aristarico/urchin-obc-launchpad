@@ -137,7 +137,7 @@ const AboutFoundation = () => (
           </div>
           
           <p className="text-lg text-foreground/80 leading-relaxed font-light">
-            Designed to open doors where none existed. From creative arts to sports and agriculture, the foundation exists to ensure that talent is not limited by access—but unlocked through it.
+            Foundation URCHIN is a pan-African talent-driven and technology-focused innovation hub committed to creating long-lasting social impact. The Foundation identifies, nurtures, and deploys creative talent and tech-based solutions to solve real-world challenges. Through partnerships, collaboration, and local engagements, Foundation URCHIN empowers young people to build meaningful careers, launch impactful ventures, and drive innovation development across Kenya and beyond.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
@@ -146,9 +146,9 @@ const AboutFoundation = () => (
                 <Crosshair className="w-6 h-6 text-accent" />
               </div>
               <div>
-                <h4 className="text-lg font-bold text-accent">Our Mission</h4>
+                <h4 className="text-lg font-bold text-accent">Mission</h4>
                 <p className="text-foreground/70 text-sm mt-2 leading-relaxed">
-                  To provide structured platforms that transform raw talent into skill, confidence, and opportunity.
+                  To support creativity and innovation through education, technology, and community-driven projects that create lasting social impact and change.
                 </p>
               </div>
             </div>
@@ -157,9 +157,9 @@ const AboutFoundation = () => (
                 <Globe className="w-6 h-6 text-accent" />
               </div>
               <div>
-                <h4 className="text-lg font-bold text-accent">Our Vision</h4>
+                <h4 className="text-lg font-bold text-accent">Foundation Vision</h4>
                 <p className="text-foreground/70 text-sm mt-2 leading-relaxed">
-                  To build a generation of empowered African youth shaping the future through creativity, innovation, and discipline.
+                  To create a world where every talent has a platform, every idea has a chance, and every community has access to transformative innovation.
                 </p>
               </div>
             </div>
