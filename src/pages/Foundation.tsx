@@ -61,11 +61,11 @@ const HeroSection = () => (
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl pt-20 lg:pt-0">
-            <h1 className="text-xl md:text-2xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-accent tracking-widest uppercase mb-4 flex items-center gap-3">
               <span className="w-12 h-0.5 bg-accent"></span>
               Foundation Urchin
             </h1>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
+            <h2 className="text-xl md:text-2xl font-bold text-foreground leading-tight mb-6">
               Where Talent Finds <br /> 
               <span className="text-accent">Its Beginning.</span>
             </h2>
