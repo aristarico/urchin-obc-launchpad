@@ -20,9 +20,7 @@ import Footer from "@/components/Footer";
 import foundationHeroImage from "@/assets/Images/FoundationPage/foundation_hero.png";
 import hiddenGemsImage from "@/assets/Images/FoundationPage/hidden_gems.png";
 import laroyalSportsImage from "@/assets/Images/FoundationPage/laroyal_sports.png";
-import sidlingsAgricImage from "@/assets/Images/FoundationPage/sidlings_agric.png";
-import breamtune254Image from "@/assets/Images/FoundationPage/breamtune254.png";
-import bramksArtImage from "@/assets/Images/FoundationPage/bramks_art.png";
+import laroyalCustomImage from "@/assets/Images/FoundationPage/laroyal_custom.png";
 import hgStudioImage from "@/assets/Images/FoundationPage/hg_studio.png";
 import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
 
@@ -187,7 +185,7 @@ const programs = [
     title: "Urchin' La Royal",
     subtitle: "Social Sports School (Rugby, Basketball and Football)",
     description: "Developing young athletes through structured sports programs—building not just players, but leaders.",
-    image: laroyalSportsImage,
+    image: laroyalCustomImage,
     icon: Trophy
   },
   {
@@ -195,7 +193,7 @@ const programs = [
     title: "Urch's Seedlings",
     subtitle: "Agricultural Sector and Research",
     description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
-    image: sidlingsAgricImage,
+    image: "",
     icon: Sprout
   },
   {
@@ -203,7 +201,7 @@ const programs = [
     title: "Urch's Code Varus",
     subtitle: "Technology Innovation and Research",
     description: "Nurturing technological talent and research—empowering young innovators to build and shape the digital future.",
-    image: breamtune254Image,
+    image: "",
     icon: Target
   },
   {
@@ -211,7 +209,7 @@ const programs = [
     title: "Bromick's Scholarships",
     subtitle: "Youth Leadership Program",
     description: "A dedicated scholarship and leadership program for gifted individuals, helping them refine their abilities and turn potential into purpose.",
-    image: bramksArtImage,
+    image: "",
     icon: ShieldCheck
   }
 ];
@@ -233,17 +231,21 @@ const ProgramsSection = () => {
           {programs.map((program) => (
             <div key={program.id} className="bg-secondary rounded-lg overflow-hidden border border-border flex flex-col h-full group hover:border-accent transition-colors">
               <div className="relative h-60 overflow-hidden bg-background">
-                <img 
-                  src={program.image} 
-                  alt={program.title} 
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                {program.image ? (
+                  <img
+                    src={program.image}
+                    alt={program.title}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-secondary/30 border border-border/20" />
+                )}
                 <div className="absolute top-4 left-4 bg-background/90 text-accent text-xs font-bold px-3 py-2 uppercase border border-border">
                   {program.title}
                 </div>
               </div>
               <div className="p-8 flex flex-col flex-1">
-                <h3 className="text-2xl font-bold text-accent mb-2 flex items-center gap-3">
+                <h3 className="text-2xl font-extrabold text-accent mb-2 flex items-center gap-3">
                   <program.icon className="w-5 h-5" />
                   {program.title}
                 </h3>
@@ -258,7 +260,7 @@ const ProgramsSection = () => {
                   <Dialog>
                     <DialogTrigger asChild>
                       <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold py-5 rounded-md border border-primary/50">
-                        Become a Member
+                        Explore More
                       </Button>
                     </DialogTrigger>
                     <DialogContent className="sm:max-w-md border-border bg-background">
