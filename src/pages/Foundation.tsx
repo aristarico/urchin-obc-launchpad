@@ -257,22 +257,30 @@ const ProgramsSection = () => {
                 </p>
                 
                 <div className="pt-4 mt-auto">
-                  <Dialog>
-                    <DialogTrigger asChild>
+                  {program.id === "hidden-gems" ? (
+                    <Link to="/foundation/hidden-gem">
                       <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold py-5 rounded-md border border-primary/50">
                         Explore More
                       </Button>
-                    </DialogTrigger>
-                    <DialogContent className="sm:max-w-md border-border bg-background">
-                      <DialogHeader>
-                        <DialogTitle className="text-2xl text-accent">Join {program.title}</DialogTitle>
-                        <DialogDescription className="text-foreground/70">
-                          Complete your registration and membership setup by selecting a payment method below.
-                        </DialogDescription>
-                      </DialogHeader>
-                      <PaymentMethodsList />
-                    </DialogContent>
-                  </Dialog>
+                    </Link>
+                  ) : (
+                    <Dialog>
+                      <DialogTrigger asChild>
+                        <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold py-5 rounded-md border border-primary/50">
+                          Explore More
+                        </Button>
+                      </DialogTrigger>
+                      <DialogContent className="sm:max-w-md border-border bg-background">
+                        <DialogHeader>
+                          <DialogTitle className="text-2xl text-accent">Join {program.title}</DialogTitle>
+                          <DialogDescription className="text-foreground/70">
+                            Complete your registration and membership setup by selecting a payment method below.
+                          </DialogDescription>
+                        </DialogHeader>
+                        <PaymentMethodsList />
+                      </DialogContent>
+                    </Dialog>
+                  )}
                 </div>
               </div>
             </div>
