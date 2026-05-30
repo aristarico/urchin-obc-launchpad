@@ -1,8 +1,12 @@
 import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play, ArrowRight } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
+import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpeg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
-import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
+import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
+import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
+import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
+import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpeg";
 
 interface Slide {
   id: number;
@@ -16,7 +20,7 @@ interface Slide {
 const slides: Slide[] = [
   {
     id: 1,
-    image: "",
+    image: slide1,
     category: "Music Label",
     title: "Bream Records",
     description:
@@ -32,7 +36,7 @@ const slides: Slide[] = [
   },
   {
     id: 3,
-    image: "",
+    image: slide3,
     category: "Digital Media",
     title: "South West Hive",
     description:
@@ -41,7 +45,7 @@ const slides: Slide[] = [
   },
   {
     id: 4,
-    image: "",
+    image: slide4,
     category: "Social Impact",
     title: "Foundation Urchin",
     description:
@@ -58,7 +62,7 @@ const slides: Slide[] = [
   },
   {
     id: 6,
-    image: "",
+    image: slide6,
     category: "Events & Experiences",
     title: "Shades of URCHIN",
     description:
@@ -144,7 +148,7 @@ const HeroCarousel = () => {
             </div>
 
             {/* Center Main Slide */}
-            <div 
+            <div
               className={`relative h-full w-1/2 overflow-hidden shadow-2xl ${slides[currentSlide].link ? 'cursor-pointer' : ''} ${!slides[currentSlide].image ? 'bg-secondary/30 rounded-lg border border-border/20' : ''}`}
               onClick={() => slides[currentSlide].link && navigate(slides[currentSlide].link)}
             >
@@ -200,7 +204,7 @@ const HeroCarousel = () => {
               <p className="mt-2 text-sm text-foreground/80 max-w-2xl mx-auto leading-relaxed">
                 {slides[currentSlide].description}
               </p>
-              
+
             </div>
 
             <button
@@ -215,7 +219,7 @@ const HeroCarousel = () => {
 
         {/* Mobile Layout - Single image */}
         <div className="flex md:hidden flex-col items-center w-full">
-          <div 
+          <div
             className={`relative w-full h-[45vh] overflow-hidden shadow-2xl ${slides[currentSlide].link ? 'cursor-pointer' : ''} ${!slides[currentSlide].image ? 'bg-secondary/30 rounded-lg border border-border/20' : ''}`}
             onClick={() => slides[currentSlide].link && navigate(slides[currentSlide].link)}
           >
@@ -279,8 +283,8 @@ const HeroCarousel = () => {
               key={index}
               onClick={() => goToSlide(index)}
               className={`w-2 h-2 md:w-2.5 md:h-2.5 rounded-full transition-all duration-300 ${index === currentSlide
-                  ? "bg-accent w-4 md:w-6"
-                  : "bg-foreground/40 hover:bg-foreground/60"
+                ? "bg-accent w-4 md:w-6"
+                : "bg-foreground/40 hover:bg-foreground/60"
                 }`}
               aria-label={`Go to slide ${index + 1}`}
             />

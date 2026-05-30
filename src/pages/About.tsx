@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Calendar, Target, Globe } from "lucide-react";
+import { ArrowRight, Lightbulb, Shield, Users, Heart, Handshake, Leaf, Eye, Calendar, Target, Globe, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,16 +7,20 @@ import Footer from "@/components/Footer";
 // Images
 import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 import aboutHeroImage from "@/assets/Images/AboutUsPage/AboutUsHeroImage.jpg";
+import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpeg";
 import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
-import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
+import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
+import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
+import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
+import slide6 from "@/assets/Images/HomePage/HeroSection/slide-6.jpeg";
 
 // Hero Banner Component
 const AboutHero = () => (
   <section className="relative bg-background pt-20">
     <div className="relative h-[60vh] w-full lg:h-[70vh]">
-      <img 
-        src={aboutHeroImage} 
-        alt="About URCHIN'OBC" 
+      <img
+        src={aboutHeroImage}
+        alt="About URCHIN'OBC"
         className="w-full h-full object-cover"
       />
       {/* Solid dark overlay for perfect readability (no AI-style blurs) */}
@@ -85,16 +89,15 @@ const WhoWeAre = () => (
           </div>
         </div>
 
-        <div className="relative">
-          <div className="relative p-2 bg-secondary border border-border">
-            <img
-              src={aboutImage}
-              alt="Team collaboration"
-              className="w-full h-auto object-cover opacity-90 transition-opacity"
-            />
-            <div className="absolute -bottom-6 -left-6 bg-background border border-accent p-6 text-center shadow-xl hidden md:block">
-              <span className="block text-4xl font-bold text-accent">2024</span>
-              <span className="block text-xs font-bold text-foreground/80 mt-1 uppercase tracking-widest">Established</span>
+        <div className="relative flex justify-center items-center">
+          <div className="relative">
+            <div className="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl relative border-2 border-border/30">
+              <img
+                src={aboutImage}
+                alt="URCHIN'OBC Logo"
+                className="w-full h-full object-cover opacity-90 transition-opacity"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
         </div>
@@ -109,7 +112,7 @@ const subsidiaries = [
     name: "The Bream Records",
     category: "Music Label",
     description: "A premier music label nurturing African musical talent and producing world-class sounds.",
-    image: ""
+    image: slide1
   },
   {
     name: "The Light Bender Studios",
@@ -121,13 +124,13 @@ const subsidiaries = [
     name: "South-West Hive",
     category: "Branding & Advertising",
     description: "Strategic branding, advertising, and social media solutions for modern businesses.",
-    image: ""
+    image: slide3
   },
   {
     name: "Foundation URCHIN",
     category: "Charity Initiatives",
     description: "Driving community impact through charitable programs and social empowerment initiatives.",
-    image: ""
+    image: slide4
   },
   {
     name: "Darkling Franchise",
@@ -139,7 +142,7 @@ const subsidiaries = [
     name: "Shades of URCHIN",
     category: "Events & Experiences",
     description: "Curating live shows, performances, and immersive cultural activations connecting audiences with talent.",
-    image: ""
+    image: slide6
   }
 ];
 
@@ -349,7 +352,7 @@ const BrandJourney = () => (
       <div className="max-w-4xl mx-auto relative pl-4 md:pl-0">
         {/* Timeline Line through the dots */}
         <div className="absolute left-[20px] md:left-1/2 top-4 bottom-4 w-px bg-border -translate-x-1/2" />
-        
+
         <div className="space-y-12">
           {timeline.map((item, index) => (
             <div key={index} className="relative pl-12 md:pl-0 md:flex items-center gap-12 group">
@@ -379,14 +382,12 @@ const leaders = [
   {
     name: "Romeo Clement",
     role: "Founder / President",
-    bio: "Visionary entrepreneur dedicated to empowering African talent and driving innovation across the continent.",
-    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80"
+    bio: "Visionary entrepreneur dedicated to empowering African talent and driving innovation across the continent."
   },
   {
     name: "Faith Beatrice",
     role: "CEO",
-    bio: "Strategic leader with expertise in technology, creative industries, and community development.",
-    image: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop"
+    bio: "Strategic leader with expertise in technology, creative industries, and community development."
   }
 ];
 
@@ -408,12 +409,8 @@ const Leadership = () => (
             key={leader.name}
             className="flex flex-col md:flex-row items-center p-8 bg-background border border-border hover:border-accent transition-colors group"
           >
-            <div className="w-32 h-32 md:w-40 md:h-40 rounded-none overflow-hidden flex-shrink-0 border border-border">
-              <img
-                src={leader.image}
-                alt={leader.name}
-                className="w-full h-full object-cover transition-all duration-500"
-              />
+            <div className="w-32 h-32 md:w-40 md:h-40 rounded-none overflow-hidden flex-shrink-0 border border-border bg-secondary/50 flex items-center justify-center">
+              <User className="w-16 h-16 text-foreground/30" />
             </div>
             <div className="mt-6 md:mt-0 md:ml-8 text-center md:text-left">
               <h3 className="text-2xl font-bold text-accent">{leader.name}</h3>
@@ -422,32 +419,6 @@ const Leadership = () => (
             </div>
           </div>
         ))}
-      </div>
-    </div>
-  </section>
-);
-
-// CTA Section
-const CallToAction = () => (
-  <section className="py-24 bg-background relative border-b border-border text-center">
-    <div className="container mx-auto px-4 md:px-6">
-      <div className="max-w-4xl mx-auto space-y-8 p-12 border-t-8 border-accent bg-secondary border-x border-b border-border">
-        <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
-          Join our mission to empower <br/>
-          <span className="text-accent">talent and innovation</span>
-        </h2>
-        <p className="text-xl text-foreground/80 font-light max-w-2xl mx-auto">
-          Be part of a movement that's transforming lives and building the future of Africa.
-        </p>
-
-        <div className="pt-8 flex flex-col sm:flex-row gap-4 justify-center">
-          <Button className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold px-10 py-6 text-lg rounded-none border border-primary">
-            Partner With Us
-          </Button>
-          <Button variant="outline" className="bg-background text-foreground hover:bg-accent/10 hover:text-accent border-border font-bold px-10 py-6 text-lg rounded-none">
-             Explore Our Programs
-          </Button>
-        </div>
       </div>
     </div>
   </section>
@@ -470,7 +441,6 @@ const About = () => {
       <ImpactStats />
       <BrandJourney />
       <Leadership />
-      <CallToAction />
       <Footer />
     </div>
   );

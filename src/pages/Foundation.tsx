@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { 
-  ArrowRight, ShieldCheck, Sparkles, 
+import {
+  ArrowRight, ShieldCheck, Sparkles,
   Trophy, Music, Brush, Sprout, Heart, Target, Crosshair, HandHeart, CheckCircle2, Globe
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -22,7 +22,7 @@ import hiddenGemsImage from "@/assets/Images/FoundationPage/hidden_gems.png";
 import laroyalSportsImage from "@/assets/Images/FoundationPage/laroyal_sports.png";
 import laroyalCustomImage from "@/assets/Images/FoundationPage/laroyal_custom.png";
 import hgStudioImage from "@/assets/Images/FoundationPage/hg_studio.png";
-import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
+import foundationUrchinSlide from "@/assets/Images/HomePage/HeroSection/shades.jpg";
 
 // Shared Payment Methods List inside Dialog
 const PaymentMethodsList = () => (
@@ -50,13 +50,13 @@ const PaymentMethodsList = () => (
 const HeroSection = () => (
   <section className="relative bg-background pt-20">
     <div className="relative h-[70vh] w-full lg:h-[80vh]">
-      <img 
-        src={foundationHeroImage} 
-        alt="Talent beginning" 
+      <img
+        src={foundationHeroImage}
+        alt="Talent beginning"
         className="w-full h-full object-cover opacity-70"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
-      
+
       <div className="absolute inset-0 flex items-center">
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl pt-20 lg:pt-0">
@@ -70,7 +70,7 @@ const HeroSection = () => (
             <p className="text-base md:text-lg text-foreground/80 mb-10 max-w-2xl">
               At Foundation Urchin, we empower youth, grow local economies, promote peace, fight sickle cell anaemia, protect the environment, and drive talent and technological innovation.
             </p>
-            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -134,7 +134,7 @@ const AboutFoundation = () => (
               The social impact arm of the URCHIN'OBC ecosystem
             </h2>
           </div>
-          
+
           <p className="text-lg text-foreground/80 leading-relaxed font-light">
             Foundation URCHIN is a pan-African talent-driven and technology-focused innovation hub committed to creating long-lasting social impact. The Foundation identifies, nurtures, and deploys creative talent and tech-based solutions to solve real-world challenges. Through partnerships, collaboration, and local engagements, Foundation URCHIN empowers young people to build meaningful careers, launch impactful ventures, and drive innovation development across Kenya and beyond.
           </p>
@@ -163,7 +163,7 @@ const AboutFoundation = () => (
               </div>
             </div>
           </div>
-          
+
         </div>
       </div>
     </div>
@@ -255,7 +255,7 @@ const ProgramsSection = () => {
                 <p className="text-foreground/70 text-sm mb-8 leading-relaxed flex-1">
                   {program.description}
                 </p>
-                
+
                 <div className="pt-4 mt-auto">
                   {program.id === "hidden-gems" ? (
                     <Link to="/foundation/hidden-gem">
@@ -296,7 +296,7 @@ const JourneyAndSupportSection = () => (
   <section className="py-20 bg-secondary relative border-y border-border">
     <div className="container mx-auto px-4 md:px-6 relative z-10">
       <div className="flex flex-col lg:flex-row gap-16">
-        
+
         {/* Membership Journey */}
         <div className="w-full lg:w-1/2">
           <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 block flex items-center gap-2">
@@ -334,11 +334,11 @@ const JourneyAndSupportSection = () => (
           <div className="bg-background rounded-lg border border-accent p-8 md:p-12 shadow-xl relative h-full flex flex-col justify-between">
             <div>
               <Heart className="w-10 h-10 text-accent mb-4" />
-              <h3 className="text-3xl font-bold text-foreground mb-4">Not Everyone Has Access.<br/><span className="text-accent">You Can Change That.</span></h3>
+              <h3 className="text-3xl font-bold text-foreground mb-4">Not Everyone Has Access.<br /><span className="text-accent">You Can Change That.</span></h3>
               <p className="text-foreground/70 mb-8 leading-relaxed">
                 While many join through membership, others rely on support to access these life-changing opportunities. Your contribution helps unlock doors for talented individuals who would otherwise be left behind.
               </p>
-              
+
               <div className="grid grid-cols-2 gap-4 mb-8">
                 <div className="bg-secondary p-4 border border-border rounded-md">
                   <CheckCircle2 className="w-6 h-6 text-foreground/50 mb-2" />
@@ -398,20 +398,20 @@ const ClosingSection = () => (
             Join a Program
           </Button>
           <Dialog>
-             <DialogTrigger asChild>
-                <Button variant="outline" className="border-accent text-accent hover:bg-accent/10 font-medium px-8 py-6 text-lg rounded-md">
-                  Support the Foundation
-                </Button>
-             </DialogTrigger>
-             <DialogContent className="sm:max-w-md border-border bg-background">
-                <DialogHeader>
-                  <DialogTitle className="text-2xl text-accent">Support the Foundation</DialogTitle>
-                  <DialogDescription className="text-foreground/70">
-                    Make a contribution securely and safely.
-                  </DialogDescription>
-                </DialogHeader>
-                <PaymentMethodsList />
-             </DialogContent>
+            <DialogTrigger asChild>
+              <Button variant="outline" className="border-accent text-accent hover:bg-accent/10 font-medium px-8 py-6 text-lg rounded-md">
+                Support the Foundation
+              </Button>
+            </DialogTrigger>
+            <DialogContent className="sm:max-w-md border-border bg-background">
+              <DialogHeader>
+                <DialogTitle className="text-2xl text-accent">Support the Foundation</DialogTitle>
+                <DialogDescription className="text-foreground/70">
+                  Make a contribution securely and safely.
+                </DialogDescription>
+              </DialogHeader>
+              <PaymentMethodsList />
+            </DialogContent>
           </Dialog>
         </div>
       </div>

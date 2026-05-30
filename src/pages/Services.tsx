@@ -3,7 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Users, Lightbulb, Palette, Heart, Award, Network, TrendingUp, DollarSign, BookOpen, Target } from "lucide-react";
-import heroBackground from "@/assets/Images/HomePage/HeroSection/slide-1.jpg";
+import heroBackground from "@/assets/Images/HomePage/ProgramsServicesSection/TalentDevelopmentImage.jpg";
 import talentDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/TalentDevelopmentImage.jpg";
 import innovationTechnologyHubImage from "@/assets/Images/HomePage/ProgramsServicesSection/InnovationTechnologyHubImage.jpg";
 import creativeMediaServicesImage from "@/assets/Images/HomePage/ProgramsServicesSection/CreativeMediaServicesImage.jpg";
@@ -11,9 +11,9 @@ import brandingAdvertisingImage from "@/assets/Images/HomePage/ProgramsServicesS
 import communityDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/CommunityDevelopmentImage.jpg";
 import researchTechIncubationImage from "@/assets/Images/HomePage/ProgramsServicesSection/ResearchandTechIncubationImage.jpg";
 import heroSlide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
-import heroSlide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpg";
-import heroSlide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpg";
-import heroSlide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpg";
+import heroSlide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
+import heroSlide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
+import heroSlide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
 
 const Services = () => {
   const [activeMedia, setActiveMedia] = useState(0);
@@ -82,17 +82,17 @@ const Services = () => {
   return (
     <div className="min-h-screen bg-background font-sans">
       <Navbar />
-      
+
       {/* Hero Banner */}
       <section className="relative bg-background pt-20 border-b border-border">
         <div className="relative h-[60vh] w-full lg:h-[70vh]">
-          <img 
-            src={heroBackground} 
-            alt="Services and Programs" 
+          <img
+            src={heroBackground}
+            alt="Services and Programs"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/50 to-transparent" />
-          
+
           <div className="absolute inset-0 flex items-center">
             <div className="container mx-auto px-4 md:px-6">
               <div className="max-w-3xl pt-10">
@@ -123,21 +123,21 @@ const Services = () => {
               Our Core Programs
             </h2>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {programs.map((program, index) => (
-              <div 
+              <div
                 key={index}
                 className="group bg-secondary border border-border flex flex-col h-full hover:border-accent transition-colors"
               >
                 <div className="relative h-56 overflow-hidden bg-background">
-                  <img 
-                    src={program.image} 
+                  <img
+                    src={program.image}
                     alt={program.title}
                     className="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
                   />
                   <div className="absolute top-4 left-4 bg-background border border-border px-3 py-1 text-xs font-bold text-accent uppercase">
-                     Program
+                    Program
                   </div>
                 </div>
                 <div className="p-8 flex flex-col flex-1">
@@ -154,11 +154,11 @@ const Services = () => {
       {/* Talent Development & Innovation Hub */}
       <section className="py-24 bg-secondary relative border-b border-border">
         <div className="container mx-auto px-4 md:px-6">
-          
+
           {/* Talent Development Block */}
           <div className="grid lg:grid-cols-2 gap-16 items-center mb-20 lg:mb-28">
             <div className="relative p-2 bg-background border border-border">
-              <img 
+              <img
                 src={talentDevelopmentImage}
                 alt="Talent Development"
                 className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity"
@@ -194,7 +194,7 @@ const Services = () => {
           {/* Innovation Hub Block */}
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="order-2 lg:order-1 space-y-6">
-               <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
+              <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
                 <span className="w-8 h-0.5 bg-accent"></span> Tech Incubation
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-foreground">
@@ -219,7 +219,7 @@ const Services = () => {
               </div>
             </div>
             <div className="order-1 lg:order-2 relative p-2 bg-background border border-border">
-              <img 
+              <img
                 src={innovationTechnologyHubImage}
                 alt="Innovation Hub"
                 className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity"
@@ -230,7 +230,7 @@ const Services = () => {
               </div>
             </div>
           </div>
-          
+
         </div>
       </section>
 
@@ -245,10 +245,10 @@ const Services = () => {
               Media & Creative Services
             </h2>
           </div>
-          
+
           <div className="relative border border-border p-2 bg-secondary">
             <div className="aspect-[16/9] md:aspect-[21/9] overflow-hidden mb-6 bg-background relative">
-              <img 
+              <img
                 src={mediaServices[activeMedia].image}
                 alt={mediaServices[activeMedia].title}
                 className="w-full h-full object-cover transition-all duration-700 opacity-90"
@@ -257,18 +257,17 @@ const Services = () => {
                 <h3 className="text-2xl md:text-3xl font-bold text-accent uppercase tracking-wider">{mediaServices[activeMedia].title}</h3>
               </div>
             </div>
-            
+
             <div className="flex gap-4 overflow-x-auto pb-2">
               {mediaServices.map((service, index) => (
                 <button
                   key={index}
                   onClick={() => setActiveMedia(index)}
-                  className={`flex-shrink-0 bg-background border transition-all duration-300 p-1 ${
-                    activeMedia === index ? "border-accent scale-100" : "border-transparent opacity-60 hover:opacity-100"
-                  }`}
+                  className={`flex-shrink-0 bg-background border transition-all duration-300 p-1 ${activeMedia === index ? "border-accent scale-100" : "border-transparent opacity-60 hover:opacity-100"
+                    }`}
                 >
-                  <img 
-                    src={service.image} 
+                  <img
+                    src={service.image}
                     alt={service.title}
                     className="w-24 h-16 md:w-32 md:h-20 object-cover"
                   />
@@ -282,9 +281,9 @@ const Services = () => {
       {/* Branding & Comm Empower Layout */}
       <section className="py-24 bg-secondary relative border-b border-border">
         <div className="container mx-auto px-4 md:px-6">
-          
+
           <div className="grid lg:grid-cols-2 gap-16 items-start">
-            
+
             {/* Branding Block */}
             <div className="space-y-8">
               <div>
@@ -312,7 +311,7 @@ const Services = () => {
 
             {/* Comm Empowerment Block */}
             <div className="space-y-8">
-               <div>
+              <div>
                 <span className="text-accent font-bold tracking-wider uppercase text-sm mb-2 flex items-center gap-2">
                   <span className="w-8 h-0.5 bg-accent"></span> Impact
                 </span>
@@ -323,9 +322,9 @@ const Services = () => {
               <p className="text-foreground/80 leading-relaxed font-light text-lg">
                 Through Foundation URCHIN, we drive impactful initiatives focused on youth empowerment, education access, and social development.
               </p>
-              
+
               <div className="relative p-2 bg-background border border-border mt-8">
-                <img 
+                <img
                   src={communityDevelopmentImage}
                   alt="Community Empowerment"
                   className="w-full h-48 object-cover opacity-90"
@@ -362,10 +361,10 @@ const Services = () => {
               Program Benefits
             </h2>
           </div>
-          
+
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
             {benefits.map((benefit, index) => (
-              <div 
+              <div
                 key={index}
                 className="p-8 bg-secondary border border-border group hover:border-accent transition-colors block text-center sm:text-left"
               >
@@ -385,7 +384,7 @@ const Services = () => {
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-4xl mx-auto space-y-8 p-12 border-t-8 border-accent bg-background border-x border-b border-border">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
-              Start your journey with <br/>
+              Start your journey with <br />
               <span className="text-accent">URCHIN'OBC today.</span>
             </h2>
             <p className="text-xl text-foreground/80 font-light max-w-2xl mx-auto">
@@ -397,7 +396,7 @@ const Services = () => {
                 Join Talent Program
               </Button>
               <Button variant="outline" className="bg-secondary text-foreground hover:bg-accent/10 hover:text-accent border-border font-bold px-10 py-6 text-lg rounded-none">
-                 Submit Innovation
+                Submit Innovation
               </Button>
             </div>
           </div>

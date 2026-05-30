@@ -1,7 +1,4 @@
 import { ArrowRight } from "lucide-react";
-import talentProgramImage from "@/assets/Images/HomePage/LatestNews/TalentProgram.png";
-import innovationHubImage from "@/assets/Images/HomePage/LatestNews/InnovationHub.png";
-import communityImpactImage from "@/assets/Images/HomePage/LatestNews/CommunityImpact.png";
 
 interface Article {
   id: number;
@@ -17,7 +14,7 @@ const articles: Article[] = [
     id: 1,
     title: "URCHIN'OBC Launches New Talent Program",
     excerpt: "A comprehensive initiative aimed at discovering and nurturing emerging talents across Kenya.",
-    image: talentProgramImage,
+    image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&h=400&fit=crop",
     date: "Feb 5, 2026",
     category: "Announcements",
   },
@@ -25,7 +22,7 @@ const articles: Article[] = [
     id: 2,
     title: "Innovation Hub Partners with Tech Giants",
     excerpt: "Strategic partnerships to accelerate technological innovation and startup incubation.",
-    image: innovationHubImage,
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop",
     date: "Mar 2, 2026",
     category: "Partnerships",
   },
@@ -33,7 +30,7 @@ const articles: Article[] = [
     id: 3,
     title: "Community Impact Report 2026",
     excerpt: "Reflecting on a year of meaningful contributions to communities across East Africa.",
-    image: communityImpactImage,
+    image: "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600&h=400&fit=crop",
     date: "Apr 5, 2026",
     category: "Reports",
   },

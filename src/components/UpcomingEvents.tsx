@@ -17,7 +17,7 @@ const events: Event[] = [
     date: "28",
     month: "Feb",
     location: "Nairobi, Kenya",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop",
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const events: Event[] = [
     date: "22",
     month: "March",
     location: "Virtual Event",
-    image: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&h=400&fit=crop",
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const events: Event[] = [
     date: "05",
     month: "April",
     location: "Mombasa, Kenya",
-    image: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&h=400&fit=crop",
+    image: "https://images.unsplash.com/photo-1478147427282-58a87a120781?w=600&h=400&fit=crop",
   },
 ];
 

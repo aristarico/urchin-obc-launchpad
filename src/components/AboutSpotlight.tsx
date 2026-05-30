@@ -50,14 +50,14 @@ const AboutSpotlight = () => {
           </div>
           
           {/* Image Side */}
-          <div className="order-1 lg:order-2 relative">
-            <div className="aspect-[4/3] rounded-xl overflow-hidden">
+          <div className="order-1 lg:order-2 relative flex justify-center items-center">
+            <div className="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl relative border-2 border-border/30">
               <img
                 src={aboutImage}
-                alt="Team collaboration at URCHIN'OBC innovation hub"
+                alt="URCHIN'OBC Logo"
                 className="w-full h-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-background/60 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
         </div>
