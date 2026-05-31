@@ -20,6 +20,7 @@ const programs = [
     tagline: "Where discipline meets athletic greatness.",
     description:
       "LaRoyal develops young athletes through structured sports programs including football, basketball, and more—building not just players, but leaders.",
+    link: "/foundation/la-royal",
   },
   {
     icon: Sprout,
@@ -163,7 +164,15 @@ const FoundationUrchin = () => {
                     <div className="flex-1">
                       <h3 className="font-display text-2xl md:text-3xl font-bold text-foreground mb-2">{program.name}</h3>
                       <p className="text-accent text-sm md:text-base italic mb-3">{program.tagline}</p>
-                      <p className="text-foreground/70 leading-relaxed text-sm md:text-base">{program.description}</p>
+                      <p className="text-foreground/70 leading-relaxed text-sm md:text-base mb-4">{program.description}</p>
+                      {program.link && (
+                        <Link 
+                          to={program.link}
+                          className="inline-flex items-center text-sm font-bold uppercase tracking-wider text-accent hover:text-accent/80 transition-colors"
+                        >
+                          Explore More <ArrowRight className="w-4 h-4 ml-2" />
+                        </Link>
+                      )}
                     </div>
                   </div>
                 </Card>

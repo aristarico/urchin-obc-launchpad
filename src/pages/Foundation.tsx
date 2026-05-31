@@ -178,7 +178,8 @@ const programs = [
     subtitle: "Dance",
     description: "Where dancers are discovered, trained, and refined into performers. It transforms passion into performance and raw energy into structured artistry.",
     image: hgStudioImage,
-    icon: Sparkles
+    icon: Sparkles,
+    link: "/foundation/hidden-gem"
   },
   {
     id: "laroyal",
@@ -186,7 +187,8 @@ const programs = [
     subtitle: "Social Sports School (Rugby, Basketball and Football)",
     description: "Developing young athletes through structured sports programs—building not just players, but leaders.",
     image: laroyalCustomImage,
-    icon: Trophy
+    icon: Trophy,
+    link: "/foundation/la-royal"
   },
   {
     id: "seedlings",
@@ -257,8 +259,8 @@ const ProgramsSection = () => {
                 </p>
 
                 <div className="pt-4 mt-auto">
-                  {program.id === "hidden-gems" ? (
-                    <Link to="/foundation/hidden-gem">
+                  {program.link ? (
+                    <Link to={program.link}>
                       <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground font-bold py-5 rounded-md border border-primary/50">
                         Explore More
                       </Button>

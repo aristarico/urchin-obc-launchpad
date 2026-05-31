@@ -11,6 +11,7 @@ import Blog from "./pages/Blog";
 import Foundation from "./pages/Foundation";
 import SouthWestHive from "./pages/SouthWestHive";
 import HiddenGem from "./pages/HiddenGem";
+import LaRoyal from "./pages/LaRoyal";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/foundation" element={<Foundation />} />
           <Route path="/south-west-hive" element={<SouthWestHive />} />
           <Route path="/foundation/hidden-gem" element={<HiddenGem />} />
+          <Route path="/foundation/la-royal" element={<LaRoyal />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
