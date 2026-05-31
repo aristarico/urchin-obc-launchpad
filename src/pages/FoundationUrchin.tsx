@@ -28,6 +28,7 @@ const programs = [
     tagline: "Growing skills from the ground up.",
     description:
       "Sidlings introduces youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
+    link: "/foundation/seedlings"
   },
   {
     icon: Music,

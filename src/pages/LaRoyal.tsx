@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { ArrowRight, Trophy, Medal, Star, MapPin, Users, Target, Shield, Camera, Award, Flag, ChevronRight, TrendingUp } from "lucide-react";
+import { ArrowRight, Trophy, Medal, Star, MapPin, Users, Target, Shield, Camera, Award, Flag, TrendingUp } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";

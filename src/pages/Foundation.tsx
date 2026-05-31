@@ -196,7 +196,8 @@ const programs = [
     subtitle: "Agricultural Sector and Research",
     description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
     image: "",
-    icon: Sprout
+    icon: Sprout,
+    link: "/foundation/seedlings"
   },
   {
     id: "code-varus",
