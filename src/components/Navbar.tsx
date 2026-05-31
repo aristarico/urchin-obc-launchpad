@@ -19,7 +19,7 @@ const navItems = [
 
 const businessSubLinks = [
   { label: "Foundation Urchin", href: "/foundation" },
-  { label: "The Light Bender Studios", href: "/light-bender-studios" },
+  { label: "Bream", href: "/bream" },
   { label: "The Bream Records", href: "/bream-records" },
   { label: "South - West Hive", href: "/south-west-hive" },
   { label: "Darkling Franchise", href: "/darkling-franchise" },

@@ -8,7 +8,7 @@ import Footer from "@/components/Footer";
 import aboutImage from "@/assets/Images/HomePage/AboutUsSection/URCHINOBCaboutimage.png";
 import aboutHeroImage from "@/assets/Images/AboutUsPage/AboutUsHeroImage.jpg";
 import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpeg";
-import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
+import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpeg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
 import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
@@ -115,7 +115,7 @@ const subsidiaries = [
     image: slide1
   },
   {
-    name: "The Light Bender Studios",
+    name: "Bream",
     category: "Media & Entertainment",
     description: "Creating compelling visual stories through film, photography, and digital media production.",
     image: slide2

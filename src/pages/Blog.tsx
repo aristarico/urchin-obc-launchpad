@@ -97,7 +97,7 @@ const newsUpdates = [
   "URCHIN'OBC receives innovation award from Kenya ICT Authority",
   "New partnership announced with leading tech accelerator",
   "Foundation URCHIN launches scholarship program for 100 students",
-  "The Light Bender Studios completes production of award-winning documentary",
+  "Bream completes production of award-winning documentary",
 ];
 
 // Hero Banner Section

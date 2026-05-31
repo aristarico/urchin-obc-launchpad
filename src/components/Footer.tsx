@@ -56,7 +56,7 @@ const Footer = () => {
             <ul className="space-y-3">
               {[
                 "The Bream Records",
-                "The Light Bender Studios",
+                "Bream",
                 "South-West Hive",
                 "Foundation URCHIN",
                 "Darkling Franchise",

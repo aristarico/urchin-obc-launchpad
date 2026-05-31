@@ -2,7 +2,7 @@ import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play, ArrowRight } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import slide1 from "@/assets/Images/HomePage/HeroSection/slide-1.jpeg";
-import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
+import slide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpeg";
 import slide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
 import slide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
 import slide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
@@ -30,9 +30,9 @@ const slides: Slide[] = [
     id: 2,
     image: slide2,
     category: "Media & Entertainment",
-    title: "Light Bender Studios",
+    title: "Bream",
     description:
-      "Light Bender Studios is the creative production powerhouse of URCHIN'OBC, specializing in high-quality visual storytelling, media production, and immersive content experiences. From music videos and documentaries to branded campaigns and digital content, the studio transforms ideas into cinematic realities that resonate across global audiences.",
+      "Bream is the creative production powerhouse of URCHIN'OBC, specializing in high-quality visual storytelling, media production, and immersive content experiences. From music videos and documentaries to branded campaigns and digital content, the studio transforms ideas into cinematic realities that resonate across global audiences.",
   },
   {
     id: 3,

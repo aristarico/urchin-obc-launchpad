@@ -10,7 +10,7 @@ import creativeMediaServicesImage from "@/assets/Images/HomePage/ProgramsService
 import brandingAdvertisingImage from "@/assets/Images/HomePage/ProgramsServicesSection/BrandingandAdvertisisngImage.jpg";
 import communityDevelopmentImage from "@/assets/Images/HomePage/ProgramsServicesSection/CommunityDevelopmentImage.jpg";
 import researchTechIncubationImage from "@/assets/Images/HomePage/ProgramsServicesSection/ResearchandTechIncubationImage.jpg";
-import heroSlide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpg";
+import heroSlide2 from "@/assets/Images/HomePage/HeroSection/slide-2.jpeg";
 import heroSlide3 from "@/assets/Images/HomePage/HeroSection/slide-3.jpeg";
 import heroSlide4 from "@/assets/Images/HomePage/HeroSection/slide-4.jpeg";
 import heroSlide5 from "@/assets/Images/HomePage/HeroSection/slide-5.jpeg";
