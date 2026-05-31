@@ -195,7 +195,7 @@ const programs = [
     title: "Urch's Seedlings",
     subtitle: "Agricultural Sector and Research",
     description: "Introducing youth to agriculture as both a life skill and an economic opportunity—blending sustainability with innovation.",
-    image: "",
+    image: "https://images.unsplash.com/photo-1586771107445-d3ca888129ff?q=80&w=1000&auto=format&fit=crop",
     icon: Sprout,
     link: "/foundation/seedlings"
   },
